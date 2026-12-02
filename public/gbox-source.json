@@ -14,18 +14,18 @@
       "iconURL": "https://peterx8877-debug.github.io/tspsc-group1-prep/icons/icon-512.png",
       "tintColor": "#F59E0B",
       "category": "education",
-      "version": "1.0.0",
-      "versionDate": "2026-12-02T00:00:00Z",
-      "versionDescription": "Initial release with full TSPSC Group 1 book trackers, DI Lab, Mock Tests, Score Analyser & 6 AM IST daily auto-updates.",
-      "downloadURL": "https://github.com/peterx8877-debug/tspsc-group1-prep/releases/latest/download/TSPSC-Group1-Prep-unsigned.ipa",
-      "size": 15000000,
+      "version": "1.0.3",
+      "versionDate": "2026-12-02T04:34:26Z",
+      "versionDescription": "Automated macOS build v1.0.3 with daily 6 AM IST Current Affairs sync.",
+      "downloadURL": "https://github.com/peterx8877-debug/tspsc-group1-prep/releases/download/v1.0.3/TSPSC-Group1-Prep-unsigned.ipa",
+      "size": 736819,
       "versions": [
         {
-          "version": "1.0.0",
-          "date": "2026-12-02T00:00:00Z",
-          "downloadURL": "https://github.com/peterx8877-debug/tspsc-group1-prep/releases/latest/download/TSPSC-Group1-Prep-unsigned.ipa",
-          "size": 15000000,
-          "localizedDescription": "Initial release with full TSPSC Group 1 book trackers, DI Lab, Mock Tests, Score Analyser & 6 AM IST daily auto-updates."
+          "version": "1.0.3",
+          "date": "2026-12-02T04:34:26Z",
+          "downloadURL": "https://github.com/peterx8877-debug/tspsc-group1-prep/releases/download/v1.0.3/TSPSC-Group1-Prep-unsigned.ipa",
+          "size": 736819,
+          "localizedDescription": "Automated macOS build v1.0.3 with daily 6 AM IST Current Affairs sync."
         }
       ]
     }
