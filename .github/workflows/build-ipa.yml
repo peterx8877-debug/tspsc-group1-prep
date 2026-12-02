@@ -86,11 +86,11 @@ jobs:
             --notes "Unsigned .ipa for GBox / Sideloadly / AltStore / TrollStore. Daily Current Affairs updates automatically at 6:00 AM IST via GitHub Pages." \
             --latest
 
-          python3 scripts/update_gbox_source.py "$VER" "$ISO_DATE" "$DL_URL" "$IPA_SIZE"
-
-          git pull --rebase origin main
+          git checkout -- ios/
           git config user.name "tspsc-g1-bot"
           git config user.email "actions@users.noreply.github.com"
+          git pull --rebase origin main
+          python3 scripts/update_gbox_source.py "$VER" "$ISO_DATE" "$DL_URL" "$IPA_SIZE"
           git add public/gbox-source.json
           if ! git diff --staged --quiet; then
             git commit -m "chore(gbox): update source JSON for ${TAG}"
