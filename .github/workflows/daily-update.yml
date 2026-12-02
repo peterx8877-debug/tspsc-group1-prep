@@ -1,0 +1,39 @@
+name: Daily TSPSC Group 1 Auto-Update (6 AM IST)
+
+on:
+  schedule:
+    # 00:30 UTC = 06:00 AM IST every day
+    - cron: '30 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-daily-feed:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run TSPSC Daily Feed & Monthly Archive Updater
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/update_daily_feed.py
+
+      - name: Commit & push daily current affairs update
+        run: |
+          git config user.name "tspsc-g1-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add public/data/daily_feed.json public/data/monthly_archive.json public/data/archive_history.json
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore(daily-ca): auto-update $(date -u +'%Y-%m-%d')"
+            git push
+          fi

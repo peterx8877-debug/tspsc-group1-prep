@@ -1,0 +1,98 @@
+name: Build Unsigned iOS .ipa & Publish GBox Release
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'src/**'
+      - 'ios/**'
+      - 'capacitor.config.ts'
+      - 'package.json'
+      - 'index.html'
+      - '.github/workflows/build-ipa.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  build-unsigned-ipa:
+    runs-on: macos-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build production web bundle (OTA feed pointed to GitHub Pages)
+        env:
+          VITE_FEED_BASE_URL: ${{ vars.FEED_BASE_URL || format('https://{0}.github.io/{1}/data', github.repository_owner, github.event.repository.name) }}
+        run: npm run build
+
+      - name: Sync Capacitor iOS assets
+        run: npx cap sync ios
+
+      - name: Build unsigned Release App.app via Xcode
+        run: |
+          xcodebuild \
+            -project ios/App/App.xcodeproj \
+            -scheme App \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            build \
+            -derivedDataPath build_ios
+
+      - name: Package Payload into unsigned .ipa
+        run: |
+          mkdir -p ipa_out/Payload
+          cp -R build_ios/Build/Products/Release-iphoneos/App.app ipa_out/Payload/
+          cd ipa_out
+          zip -r ../TSPSC-Group1-Prep-unsigned.ipa Payload
+          ls -lh ../TSPSC-Group1-Prep-unsigned.ipa
+
+      - name: Upload TSPSC-Group1-Prep-unsigned.ipa artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: TSPSC-Group1-Prep-unsigned-ipa
+          path: TSPSC-Group1-Prep-unsigned.ipa
+          retention-days: 30
+
+      - name: Publish GitHub Release & update GBox JSON source
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          VER="1.0.${{ github.run_number }}"
+          TAG="v${VER}"
+          IPA_FILE="TSPSC-Group1-Prep-unsigned.ipa"
+          IPA_SIZE=$(stat -f%z "$IPA_FILE")
+          ISO_DATE=$(date -u +"%Y-%m-%dT%H:%M:%SZ")
+          OWNER="${{ github.repository_owner }}"
+          REPO="${{ github.event.repository.name }}"
+          DL_URL="https://github.com/${OWNER}/${REPO}/releases/download/${TAG}/${IPA_FILE}"
+
+          gh release create "$TAG" "$IPA_FILE" \
+            --title "TSPSC Group 1 Prep ${TAG}" \
+            --notes "Unsigned .ipa for GBox / Sideloadly / AltStore / TrollStore. Daily Current Affairs updates automatically at 6:00 AM IST via GitHub Pages." \
+            --latest
+
+          python3 scripts/update_gbox_source.py "$VER" "$ISO_DATE" "$DL_URL" "$IPA_SIZE"
+
+          git pull --rebase origin main
+          git config user.name "tspsc-g1-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add public/gbox-source.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(gbox): update source JSON for ${TAG}"
+            git push
+          fi

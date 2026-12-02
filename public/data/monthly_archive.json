@@ -1,0 +1,93 @@
+{
+  "updatedAt": "2026-12-02T09:42:58.385585+05:30",
+  "months": [
+    {
+      "monthKey": "2026-12",
+      "label": "December 2026",
+      "nationalCount": 29,
+      "telanganaCount": 10,
+      "topThemes": [
+        {
+          "theme": "Polity & Governance",
+          "paper": "Prelims",
+          "count": 11,
+          "highlights": [
+            "Saying it as it is: on the Supreme Court’s directions to the FSSAI",
+            "Intended consequences: on States, welfare and the SIR",
+            "Fair play: on a hurried delimitation of Lok Sabha constituencies",
+            "Delimitation Bills likely to clear Rajya Sabha, but why Upper House stands to lose"
+          ]
+        },
+        {
+          "theme": "Telangana Economy & Policies",
+          "paper": "Prelims",
+          "count": 9,
+          "highlights": [
+            "Delimitation, women’s quota Bills to boost Telangana’s representation",
+            "Telangana SIR: ECI extends enumeration form deadline to December 5",
+            "Telangana likely to end up as loser after passage of Delimitation Bill?",
+            "Telangana set to unveil new five-year GCC policy"
+          ]
+        },
+        {
+          "theme": "Current Affairs & Essay",
+          "paper": "Prelims",
+          "count": 7,
+          "highlights": [
+            "How the row over the Simon Commission in 1928 provoked a political turmoil in Tamil Nadu",
+            "Devotees question religious identity of police after being told to stop bursting of crackers in Mangaluru",
+            "Passage of women’s quota Bills a victory for dignity, rights of millions of mothers and daughters: PM Modi",
+            "प्रधानमंत्री ने लोकसभा में ऐतिहासिक विधेयकों के पारित होने का स्वागत किया; कहा- 30-40 वर्षों से लंबित आकांक्षाओं की पूर्ति हुई"
+          ]
+        },
+        {
+          "theme": "Indian Economy",
+          "paper": "Prelims",
+          "count": 6,
+          "highlights": [
+            "Telangana oil palm farmers seek Rs 25,000 MSP amid decline in FFB prices",
+            "‘Sizzling’ exports gave GDP growth a lift in Sept quarter. Will it hold?",
+            "GDP growth quickens to 7.9% in Q2 on the back of manufacturing, construction and utilities",
+            "Retail inflation crosses RBI’s 6% limit, food inflation at 9%; interest hikes likely"
+          ]
+        },
+        {
+          "theme": "Science & Technology",
+          "paper": "Prelims",
+          "count": 4,
+          "highlights": [
+            "India’s 5G subscriptions to hit 1.2 billion and data usage to reach 77 GB by 2032",
+            "All eyes on new chairman Jagannath Nayak as Centre splits DRDO leadership",
+            "China tested new space weapon in orbit in October: report",
+            "Has AI cracked the foundations of cryptographic systems?"
+          ]
+        },
+        {
+          "theme": "Environment & Ecology",
+          "paper": "Prelims",
+          "count": 2,
+          "highlights": [
+            "COP31: India welcomes $50 million climate fund pledge, says adaptation needs far greater",
+            "Scientists urge end to impasse over IPCC climate reports"
+          ]
+        }
+      ],
+      "visionIasTopics": [
+        "[Polity & Governance] Saying it as it is: on the Supreme Court’s directions to the FSSAI",
+        "[Polity & Governance] Intended consequences: on States, welfare and the SIR",
+        "[Polity & Governance] Fair play: on a hurried delimitation of Lok Sabha constituencies",
+        "[Polity & Governance] Delimitation Bills likely to clear Rajya Sabha, but why Upper House stands to lose",
+        "[Polity & Governance] How ‘Abdul’ became a trope in India’s political lexicon, from a slur to Parliament",
+        "[Indian Economy] ‘Sizzling’ exports gave GDP growth a lift in Sept quarter. Will it hold?"
+      ],
+      "shineIndiaTopics": [
+        "[Indian Economy] Telangana oil palm farmers seek Rs 25,000 MSP amid decline in FFB prices",
+        "[Telangana Economy & Policies] Delimitation, women’s quota Bills to boost Telangana’s representation",
+        "[Telangana Economy & Policies] Telangana SIR: ECI extends enumeration form deadline to December 5",
+        "[Telangana Economy & Policies] Telangana likely to end up as loser after passage of Delimitation Bill?",
+        "[Telangana Economy & Policies] Telangana set to unveil new five-year GCC policy",
+        "[Telangana Economy & Policies] Telangana Pollution Control Board recommends closure of five industries over eco violations"
+      ]
+    }
+  ]
+}

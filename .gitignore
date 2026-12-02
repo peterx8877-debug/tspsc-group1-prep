@@ -1,0 +1,8 @@
+node_modules/
+dist/
+build_ios/
+ipa_out/
+*.ipa
+.DS_Store
+.env
+.env.local

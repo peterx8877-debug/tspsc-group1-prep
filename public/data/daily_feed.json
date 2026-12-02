@@ -1,0 +1,948 @@
+{
+  "generatedAt": "2026-12-02T09:42:58.385585+05:30",
+  "istDate": "2026-12-02",
+  "aiEnhanced": false,
+  "sourcesChecked": [
+    {
+      "name": "The Hindu (National)",
+      "status": "ok",
+      "count": 12
+    },
+    {
+      "name": "The Hindu (Telangana)",
+      "status": "ok",
+      "count": 11
+    },
+    {
+      "name": "The Hindu (Hyderabad)",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "name": "The Hindu (Editorial)",
+      "status": "ok",
+      "count": 12
+    },
+    {
+      "name": "The Hindu (Economy)",
+      "status": "ok",
+      "count": 12
+    },
+    {
+      "name": "The Hindu (Sci-Tech)",
+      "status": "ok",
+      "count": 12
+    },
+    {
+      "name": "The Hindu (Tech)",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "The Hindu (Environment)",
+      "status": "ok",
+      "count": 11
+    },
+    {
+      "name": "Indian Express (Explained)",
+      "status": "ok",
+      "count": 12
+    },
+    {
+      "name": "Indian Express (Editorials)",
+      "status": "ok",
+      "count": 12
+    },
+    {
+      "name": "Indian Express (Economy)",
+      "status": "ok",
+      "count": 12
+    },
+    {
+      "name": "Telangana Today (State)",
+      "status": "ok",
+      "count": 12
+    },
+    {
+      "name": "Telangana Today (Hyderabad)",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "name": "PIB India",
+      "status": "ok",
+      "count": 12
+    }
+  ],
+  "officialPortals": [
+    {
+      "name": "TGPSC Official Portal",
+      "url": "https://www.tgpsc.gov.in/",
+      "lastChecked": "2026-12-02 09:42 IST",
+      "note": "Live (HTTP 200) — Check Group 1 exam schedules, notifications & syllabus"
+    },
+    {
+      "name": "Telangana State Portal (Socio-Economic Outlook)",
+      "url": "https://www.telangana.gov.in/",
+      "lastChecked": "2026-12-02 09:42 IST",
+      "note": "Live (HTTP 200) — Planning Dept Socio-Economic Outlook & state schemes"
+    },
+    {
+      "name": "Union Budget & Economic Survey",
+      "url": "https://www.indiabudget.gov.in/",
+      "lastChecked": "2026-12-02 09:42 IST",
+      "note": "Live (HTTP 200) — Official Union Budget & Economic Survey documents"
+    },
+    {
+      "name": "NCERT Official e-Books",
+      "url": "https://ncert.nic.in/textbook.php",
+      "lastChecked": "2026-12-02 09:42 IST",
+      "note": "Live (HTTP 200) — Class 11-12 Geography, Sociology & Fine Arts PDFs"
+    },
+    {
+      "name": "Press Information Bureau (PIB)",
+      "url": "https://www.pib.gov.in/",
+      "lastChecked": "2026-12-02 09:42 IST",
+      "note": "Live (HTTP 200) — Official Govt of India releases & cabinet decisions"
+    }
+  ],
+  "items": [
+    {
+      "id": "342a4c659089",
+      "title": "Telangana oil palm farmers seek Rs 25,000 MSP amid decline in FFB prices",
+      "source": "Telangana Today (State)",
+      "editionType": "telangana",
+      "publishedAt": "Tue, 01 Dec 2026 14:41:52 +0000",
+      "url": "https://telanganatoday.com/telangana-oil-palm-farmers-seek-rs-25-000-msp-amid-decline-in-ffb-prices",
+      "paperTags": [
+        "Prelims",
+        "Paper IV (Economy & Dev)"
+      ],
+      "subject": "Indian Economy",
+      "summary": "Oil palm farmers in Telangana are seeking an MSP of Rs 25,000 per tonne for fresh fruit bunches after prices fell from Rs 24,025 to Rs 22,658 following the September 2026 import duty reduction.",
+      "prelimsBullets": [
+        "Source Focus: Telangana Today (State) — mapped to Indian Economy.",
+        "Key Point: Oil palm farmers in Telangana are seeking an MSP of Rs 25,000 per tonne for fresh fruit bunches after prices fell from Rs 24,025 to Rs 22,658 following the Sept"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev) (connect national policy with Telangana state implementation).",
+      "essayTheme": null
+    },
+    {
+      "id": "10f9b5b0f674",
+      "title": "Delimitation, women’s quota Bills to boost Telangana’s representation",
+      "source": "Telangana Today (State)",
+      "editionType": "telangana",
+      "publishedAt": "Tue, 01 Dec 2026 15:05:23 +0000",
+      "url": "https://telanganatoday.com/delimitation-women-s-quota-bills-to-boost-telangana-s-representation",
+      "paperTags": [
+        "Prelims",
+        "Paper IV (Economy & Dev)"
+      ],
+      "subject": "Telangana Economy & Policies",
+      "summary": "Telangana could gain nine Lok Sabha seats and around 60 Assembly seats for women if the Delimitation and Women’s Reservation Bills, passed by the Lok Sabha, become law.",
+      "prelimsBullets": [
+        "Source Focus: Telangana Today (State) — mapped to Telangana Economy & Policies.",
+        "Key Point: Telangana could gain nine Lok Sabha seats and around 60 Assembly seats for women if the Delimitation and Women’s Reservation Bills, passed by the Lok Sabha, bec"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev) (connect national policy with Telangana state implementation).",
+      "essayTheme": null
+    },
+    {
+      "id": "a0b092cb08a9",
+      "title": "Telangana SIR: ECI extends enumeration form deadline to December 5",
+      "source": "Telangana Today (State)",
+      "editionType": "telangana",
+      "publishedAt": "Tue, 01 Dec 2026 16:29:32 +0000",
+      "url": "https://telanganatoday.com/telangana-sir",
+      "paperTags": [
+        "Prelims",
+        "Paper IV (Economy & Dev)"
+      ],
+      "subject": "Telangana Economy & Policies",
+      "summary": "The Election Commission of India has extended Telangana's SIR enumeration form distribution and collection deadline to December 5. Other deadlines remain unchanged, with the final electoral roll scheduled for publication on December 22. Around 59,000 completed forms have been returned",
+      "prelimsBullets": [
+        "Source Focus: Telangana Today (State) — mapped to Telangana Economy & Policies.",
+        "Key Point: The Election Commission of India has extended Telangana's SIR enumeration form distribution and collection deadline to December 5. Other deadlines remain unchan"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev) (connect national policy with Telangana state implementation).",
+      "essayTheme": null
+    },
+    {
+      "id": "a543487ea7df",
+      "title": "Telangana likely to end up as loser after passage of Delimitation Bill?",
+      "source": "The Hindu (Telangana)",
+      "editionType": "telangana",
+      "publishedAt": "Tue, 01 Dec 2026 22:39:45 +0530",
+      "url": "https://www.thehindu.com/news/national/telangana/telangana-likely-to-end-up-as-loser-after-passage-of-delimitation-bill/article71765003.ece",
+      "paperTags": [
+        "Prelims",
+        "Paper IV (Economy & Dev)"
+      ],
+      "subject": "Telangana Economy & Policies",
+      "summary": "Implementation of APRA assurance would have taken total seats past 225",
+      "prelimsBullets": [
+        "Source Focus: The Hindu (Telangana) — mapped to Telangana Economy & Policies.",
+        "Key Point: Implementation of APRA assurance would have taken total seats past 225"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev) (connect national policy with Telangana state implementation).",
+      "essayTheme": null
+    },
+    {
+      "id": "c11c3dd72bd3",
+      "title": "Telangana set to unveil new five-year GCC policy",
+      "source": "The Hindu (Telangana)",
+      "editionType": "telangana",
+      "publishedAt": "Tue, 01 Dec 2026 21:46:33 +0530",
+      "url": "https://www.thehindu.com/news/cities/Hyderabad/telangana-set-to-unveil-new-five-year-gcc-policy/article71765394.ece",
+      "paperTags": [
+        "Prelims",
+        "Paper IV (Economy & Dev)"
+      ],
+      "subject": "Telangana Economy & Policies",
+      "summary": "Eyes ₹30,000 cr. investment, creation of over 2 lakh jobs during the policy term and take GCCs beyond Hyderabad to emerging locations across State",
+      "prelimsBullets": [
+        "Source Focus: The Hindu (Telangana) — mapped to Telangana Economy & Policies.",
+        "Key Point: Eyes ₹30,000 cr. investment, creation of over 2 lakh jobs during the policy term and take GCCs beyond Hyderabad to emerging locations across State"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev) (connect national policy with Telangana state implementation).",
+      "essayTheme": null
+    },
+    {
+      "id": "e01e7fe882b0",
+      "title": "Telangana Pollution Control Board recommends closure of five industries over eco violations",
+      "source": "The Hindu (Hyderabad)",
+      "editionType": "telangana",
+      "publishedAt": "Tue, 01 Dec 2026 21:32:58 +0530",
+      "url": "https://www.thehindu.com/news/cities/Hyderabad/telangana-pollution-control-board-recommends-closure-of-five-industries-over-eco-violations/article71765358.ece",
+      "paperTags": [
+        "Prelims",
+        "Paper IV (Economy & Dev)"
+      ],
+      "subject": "Telangana Economy & Policies",
+      "summary": "The Task Force Committee meeting also recommends regulatory action against 15 other industries",
+      "prelimsBullets": [
+        "Source Focus: The Hindu (Hyderabad) — mapped to Telangana Economy & Policies.",
+        "Key Point: The Task Force Committee meeting also recommends regulatory action against 15 other industries"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev) (connect national policy with Telangana state implementation).",
+      "essayTheme": null
+    },
+    {
+      "id": "9bfdf79c41a4",
+      "title": "Sridhar Babu calls for political unity to make Invest Telangana Summit 2026 a success",
+      "source": "Telangana Today (State)",
+      "editionType": "telangana",
+      "publishedAt": "Tue, 01 Dec 2026 17:04:34 +0000",
+      "url": "https://telanganatoday.com/sridhar-babu-seeks-investor-mous-2",
+      "paperTags": [
+        "Prelims",
+        "Paper IV (Economy & Dev)"
+      ],
+      "subject": "Telangana Economy & Policies",
+      "summary": "IT Minister D. Sridhar Babu urged public representatives across party lines to support the Invest Telangana Global Summit 2026. He asked them to identify potential investors, encourage industrial participation and facilitate MoUs to attract investments and generate employment",
+      "prelimsBullets": [
+        "Source Focus: Telangana Today (State) — mapped to Telangana Economy & Policies.",
+        "Key Point: IT Minister D. Sridhar Babu urged public representatives across party lines to support the Invest Telangana Global Summit 2026. He asked them to identify potent"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev) (connect national policy with Telangana state implementation).",
+      "essayTheme": null
+    },
+    {
+      "id": "e809dc1f2f93",
+      "title": "BRS MP Ravichandra slams TDP MP over remarks on Telangana formation",
+      "source": "Telangana Today (State)",
+      "editionType": "telangana",
+      "publishedAt": "Tue, 01 Dec 2026 16:46:38 +0000",
+      "url": "https://telanganatoday.com/ravichandra-condemns-tdp-mp-s-telangana-remarks",
+      "paperTags": [
+        "Prelims",
+        "Paper IV (Economy & Dev)"
+      ],
+      "subject": "Telangana Economy & Policies",
+      "summary": "BRS MP Vaddiraju Ravichandra condemned TDP MP Lavu Sri Krishna Devarayalu's remarks on Telangana's formation, accusing Congress and BJP MPs of remaining silent. He recalled earlier controversial comments by BJP MP Tejasvi Surya and defended the BRS's position",
+      "prelimsBullets": [
+        "Source Focus: Telangana Today (State) — mapped to Telangana Economy & Policies.",
+        "Key Point: BRS MP Vaddiraju Ravichandra condemned TDP MP Lavu Sri Krishna Devarayalu's remarks on Telangana's formation, accusing Congress and BJP MPs of remaining silent."
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev) (connect national policy with Telangana state implementation).",
+      "essayTheme": null
+    },
+    {
+      "id": "eef4c792a518",
+      "title": "Congress draws BRS ire for showing Telangana as part of undivided AP",
+      "source": "Telangana Today (State)",
+      "editionType": "telangana",
+      "publishedAt": "Tue, 01 Dec 2026 15:22:35 +0000",
+      "url": "https://telanganatoday.com/congress-draws-brs-ire-for-showing-telangana-as-part-of-undivided-ap",
+      "paperTags": [
+        "Prelims",
+        "Paper IV (Economy & Dev)"
+      ],
+      "subject": "Telangana Economy & Policies",
+      "summary": "The Bharat Rashtra Samithi criticised the Congress after its official X video on delimitation allegedly showed Telangana as part of undivided Andhra Pradesh, demanding an immediate and unconditional apology.",
+      "prelimsBullets": [
+        "Source Focus: Telangana Today (State) — mapped to Telangana Economy & Policies.",
+        "Key Point: The Bharat Rashtra Samithi criticised the Congress after its official X video on delimitation allegedly showed Telangana as part of undivided Andhra Pradesh, de"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev) (connect national policy with Telangana state implementation).",
+      "essayTheme": null
+    },
+    {
+      "id": "4f02479ada9c",
+      "title": "BRS seeks action against Agriculture varsity VC",
+      "source": "Telangana Today (State)",
+      "editionType": "telangana",
+      "publishedAt": "Tue, 01 Dec 2026 13:28:08 +0000",
+      "url": "https://telanganatoday.com/brs-seeks-action-against-agriculture-varsity-vc",
+      "paperTags": [
+        "Prelims",
+        "Paper IV (Economy & Dev)"
+      ],
+      "subject": "Telangana Economy & Policies",
+      "summary": "Errolla Srinivas demanded action against Professor Jayashankar Telangana Agricultural University Vice-Chancellor Aldas Janaiah over a woman assistant professor’s complaints, alleging that supporters of her 20-day protest were being harassed.",
+      "prelimsBullets": [
+        "Source Focus: Telangana Today (State) — mapped to Telangana Economy & Policies.",
+        "Key Point: Errolla Srinivas demanded action against Professor Jayashankar Telangana Agricultural University Vice-Chancellor Aldas Janaiah over a woman assistant professor’"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev) (connect national policy with Telangana state implementation).",
+      "essayTheme": null
+    },
+    {
+      "id": "9ccabac8f6e3",
+      "title": "Saying it as it is: on the Supreme Court’s directions to the FSSAI",
+      "source": "The Hindu (Editorial)",
+      "editionType": "editorial",
+      "publishedAt": "Mon, 30 Nov 2026 10:36:14 +0530",
+      "url": "https://www.thehindu.com/opinion/editorial/saying-it-as-it-is-on-the-supreme-courts-directions-to-the-fssai/article71757756.ece",
+      "paperTags": [
+        "Prelims",
+        "Paper III (Society & Polity)",
+        "Paper I (Essay)"
+      ],
+      "subject": "Polity & Governance",
+      "summary": "The Supreme Court’s directions to FSSAI must be implemented immediately",
+      "prelimsBullets": [
+        "Source Focus: The Hindu (Editorial) — mapped to Polity & Governance.",
+        "Key Point: The Supreme Court’s directions to FSSAI must be implemented immediately"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper III (Society & Polity), Paper I (Essay) (connect national policy with Telangana state implementation).",
+      "essayTheme": "Polity & Governance"
+    },
+    {
+      "id": "cb475fb3fe44",
+      "title": "Intended consequences: on States, welfare and the SIR",
+      "source": "The Hindu (Editorial)",
+      "editionType": "editorial",
+      "publishedAt": "Tue, 01 Dec 2026 23:09:50 +0530",
+      "url": "https://www.thehindu.com/opinion/editorial/intended-consequences-on-states-welfare-and-the-sir/article71766328.ece",
+      "paperTags": [
+        "Prelims",
+        "Paper III (Society & Polity)",
+        "Paper I (Essay)"
+      ],
+      "subject": "Polity & Governance",
+      "summary": "The Supreme Court must bar States from linking welfare and governance to the SIR",
+      "prelimsBullets": [
+        "Source Focus: The Hindu (Editorial) — mapped to Polity & Governance.",
+        "Key Point: The Supreme Court must bar States from linking welfare and governance to the SIR"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper III (Society & Polity), Paper I (Essay) (connect national policy with Telangana state implementation).",
+      "essayTheme": "Polity & Governance"
+    },
+    {
+      "id": "c19712d9f77d",
+      "title": "Fair play: on a hurried delimitation of Lok Sabha constituencies",
+      "source": "The Hindu (Editorial)",
+      "editionType": "editorial",
+      "publishedAt": "Sat, 28 Nov 2026 00:03:51 +0530",
+      "url": "https://www.thehindu.com/opinion/editorial/fair-play-on-a-hurried-delimitation-of-lok-sabha-constituencies/article71751034.ece",
+      "paperTags": [
+        "Prelims",
+        "Paper III (Society & Polity)",
+        "Paper I (Essay)"
+      ],
+      "subject": "Polity & Governance",
+      "summary": "The government must build consensus on delimitation",
+      "prelimsBullets": [
+        "Source Focus: The Hindu (Editorial) — mapped to Polity & Governance.",
+        "Key Point: The government must build consensus on delimitation"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper III (Society & Polity), Paper I (Essay) (connect national policy with Telangana state implementation).",
+      "essayTheme": "Polity & Governance"
+    },
+    {
+      "id": "2d4938836be0",
+      "title": "Delimitation Bills likely to clear Rajya Sabha, but why Upper House stands to lose",
+      "source": "Indian Express (Explained)",
+      "editionType": "editorial",
+      "publishedAt": "Wed, 02 Dec 2026 00:28:26 +0000",
+      "url": "https://indianexpress.com/article/explained/explained-politics/rajya-sabha-delimitation-bills-numbers-impact-10986973/",
+      "paperTags": [
+        "Prelims",
+        "Paper III (Society & Polity)",
+        "Paper I (Essay)"
+      ],
+      "subject": "Polity & Governance",
+      "summary": "Delimitation Bills likely to clear Rajya Sabha, but why Upper House stands to lose",
+      "prelimsBullets": [
+        "Source Focus: Indian Express (Explained) — mapped to Polity & Governance.",
+        "Key Point: Delimitation Bills likely to clear Rajya Sabha, but why Upper House stands to lose"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper III (Society & Polity), Paper I (Essay) (connect national policy with Telangana state implementation).",
+      "essayTheme": "Polity & Governance"
+    },
+    {
+      "id": "858cb409abcc",
+      "title": "How ‘Abdul’ became a trope in India’s political lexicon, from a slur to Parliament",
+      "source": "Indian Express (Explained)",
+      "editionType": "editorial",
+      "publishedAt": "Tue, 01 Dec 2026 08:30:59 +0000",
+      "url": "https://indianexpress.com/article/explained/explained-politics/how-abdul-became-a-trope-owaisi-amit-shah-10986380/",
+      "paperTags": [
+        "Prelims",
+        "Paper III (Society & Polity)",
+        "Paper I (Essay)"
+      ],
+      "subject": "Polity & Governance",
+      "summary": "How ‘Abdul’ became a trope in India’s political lexicon, from a slur to Parliament",
+      "prelimsBullets": [
+        "Source Focus: Indian Express (Explained) — mapped to Polity & Governance.",
+        "Key Point: How ‘Abdul’ became a trope in India’s political lexicon, from a slur to Parliament"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper III (Society & Polity), Paper I (Essay) (connect national policy with Telangana state implementation).",
+      "essayTheme": "Polity & Governance"
+    },
+    {
+      "id": "f613c4491257",
+      "title": "‘Sizzling’ exports gave GDP growth a lift in Sept quarter. Will it hold?",
+      "source": "Indian Express (Explained)",
+      "editionType": "editorial",
+      "publishedAt": "Tue, 01 Dec 2026 07:26:53 +0000",
+      "url": "https://indianexpress.com/article/explained/explained-economics/sizzling-exports-gave-gdp-growth-a-lift-in-sept-quarter-will-it-hold-10986184/",
+      "paperTags": [
+        "Prelims",
+        "Paper IV (Economy & Dev)",
+        "Paper I (Essay)"
+      ],
+      "subject": "Indian Economy",
+      "summary": "‘Sizzling’ exports gave GDP growth a lift in Sept quarter. Will it hold?",
+      "prelimsBullets": [
+        "Source Focus: Indian Express (Explained) — mapped to Indian Economy.",
+        "Key Point: ‘Sizzling’ exports gave GDP growth a lift in Sept quarter. Will it hold?"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev), Paper I (Essay) (connect national policy with Telangana state implementation).",
+      "essayTheme": "Indian Economy"
+    },
+    {
+      "id": "2b28d3dad19d",
+      "title": "Special Parliament session on delimitation LIVE: Lok Sabha clears Bills with 363 votes in favour; Rajya Sabha debate today",
+      "source": "The Hindu (National)",
+      "editionType": "national",
+      "publishedAt": "Wed, 02 Dec 2026 09:16:01 +0530",
+      "url": "https://www.thehindu.com/news/national/special-parliament-session-on-delimitation-bill-cleared-in-lok-sabha-rajya-sabha-debate-live-updates-december-2-2026/article71767649.ece",
+      "paperTags": [
+        "Prelims",
+        "Paper III (Society & Polity)"
+      ],
+      "subject": "Polity & Governance",
+      "summary": "The Bills will now be taken up in the Rajya Sabha, with 16 hours allotted for discussion",
+      "prelimsBullets": [
+        "Source Focus: The Hindu (National) — mapped to Polity & Governance.",
+        "Key Point: The Bills will now be taken up in the Rajya Sabha, with 16 hours allotted for discussion"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper III (Society & Polity) (connect national policy with Telangana state implementation).",
+      "essayTheme": null
+    },
+    {
+      "id": "c7d18e1a7feb",
+      "title": "Delimitation Bill Parliament session: Key developments on Day 2",
+      "source": "The Hindu (National)",
+      "editionType": "national",
+      "publishedAt": "Wed, 02 Dec 2026 08:28:31 +0530",
+      "url": "https://www.thehindu.com/news/national/delimitation-bill-parliament-session-key-developments-on-day2/article71765138.ece",
+      "paperTags": [
+        "Prelims",
+        "Paper III (Society & Polity)"
+      ],
+      "subject": "Polity & Governance",
+      "summary": "The Delimitation Bill was passed in the Lok Sabha with a two-thirds majority: 363 votes in favour and 166 votes against",
+      "prelimsBullets": [
+        "Source Focus: The Hindu (National) — mapped to Polity & Governance.",
+        "Key Point: The Delimitation Bill was passed in the Lok Sabha with a two-thirds majority: 363 votes in favour and 166 votes against"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper III (Society & Polity) (connect national policy with Telangana state implementation).",
+      "essayTheme": null
+    },
+    {
+      "id": "d5ba8ea82d9b",
+      "title": "Delimitation Bill passes the Lok Sabha test with a 363-166 vote margin",
+      "source": "The Hindu (National)",
+      "editionType": "national",
+      "publishedAt": "Wed, 02 Dec 2026 07:19:00 +0530",
+      "url": "https://www.thehindu.com/news/national/delimitation-bill-passes-the-lok-sabha-test-with-a-363-166-vote-margin/article71766537.ece",
+      "paperTags": [
+        "Prelims",
+        "Paper III (Society & Polity)"
+      ],
+      "subject": "Polity & Governance",
+      "summary": "Bill expands Lok Sabha from 543 to 850 seats, paves the way for nationwide delimitation, women’s reservation in legislatures; Opposition says some MPs were “held hostage”, prevented from voting; DMK, NCP (SP) defend vote in favour; cross-voting, absenteeism whittles down Opposition tally",
+      "prelimsBullets": [
+        "Source Focus: The Hindu (National) — mapped to Polity & Governance.",
+        "Key Point: Bill expands Lok Sabha from 543 to 850 seats, paves the way for nationwide delimitation, women’s reservation in legislatures; Opposition says some MPs were “hel"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper III (Society & Polity) (connect national policy with Telangana state implementation).",
+      "essayTheme": null
+    },
+    {
+      "id": "28b04be1774a",
+      "title": "Vote for the Delimitation Bill is not to settle scores with the Congress, says Stalin",
+      "source": "The Hindu (National)",
+      "editionType": "national",
+      "publishedAt": "Wed, 02 Dec 2026 09:30:16 +0530",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/dmk-president-stalin-video-message-on-the-passage-of-delimitation-bills/article71767767.ece",
+      "paperTags": [
+        "Prelims",
+        "Paper III (Society & Polity)"
+      ],
+      "subject": "Polity & Governance",
+      "summary": "Stalin says DMK will oppose any attempt to manipulate delimitation for BJP’s benefit",
+      "prelimsBullets": [
+        "Source Focus: The Hindu (National) — mapped to Polity & Governance.",
+        "Key Point: Stalin says DMK will oppose any attempt to manipulate delimitation for BJP’s benefit"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper III (Society & Polity) (connect national policy with Telangana state implementation).",
+      "essayTheme": null
+    },
+    {
+      "id": "f15bf5ba1aac",
+      "title": "Devotees question religious identity of police after being told to stop bursting of crackers in Mangaluru",
+      "source": "The Hindu (National)",
+      "editionType": "national",
+      "publishedAt": "Wed, 02 Dec 2026 09:33:50 +0530",
+      "url": "https://www.thehindu.com/news/cities/Mangalore/devotees-question-religious-identity-of-police-after-being-told-to-stop-bursting-of-crackers-in-mangaluru/article71763904.ece",
+      "paperTags": [
+        "Prelims",
+        "Paper I (Essay)"
+      ],
+      "subject": "Current Affairs & Essay",
+      "summary": "People were bursting crackers during the procession of the deity of a temple on the occasion of deepotsavam (festival of lights)",
+      "prelimsBullets": [
+        "Source Focus: The Hindu (National) — mapped to Current Affairs & Essay.",
+        "Key Point: People were bursting crackers during the procession of the deity of a temple on the occasion of deepotsavam (festival of lights)"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper I (Essay) (connect national policy with Telangana state implementation).",
+      "essayTheme": "Current Affairs & Essay"
+    },
+    {
+      "id": "9f1699d4ff81",
+      "title": "Passage of women’s quota Bills a victory for dignity, rights of millions of mothers and daughters: PM Modi",
+      "source": "The Hindu (National)",
+      "editionType": "national",
+      "publishedAt": "Wed, 02 Dec 2026 09:31:28 +0530",
+      "url": "https://www.thehindu.com/news/national/pm-modi-on-passing-of-bills-in-lok-sabha/article71767755.ece",
+      "paperTags": [
+        "Prelims",
+        "Paper I (Essay)"
+      ],
+      "subject": "Current Affairs & Essay",
+      "summary": "PM Modi said “Women are virtuous, noble and revered as mothers of the world, O King, they sustain this earth, with its forests and gardens”",
+      "prelimsBullets": [
+        "Source Focus: The Hindu (National) — mapped to Current Affairs & Essay.",
+        "Key Point: PM Modi said “Women are virtuous, noble and revered as mothers of the world, O King, they sustain this earth, with its forests and gardens”"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper I (Essay) (connect national policy with Telangana state implementation).",
+      "essayTheme": "Current Affairs & Essay"
+    },
+    {
+      "id": "bb19c8f01cb2",
+      "title": "GDP growth quickens to 7.9% in Q2 on the back of manufacturing, construction and utilities",
+      "source": "The Hindu (Economy)",
+      "editionType": "economy",
+      "publishedAt": "Mon, 30 Nov 2026 21:01:36 +0530",
+      "url": "https://www.thehindu.com/business/Economy/indias-gdp-grows-79-in-july-september-2026-quarter-fy/article71760815.ece",
+      "paperTags": [
+        "Prelims",
+        "Paper IV (Economy & Dev)"
+      ],
+      "subject": "Indian Economy",
+      "summary": "Economists expect the strong GDP ‌growth ⁠will give the RBI room to ⁠raise rates for a second consecutive meeting later this week to counter rising inflation.",
+      "prelimsBullets": [
+        "Source Focus: The Hindu (Economy) — mapped to Indian Economy.",
+        "Key Point: Economists expect the strong GDP ‌growth ⁠will give the RBI room to ⁠raise rates for a second consecutive meeting later this week to counter rising inflation."
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev) (connect national policy with Telangana state implementation).",
+      "essayTheme": null
+    },
+    {
+      "id": "98c273291b6f",
+      "title": "Retail inflation crosses RBI’s 6% limit, food inflation at 9%; interest hikes likely",
+      "source": "Indian Express (Economy)",
+      "editionType": "economy",
+      "publishedAt": "Thu, 12 Nov 2026 10:39:32 +0000",
+      "url": "https://indianexpress.com/article/business/economy/household-inflation-crosses-6-percent-rbi-rate-hike-10960140/",
+      "paperTags": [
+        "Prelims",
+        "Paper IV (Economy & Dev)"
+      ],
+      "subject": "Indian Economy",
+      "summary": "Retail inflation crosses RBI’s 6% limit, food inflation at 9%; interest hikes likely",
+      "prelimsBullets": [
+        "Source Focus: Indian Express (Economy) — mapped to Indian Economy.",
+        "Key Point: Retail inflation crosses RBI’s 6% limit, food inflation at 9%; interest hikes likely"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev) (connect national policy with Telangana state implementation).",
+      "essayTheme": null
+    },
+    {
+      "id": "a747aab9dd0a",
+      "title": "Centre’s GST collections jump 27% to ₹2.16 lakh crore in November, reflecting festive season activity",
+      "source": "The Hindu (Economy)",
+      "editionType": "economy",
+      "publishedAt": "Tue, 01 Dec 2026 15:28:21 +0530",
+      "url": "https://www.thehindu.com/business/Economy/gross-gst-mop-up-rises-27-to-over-216-lakh-crore-in-november/article71764021.ece",
+      "paperTags": [
+        "Prelims",
+        "Paper IV (Economy & Dev)"
+      ],
+      "subject": "Indian Economy",
+      "summary": "During April-November of FY27, gross GST mop-up grew 15% to over ₹16.94 lakh crore",
+      "prelimsBullets": [
+        "Source Focus: The Hindu (Economy) — mapped to Indian Economy.",
+        "Key Point: During April-November of FY27, gross GST mop-up grew 15% to over ₹16.94 lakh crore"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev) (connect national policy with Telangana state implementation).",
+      "essayTheme": null
+    },
+    {
+      "id": "0c3a56e6e6d7",
+      "title": "GDP growth beats RBI forecast again but interest rate hike looms on Friday",
+      "source": "Indian Express (Economy)",
+      "editionType": "economy",
+      "publishedAt": "Mon, 30 Nov 2026 10:42:40 +0000",
+      "url": "https://indianexpress.com/article/business/economy/gdp-growth-rate-indian-economy-grows-7-9-in-july-september-quarter-beats-rbi-forecast-10984906/",
+      "paperTags": [
+        "Prelims",
+        "Paper IV (Economy & Dev)"
+      ],
+      "subject": "Indian Economy",
+      "summary": "GDP growth beats RBI forecast again but interest rate hike looms on Friday",
+      "prelimsBullets": [
+        "Source Focus: Indian Express (Economy) — mapped to Indian Economy.",
+        "Key Point: GDP growth beats RBI forecast again but interest rate hike looms on Friday"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev) (connect national policy with Telangana state implementation).",
+      "essayTheme": null
+    },
+    {
+      "id": "7ed40c7d8fdd",
+      "title": "Who foots the bill for money lost to phishers",
+      "source": "The Hindu (Economy)",
+      "editionType": "economy",
+      "publishedAt": "Sun, 29 Nov 2026 07:30:41 +0530",
+      "url": "https://www.thehindu.com/business/Economy/who-foots-the-bill-for-money-lost-to-phishers/article71756772.ece",
+      "paperTags": [
+        "Prelims",
+        "Paper III (Society & Polity)"
+      ],
+      "subject": "Polity & Governance",
+      "summary": "The bank must resolve the complaint and determine liability within 90 days. The burden of establishing customer liability, however, rests with the bank",
+      "prelimsBullets": [
+        "Source Focus: The Hindu (Economy) — mapped to Polity & Governance.",
+        "Key Point: The bank must resolve the complaint and determine liability within 90 days. The burden of establishing customer liability, however, rests with the bank"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper III (Society & Polity) (connect national policy with Telangana state implementation).",
+      "essayTheme": null
+    },
+    {
+      "id": "1007d16b6c09",
+      "title": "Has AI cracked the foundations of cryptographic systems?",
+      "source": "The Hindu (Tech)",
+      "editionType": "scitech",
+      "publishedAt": "Wed, 02 Dec 2026 09:36:49 +0530",
+      "url": "https://www.thehindu.com/sci-tech/technology/has-anthropics-ai-cracked-the-foundations-of-cryptographic-systems/article71767797.ece",
+      "paperTags": [
+        "Prelims",
+        "Paper V (S&T & DI)"
+      ],
+      "subject": "Science & Technology",
+      "summary": "While a stable and powerful quantum computer, using a specific method called Shor’s algorithm, can break RSA-2048 and ECC encryption systems, classical computers simply can’t. That’s why, when the rumour mill began to grind over the weekend, security experts were worried about the Pandora’s box this new capability...",
+      "prelimsBullets": [
+        "Source Focus: The Hindu (Tech) — mapped to Science & Technology.",
+        "Key Point: While a stable and powerful quantum computer, using a specific method called Shor’s algorithm, can break RSA-2048 and ECC encryption systems, classical computer"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper V (S&T & DI) (connect national policy with Telangana state implementation).",
+      "essayTheme": null
+    },
+    {
+      "id": "9798089ab049",
+      "title": "India’s 5G subscriptions to hit 1.2 billion and data usage to reach 77 GB by 2032",
+      "source": "The Hindu (Tech)",
+      "editionType": "scitech",
+      "publishedAt": "Mon, 30 Nov 2026 16:16:54 +0530",
+      "url": "https://www.thehindu.com/sci-tech/technology/indias-5g-subscriptions-to-hit-12-billion-and-data-usage-to-reach-77-gb-by-2032/article71760636.ece",
+      "paperTags": [
+        "Prelims",
+        "Paper V (S&T & DI)"
+      ],
+      "subject": "Science & Technology",
+      "summary": "With rapid 5G adoption, India’s 5G subscriptions are forecast to expand from 570 million in 2026 to 1.2 billion by 2032",
+      "prelimsBullets": [
+        "Source Focus: The Hindu (Tech) — mapped to Science & Technology.",
+        "Key Point: With rapid 5G adoption, India’s 5G subscriptions are forecast to expand from 570 million in 2026 to 1.2 billion by 2032"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper V (S&T & DI) (connect national policy with Telangana state implementation).",
+      "essayTheme": null
+    },
+    {
+      "id": "c75290a0e88d",
+      "title": "COP31: India welcomes $50 million climate fund pledge, says adaptation needs far greater",
+      "source": "The Hindu (Environment)",
+      "editionType": "scitech",
+      "publishedAt": "Fri, 27 Nov 2026 19:00:34 +0530",
+      "url": "https://www.thehindu.com/news/national/cop31-india-welcomes-50-million-climate-fund-pledge-says-adaptation-needs-far-greater/article71750462.ece",
+      "paperTags": [
+        "Prelims",
+        "Paper V (S&T & DI)"
+      ],
+      "subject": "Environment & Ecology",
+      "summary": "He said India would continue to push for enhanced financial support, transparency in delivery and implementation of existing commitments, particularly for the poorest and most climate-vulnerable countries.",
+      "prelimsBullets": [
+        "Source Focus: The Hindu (Environment) — mapped to Environment & Ecology.",
+        "Key Point: He said India would continue to push for enhanced financial support, transparency in delivery and implementation of existing commitments, particularly for the p"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper V (S&T & DI) (connect national policy with Telangana state implementation).",
+      "essayTheme": null
+    },
+    {
+      "id": "d365d9828a3a",
+      "title": "All eyes on new chairman Jagannath Nayak as Centre splits DRDO leadership",
+      "source": "The Hindu (Sci-Tech)",
+      "editionType": "scitech",
+      "publishedAt": "Wed, 02 Dec 2026 08:27:09 +0530",
+      "url": "https://www.thehindu.com/sci-tech/science/all-eyes-on-new-chairman-jagannath-nayak-as-centre-splits-drdo-leadership/article71767712.ece",
+      "paperTags": [
+        "Prelims",
+        "Paper V (S&T & DI)"
+      ],
+      "subject": "Science & Technology",
+      "summary": "Jagannath Nayak assumes the DRDO’s helm at a time when India is summiting some new peaks in indigenous weapons development even while remaining the world’s second-largest arms importer — 8.2% of all international imports in 2021-2025",
+      "prelimsBullets": [
+        "Source Focus: The Hindu (Sci-Tech) — mapped to Science & Technology.",
+        "Key Point: Jagannath Nayak assumes the DRDO’s helm at a time when India is summiting some new peaks in indigenous weapons development even while remaining the world’s seco"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper V (S&T & DI) (connect national policy with Telangana state implementation).",
+      "essayTheme": null
+    },
+    {
+      "id": "0408712a3814",
+      "title": "China tested new space weapon in orbit in October: report",
+      "source": "The Hindu (Sci-Tech)",
+      "editionType": "scitech",
+      "publishedAt": "Wed, 02 Dec 2026 01:23:15 +0530",
+      "url": "https://www.thehindu.com/sci-tech/science/china-tested-new-space-weapon-in-orbit-in-october-report/article71766747.ece",
+      "paperTags": [
+        "Prelims",
+        "Paper V (S&T & DI)"
+      ],
+      "subject": "Science & Technology",
+      "summary": "The ‌test did not create a debris field that would endanger other spacecraft, two people said; a Pentagon official confirmed the department was ‌aware of China’s space weapon test",
+      "prelimsBullets": [
+        "Source Focus: The Hindu (Sci-Tech) — mapped to Science & Technology.",
+        "Key Point: The ‌test did not create a debris field that would endanger other spacecraft, two people said; a Pentagon official confirmed the department was ‌aware of China’"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper V (S&T & DI) (connect national policy with Telangana state implementation).",
+      "essayTheme": null
+    },
+    {
+      "id": "8a5972976f9f",
+      "title": "प्रधानमंत्री ने लोकसभा में ऐतिहासिक विधेयकों के पारित होने का स्वागत किया; कहा- 30-40 वर्षों से लंबित आकांक्षाओं की पूर्ति हुई",
+      "source": "PIB India",
+      "editionType": "official",
+      "publishedAt": "2026-12-02",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344582",
+      "paperTags": [
+        "Prelims",
+        "Paper I (Essay)"
+      ],
+      "subject": "Current Affairs & Essay",
+      "summary": "प्रधानमंत्री ने लोकसभा में ऐतिहासिक विधेयकों के पारित होने का स्वागत किया; कहा- 30-40 वर्षों से लंबित आकांक्षाओं की पूर्ति हुई",
+      "prelimsBullets": [
+        "Source Focus: PIB India — mapped to Current Affairs & Essay.",
+        "Key Point: प्रधानमंत्री ने लोकसभा में ऐतिहासिक विधेयकों के पारित होने का स्वागत किया; कहा- 30-40 वर्षों से लंबित आकांक्षाओं की पूर्ति हुई"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper I (Essay) (connect national policy with Telangana state implementation).",
+      "essayTheme": "Current Affairs & Essay"
+    },
+    {
+      "id": "862856521845",
+      "title": "भारत की राष्ट्रपति नागालैंड के किसामा में 27वें हॉर्नबिल महोत्सव के उद्घाटन समारोह में शामिल हुईं",
+      "source": "PIB India",
+      "editionType": "official",
+      "publishedAt": "2026-12-02",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344558",
+      "paperTags": [
+        "Prelims",
+        "Paper I (Essay)"
+      ],
+      "subject": "Current Affairs & Essay",
+      "summary": "भारत की राष्ट्रपति नागालैंड के किसामा में 27वें हॉर्नबिल महोत्सव के उद्घाटन समारोह में शामिल हुईं",
+      "prelimsBullets": [
+        "Source Focus: PIB India — mapped to Current Affairs & Essay.",
+        "Key Point: भारत की राष्ट्रपति नागालैंड के किसामा में 27वें हॉर्नबिल महोत्सव के उद्घाटन समारोह में शामिल हुईं"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper I (Essay) (connect national policy with Telangana state implementation).",
+      "essayTheme": "Current Affairs & Essay"
+    },
+    {
+      "id": "90b669e9688c",
+      "title": "सीएआरआई झांसी में रसौषधियों पर राष्ट्रीय सम्मेलन शुरू, साथ ही सीसीआरएएस अभ्युदय दर्शन 2026 का आयोजन",
+      "source": "PIB India",
+      "editionType": "official",
+      "publishedAt": "2026-12-02",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344548",
+      "paperTags": [
+        "Prelims",
+        "Paper I (Essay)"
+      ],
+      "subject": "Current Affairs & Essay",
+      "summary": "सीएआरआई झांसी में रसौषधियों पर राष्ट्रीय सम्मेलन शुरू, साथ ही सीसीआरएएस अभ्युदय दर्शन 2026 का आयोजन",
+      "prelimsBullets": [
+        "Source Focus: PIB India — mapped to Current Affairs & Essay.",
+        "Key Point: सीएआरआई झांसी में रसौषधियों पर राष्ट्रीय सम्मेलन शुरू, साथ ही सीसीआरएएस अभ्युदय दर्शन 2026 का आयोजन"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper I (Essay) (connect national policy with Telangana state implementation).",
+      "essayTheme": "Current Affairs & Essay"
+    },
+    {
+      "id": "213d804615d3",
+      "title": "सीएक्यूएम की 144वीं प्रवर्तन कार्य बल बैठक में एनसीआर में अनुपालन स्थिति एवं प्रवर्तन कार्रवाइयों की समीक्षा हुई",
+      "source": "PIB India",
+      "editionType": "official",
+      "publishedAt": "2026-12-02",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344538",
+      "paperTags": [
+        "Prelims",
+        "Paper I (Essay)"
+      ],
+      "subject": "Current Affairs & Essay",
+      "summary": "सीएक्यूएम की 144वीं प्रवर्तन कार्य बल बैठक में एनसीआर में अनुपालन स्थिति एवं प्रवर्तन कार्रवाइयों की समीक्षा हुई",
+      "prelimsBullets": [
+        "Source Focus: PIB India — mapped to Current Affairs & Essay.",
+        "Key Point: सीएक्यूएम की 144वीं प्रवर्तन कार्य बल बैठक में एनसीआर में अनुपालन स्थिति एवं प्रवर्तन कार्रवाइयों की समीक्षा हुई"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper I (Essay) (connect national policy with Telangana state implementation).",
+      "essayTheme": "Current Affairs & Essay"
+    }
+  ],
+  "dailyMcqs": [
+    {
+      "id": "daily-2026-12-02-1",
+      "subject": "Indian Economy",
+      "bookId": "ca-monthly-compilations",
+      "paper": "Prelims",
+      "difficulty": "Moderate",
+      "type": "single",
+      "stem": "[Daily CA • 2026-12-02] \"Telangana oil palm farmers seek Rs 25,000 MSP amid decline in FFB prices\" — Which TSPSC Group 1 syllabus domain & paper does this development primarily fall under?",
+      "options": [
+        "Indian Economy",
+        "Polity & Governance",
+        "Telangana Economy & Policies",
+        "Science & Technology"
+      ],
+      "correctIndex": 0,
+      "explanation": "Oil palm farmers in Telangana are seeking an MSP of Rs 25,000 per tonne for fresh fruit bunches after prices fell from Rs 24,025 to Rs 22,658 following the September 2026 import duty reduction. (Source: Telangana Today (State)). Mapped to Prelims, Paper IV (Economy & Dev).",
+      "sourceTag": "Auto-Updated • Telangana Today (State)"
+    },
+    {
+      "id": "daily-2026-12-02-2",
+      "subject": "Telangana Economy & Policies",
+      "bookId": "ca-monthly-compilations",
+      "paper": "Prelims",
+      "difficulty": "Moderate",
+      "type": "single",
+      "stem": "[Daily CA • 2026-12-02] \"Delimitation, women’s quota Bills to boost Telangana’s representation\" — Which TSPSC Group 1 syllabus domain & paper does this development primarily fall under?",
+      "options": [
+        "Polity & Governance",
+        "Indian Economy",
+        "Science & Technology",
+        "Telangana Economy & Policies"
+      ],
+      "correctIndex": 3,
+      "explanation": "Telangana could gain nine Lok Sabha seats and around 60 Assembly seats for women if the Delimitation and Women’s Reservation Bills, passed by the Lok Sabha, become law. (Source: Telangana Today (State)). Mapped to Prelims, Paper IV (Economy & Dev).",
+      "sourceTag": "Auto-Updated • Telangana Today (State)"
+    },
+    {
+      "id": "daily-2026-12-02-3",
+      "subject": "Telangana Economy & Policies",
+      "bookId": "ca-monthly-compilations",
+      "paper": "Prelims",
+      "difficulty": "Moderate",
+      "type": "single",
+      "stem": "[Daily CA • 2026-12-02] \"Telangana SIR: ECI extends enumeration form deadline to December 5\" — Which TSPSC Group 1 syllabus domain & paper does this development primarily fall under?",
+      "options": [
+        "Indian Economy",
+        "Science & Technology",
+        "Telangana Economy & Policies",
+        "Polity & Governance"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Election Commission of India has extended Telangana's SIR enumeration form distribution and collection deadline to December 5. Other deadlines remain unchanged, with the final electoral roll scheduled for publication on December 22. Around 59,000 completed forms have been returned (Source: Telangana Today (State)). Mapped to Prelims, Paper IV (Economy & Dev).",
+      "sourceTag": "Auto-Updated • Telangana Today (State)"
+    },
+    {
+      "id": "daily-2026-12-02-4",
+      "subject": "Telangana Economy & Policies",
+      "bookId": "ca-monthly-compilations",
+      "paper": "Prelims",
+      "difficulty": "Moderate",
+      "type": "single",
+      "stem": "[Daily CA • 2026-12-02] \"Telangana likely to end up as loser after passage of Delimitation Bill?\" — Which TSPSC Group 1 syllabus domain & paper does this development primarily fall under?",
+      "options": [
+        "Science & Technology",
+        "Telangana Economy & Policies",
+        "Polity & Governance",
+        "Indian Economy"
+      ],
+      "correctIndex": 1,
+      "explanation": "Implementation of APRA assurance would have taken total seats past 225 (Source: The Hindu (Telangana)). Mapped to Prelims, Paper IV (Economy & Dev).",
+      "sourceTag": "Auto-Updated • The Hindu (Telangana)"
+    },
+    {
+      "id": "daily-2026-12-02-5",
+      "subject": "Telangana Economy & Policies",
+      "bookId": "ca-monthly-compilations",
+      "paper": "Prelims",
+      "difficulty": "Moderate",
+      "type": "single",
+      "stem": "[Daily CA • 2026-12-02] \"Telangana set to unveil new five-year GCC policy\" — Which TSPSC Group 1 syllabus domain & paper does this development primarily fall under?",
+      "options": [
+        "Telangana Economy & Policies",
+        "Polity & Governance",
+        "Indian Economy",
+        "Science & Technology"
+      ],
+      "correctIndex": 0,
+      "explanation": "Eyes ₹30,000 cr. investment, creation of over 2 lakh jobs during the policy term and take GCCs beyond Hyderabad to emerging locations across State (Source: The Hindu (Telangana)). Mapped to Prelims, Paper IV (Economy & Dev).",
+      "sourceTag": "Auto-Updated • The Hindu (Telangana)"
+    }
+  ],
+  "dailyEssayPrompt": {
+    "id": "daily-essay-2026-12-02",
+    "paper": "Paper I (Essay)",
+    "marks": 50,
+    "durationMin": 45,
+    "sourceBook": "Daily Editorial Digest (The Hindu / IE + Telangana Today)",
+    "question": "Inspired by today's editorial ('Saying it as it is: on the Supreme Court’s directions to the FSSAI'): Evaluate the policy trade-offs between institutional reform, fiscal sustainability, and citizen welfare in India and Telangana.",
+    "modelStructure": {
+      "intro": "Open with context from 'Saying it as it is: on the Supreme Court’s directions to the FSSAI' and frame the constitutional & developmental balance required across Centre and States.",
+      "bodyPoints": [
+        "Governance & Constitutional Angle: Institutional accountability, transparency, and federal coordination.",
+        "Economic & Fiscal Dimension: Resource mobilization vs targeted expenditure and long-term capital creation.",
+        "Telangana Context: Connect with recent state developments such as 'Telangana oil palm farmers seek Rs 25,000 MSP amid decline in FFB prices'.",
+        "Global / Comparative Best Practice & Implementation Bottlenecks."
+      ],
+      "telanganaOrDataLink": "Cite Telangana Socio-Economic Outlook indicators alongside today's state update: 'Telangana oil palm farmers seek Rs 25,000 MSP amid decline in FFB prices'.",
+      "conclusion": "Conclude with a forward-looking roadmap combining evidence-based policy, digital public infrastructure, and decentralized governance."
+    }
+  }
+}
