@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-02T09:42:58.385585+05:30",
+  "updatedAt": "2026-12-02T10:00:06.849466+05:30",
   "months": [
     {
       "monthKey": "2026-12",
       "label": "December 2026",
-      "nationalCount": 29,
-      "telanganaCount": 10,
+      "nationalCount": 36,
+      "telanganaCount": 11,
       "topThemes": [
         {
           "theme": "Polity & Governance",
           "paper": "Prelims",
-          "count": 11,
+          "count": 12,
           "highlights": [
             "Saying it as it is: on the Supreme Court’s directions to the FSSAI",
             "Intended consequences: on States, welfare and the SIR",
@@ -19,25 +19,25 @@
           ]
         },
         {
-          "theme": "Telangana Economy & Policies",
-          "paper": "Prelims",
-          "count": 9,
-          "highlights": [
-            "Delimitation, women’s quota Bills to boost Telangana’s representation",
-            "Telangana SIR: ECI extends enumeration form deadline to December 5",
-            "Telangana likely to end up as loser after passage of Delimitation Bill?",
-            "Telangana set to unveil new five-year GCC policy"
-          ]
-        },
-        {
           "theme": "Current Affairs & Essay",
           "paper": "Prelims",
-          "count": 7,
+          "count": 12,
           "highlights": [
             "How the row over the Simon Commission in 1928 provoked a political turmoil in Tamil Nadu",
             "Devotees question religious identity of police after being told to stop bursting of crackers in Mangaluru",
             "Passage of women’s quota Bills a victory for dignity, rights of millions of mothers and daughters: PM Modi",
             "प्रधानमंत्री ने लोकसभा में ऐतिहासिक विधेयकों के पारित होने का स्वागत किया; कहा- 30-40 वर्षों से लंबित आकांक्षाओं की पूर्ति हुई"
+          ]
+        },
+        {
+          "theme": "Telangana Economy & Policies",
+          "paper": "Prelims",
+          "count": 11,
+          "highlights": [
+            "Delimitation, women’s quota Bills to boost Telangana’s representation",
+            "Telangana SIR: ECI extends enumeration form deadline to December 5",
+            "Telangana likely to end up as loser after passage of Delimitation Bill?",
+            "Telangana set to unveil new five-year GCC policy"
           ]
         },
         {

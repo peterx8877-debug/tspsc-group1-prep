@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T09:42:58.385585+05:30",
+  "generatedAt": "2026-12-02T10:00:06.849466+05:30",
   "istDate": "2026-12-02",
   "aiEnhanced": false,
   "sourcesChecked": [
@@ -45,18 +45,18 @@
     },
     {
       "name": "Indian Express (Explained)",
-      "status": "ok",
-      "count": 12
+      "status": "error",
+      "count": 0
     },
     {
       "name": "Indian Express (Editorials)",
-      "status": "ok",
-      "count": 12
+      "status": "error",
+      "count": 0
     },
     {
       "name": "Indian Express (Economy)",
-      "status": "ok",
-      "count": 12
+      "status": "error",
+      "count": 0
     },
     {
       "name": "Telangana Today (State)",
@@ -66,7 +66,7 @@
     {
       "name": "Telangana Today (Hyderabad)",
       "status": "ok",
-      "count": 8
+      "count": 7
     },
     {
       "name": "PIB India",
@@ -78,31 +78,31 @@
     {
       "name": "TGPSC Official Portal",
       "url": "https://www.tgpsc.gov.in/",
-      "lastChecked": "2026-12-02 09:42 IST",
-      "note": "Live (HTTP 200) — Check Group 1 exam schedules, notifications & syllabus"
+      "lastChecked": "2026-12-02 10:00 IST",
+      "note": "Portal link ready — Check Group 1 exam schedules, notifications & syllabus"
     },
     {
       "name": "Telangana State Portal (Socio-Economic Outlook)",
       "url": "https://www.telangana.gov.in/",
-      "lastChecked": "2026-12-02 09:42 IST",
+      "lastChecked": "2026-12-02 10:00 IST",
       "note": "Live (HTTP 200) — Planning Dept Socio-Economic Outlook & state schemes"
     },
     {
       "name": "Union Budget & Economic Survey",
       "url": "https://www.indiabudget.gov.in/",
-      "lastChecked": "2026-12-02 09:42 IST",
+      "lastChecked": "2026-12-02 10:00 IST",
       "note": "Live (HTTP 200) — Official Union Budget & Economic Survey documents"
     },
     {
       "name": "NCERT Official e-Books",
       "url": "https://ncert.nic.in/textbook.php",
-      "lastChecked": "2026-12-02 09:42 IST",
-      "note": "Live (HTTP 200) — Class 11-12 Geography, Sociology & Fine Arts PDFs"
+      "lastChecked": "2026-12-02 10:00 IST",
+      "note": "Portal link ready — Class 11-12 Geography, Sociology & Fine Arts PDFs"
     },
     {
       "name": "Press Information Bureau (PIB)",
       "url": "https://www.pib.gov.in/",
-      "lastChecked": "2026-12-02 09:42 IST",
+      "lastChecked": "2026-12-02 10:00 IST",
       "note": "Live (HTTP 200) — Official Govt of India releases & cabinet decisions"
     }
   ],
@@ -228,6 +228,26 @@
       "essayTheme": null
     },
     {
+      "id": "96636defdbba",
+      "title": "Hyderabad: Woman sexually harassed by scooter-borne man near Indira Park",
+      "source": "Telangana Today (State)",
+      "editionType": "telangana",
+      "publishedAt": "Wed, 02 Dec 2026 04:12:03 +0000",
+      "url": "https://telanganatoday.com/woman-harassed-on-way-to-work-near-domalguda",
+      "paperTags": [
+        "Prelims",
+        "Paper IV (Economy & Dev)"
+      ],
+      "subject": "Telangana Economy & Policies",
+      "summary": "A woman travelling to work on her scooter was allegedly sexually harassed by an unidentified man near Indira Park in Hyderabad early Wednesday. She narrowly avoided falling and has asked police to identify the suspect using his vehicle registration details.",
+      "prelimsBullets": [
+        "Source Focus: Telangana Today (State) — mapped to Telangana Economy & Policies.",
+        "Key Point: A woman travelling to work on her scooter was allegedly sexually harassed by an unidentified man near Indira Park in Hyderabad early Wednesday. She narrowly avo"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev) (connect national policy with Telangana state implementation).",
+      "essayTheme": null
+    },
+    {
       "id": "9bfdf79c41a4",
       "title": "Sridhar Babu calls for political unity to make Invest Telangana Summit 2026 a success",
       "source": "Telangana Today (State)",
@@ -283,26 +303,6 @@
       "prelimsBullets": [
         "Source Focus: Telangana Today (State) — mapped to Telangana Economy & Policies.",
         "Key Point: The Bharat Rashtra Samithi criticised the Congress after its official X video on delimitation allegedly showed Telangana as part of undivided Andhra Pradesh, de"
-      ],
-      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev) (connect national policy with Telangana state implementation).",
-      "essayTheme": null
-    },
-    {
-      "id": "4f02479ada9c",
-      "title": "BRS seeks action against Agriculture varsity VC",
-      "source": "Telangana Today (State)",
-      "editionType": "telangana",
-      "publishedAt": "Tue, 01 Dec 2026 13:28:08 +0000",
-      "url": "https://telanganatoday.com/brs-seeks-action-against-agriculture-varsity-vc",
-      "paperTags": [
-        "Prelims",
-        "Paper IV (Economy & Dev)"
-      ],
-      "subject": "Telangana Economy & Policies",
-      "summary": "Errolla Srinivas demanded action against Professor Jayashankar Telangana Agricultural University Vice-Chancellor Aldas Janaiah over a woman assistant professor’s complaints, alleging that supporters of her 20-day protest were being harassed.",
-      "prelimsBullets": [
-        "Source Focus: Telangana Today (State) — mapped to Telangana Economy & Policies.",
-        "Key Point: Errolla Srinivas demanded action against Professor Jayashankar Telangana Agricultural University Vice-Chancellor Aldas Janaiah over a woman assistant professor’"
       ],
       "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev) (connect national policy with Telangana state implementation).",
       "essayTheme": null
@@ -371,67 +371,64 @@
       "essayTheme": "Polity & Governance"
     },
     {
-      "id": "2d4938836be0",
-      "title": "Delimitation Bills likely to clear Rajya Sabha, but why Upper House stands to lose",
-      "source": "Indian Express (Explained)",
+      "id": "db26e604464c",
+      "title": "Behind the wheel: on Satna accident, road safety",
+      "source": "The Hindu (Editorial)",
       "editionType": "editorial",
-      "publishedAt": "Wed, 02 Dec 2026 00:28:26 +0000",
-      "url": "https://indianexpress.com/article/explained/explained-politics/rajya-sabha-delimitation-bills-numbers-impact-10986973/",
+      "publishedAt": "Tue, 01 Dec 2026 23:09:23 +0530",
+      "url": "https://www.thehindu.com/opinion/editorial/behind-the-wheel-on-satna-accident-road-safety/article71765771.ece",
       "paperTags": [
         "Prelims",
-        "Paper III (Society & Polity)",
         "Paper I (Essay)"
       ],
-      "subject": "Polity & Governance",
-      "summary": "Delimitation Bills likely to clear Rajya Sabha, but why Upper House stands to lose",
+      "subject": "Current Affairs & Essay",
+      "summary": "Driver competence is an often-neglected aspect of road safety",
       "prelimsBullets": [
-        "Source Focus: Indian Express (Explained) — mapped to Polity & Governance.",
-        "Key Point: Delimitation Bills likely to clear Rajya Sabha, but why Upper House stands to lose"
+        "Source Focus: The Hindu (Editorial) — mapped to Current Affairs & Essay.",
+        "Key Point: Driver competence is an often-neglected aspect of road safety"
       ],
-      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper III (Society & Polity), Paper I (Essay) (connect national policy with Telangana state implementation).",
-      "essayTheme": "Polity & Governance"
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper I (Essay) (connect national policy with Telangana state implementation).",
+      "essayTheme": "Current Affairs & Essay"
     },
     {
-      "id": "858cb409abcc",
-      "title": "How ‘Abdul’ became a trope in India’s political lexicon, from a slur to Parliament",
-      "source": "Indian Express (Explained)",
+      "id": "b0b6f4f7f0a4",
+      "title": "Justice on the line: on cyberstalking, technology-driven crimes of revenge",
+      "source": "The Hindu (Editorial)",
       "editionType": "editorial",
-      "publishedAt": "Tue, 01 Dec 2026 08:30:59 +0000",
-      "url": "https://indianexpress.com/article/explained/explained-politics/how-abdul-became-a-trope-owaisi-amit-shah-10986380/",
+      "publishedAt": "Tue, 01 Dec 2026 00:48:27 +0530",
+      "url": "https://www.thehindu.com/opinion/editorial/justice-on-the-line-on-cyberstalking-technology-driven-crimes-of-revenge/article71761666.ece",
       "paperTags": [
         "Prelims",
-        "Paper III (Society & Polity)",
         "Paper I (Essay)"
       ],
-      "subject": "Polity & Governance",
-      "summary": "How ‘Abdul’ became a trope in India’s political lexicon, from a slur to Parliament",
+      "subject": "Current Affairs & Essay",
+      "summary": "Technology-driven crimes against women are now frequent",
       "prelimsBullets": [
-        "Source Focus: Indian Express (Explained) — mapped to Polity & Governance.",
-        "Key Point: How ‘Abdul’ became a trope in India’s political lexicon, from a slur to Parliament"
+        "Source Focus: The Hindu (Editorial) — mapped to Current Affairs & Essay.",
+        "Key Point: Technology-driven crimes against women are now frequent"
       ],
-      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper III (Society & Polity), Paper I (Essay) (connect national policy with Telangana state implementation).",
-      "essayTheme": "Polity & Governance"
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper I (Essay) (connect national policy with Telangana state implementation).",
+      "essayTheme": "Current Affairs & Essay"
     },
     {
-      "id": "f613c4491257",
-      "title": "‘Sizzling’ exports gave GDP growth a lift in Sept quarter. Will it hold?",
-      "source": "Indian Express (Explained)",
+      "id": "062ad2c8f843",
+      "title": "Rightward shift: on Spain’s election results",
+      "source": "The Hindu (Editorial)",
       "editionType": "editorial",
-      "publishedAt": "Tue, 01 Dec 2026 07:26:53 +0000",
-      "url": "https://indianexpress.com/article/explained/explained-economics/sizzling-exports-gave-gdp-growth-a-lift-in-sept-quarter-will-it-hold-10986184/",
+      "publishedAt": "Tue, 01 Dec 2026 00:46:49 +0530",
+      "url": "https://www.thehindu.com/opinion/editorial/rightward-shift-on-spains-election-results/article71761694.ece",
       "paperTags": [
         "Prelims",
-        "Paper IV (Economy & Dev)",
         "Paper I (Essay)"
       ],
-      "subject": "Indian Economy",
-      "summary": "‘Sizzling’ exports gave GDP growth a lift in Sept quarter. Will it hold?",
+      "subject": "Current Affairs & Essay",
+      "summary": "Spain has voted out a government that had great moral clarity",
       "prelimsBullets": [
-        "Source Focus: Indian Express (Explained) — mapped to Indian Economy.",
-        "Key Point: ‘Sizzling’ exports gave GDP growth a lift in Sept quarter. Will it hold?"
+        "Source Focus: The Hindu (Editorial) — mapped to Current Affairs & Essay.",
+        "Key Point: Spain has voted out a government that had great moral clarity"
       ],
-      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev), Paper I (Essay) (connect national policy with Telangana state implementation).",
-      "essayTheme": "Indian Economy"
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper I (Essay) (connect national policy with Telangana state implementation).",
+      "essayTheme": "Current Affairs & Essay"
     },
     {
       "id": "2b28d3dad19d",
@@ -494,6 +491,46 @@
       "essayTheme": null
     },
     {
+      "id": "21ec592e8985",
+      "title": "AAP seeks party MP Malvinder Singh Kang’s removal from Lok Sabha for alleged cross-voting on Delimitation Bills",
+      "source": "The Hindu (National)",
+      "editionType": "national",
+      "publishedAt": "Wed, 02 Dec 2026 09:52:02 +0530",
+      "url": "https://www.thehindu.com/news/national/aap-seeks-party-mp-malvinder-singh-kangs-removal-from-lok-sabha-for-alleged-cross-voting-on-delimitation-bills/article71767804.ece",
+      "paperTags": [
+        "Prelims",
+        "Paper III (Society & Polity)"
+      ],
+      "subject": "Polity & Governance",
+      "summary": "AAP Rajya Sabha MP Sanjay Singh took to X to name party MP Malvinder Singh Kang as one of those who allegedly cross-voted in favour of the Bills",
+      "prelimsBullets": [
+        "Source Focus: The Hindu (National) — mapped to Polity & Governance.",
+        "Key Point: AAP Rajya Sabha MP Sanjay Singh took to X to name party MP Malvinder Singh Kang as one of those who allegedly cross-voted in favour of the Bills"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper III (Society & Polity) (connect national policy with Telangana state implementation).",
+      "essayTheme": null
+    },
+    {
+      "id": "dc388ee9a74e",
+      "title": "Bengaluru metro’s Pink, Yellow Line trains to go fully driverless by 2028",
+      "source": "The Hindu (National)",
+      "editionType": "national",
+      "publishedAt": "Wed, 02 Dec 2026 09:37:53 +0530",
+      "url": "https://www.thehindu.com/news/national/karnataka/bengaluru-metros-pink-yellow-line-trains-to-go-fully-driverless-by-2028/article71765849.ece",
+      "paperTags": [
+        "Prelims",
+        "Paper IV (Economy & Dev)"
+      ],
+      "subject": "Telangana Economy & Policies",
+      "summary": "Although trains operating on both corridors are already equipped with technology that supports driverless operations, they currently run with train operators on board.",
+      "prelimsBullets": [
+        "Source Focus: The Hindu (National) — mapped to Telangana Economy & Policies.",
+        "Key Point: Although trains operating on both corridors are already equipped with technology that supports driverless operations, they currently run with train operators on"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev) (connect national policy with Telangana state implementation).",
+      "essayTheme": null
+    },
+    {
       "id": "28b04be1774a",
       "title": "Vote for the Delimitation Bill is not to settle scores with the Congress, says Stalin",
       "source": "The Hindu (National)",
@@ -514,46 +551,6 @@
       "essayTheme": null
     },
     {
-      "id": "f15bf5ba1aac",
-      "title": "Devotees question religious identity of police after being told to stop bursting of crackers in Mangaluru",
-      "source": "The Hindu (National)",
-      "editionType": "national",
-      "publishedAt": "Wed, 02 Dec 2026 09:33:50 +0530",
-      "url": "https://www.thehindu.com/news/cities/Mangalore/devotees-question-religious-identity-of-police-after-being-told-to-stop-bursting-of-crackers-in-mangaluru/article71763904.ece",
-      "paperTags": [
-        "Prelims",
-        "Paper I (Essay)"
-      ],
-      "subject": "Current Affairs & Essay",
-      "summary": "People were bursting crackers during the procession of the deity of a temple on the occasion of deepotsavam (festival of lights)",
-      "prelimsBullets": [
-        "Source Focus: The Hindu (National) — mapped to Current Affairs & Essay.",
-        "Key Point: People were bursting crackers during the procession of the deity of a temple on the occasion of deepotsavam (festival of lights)"
-      ],
-      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper I (Essay) (connect national policy with Telangana state implementation).",
-      "essayTheme": "Current Affairs & Essay"
-    },
-    {
-      "id": "9f1699d4ff81",
-      "title": "Passage of women’s quota Bills a victory for dignity, rights of millions of mothers and daughters: PM Modi",
-      "source": "The Hindu (National)",
-      "editionType": "national",
-      "publishedAt": "Wed, 02 Dec 2026 09:31:28 +0530",
-      "url": "https://www.thehindu.com/news/national/pm-modi-on-passing-of-bills-in-lok-sabha/article71767755.ece",
-      "paperTags": [
-        "Prelims",
-        "Paper I (Essay)"
-      ],
-      "subject": "Current Affairs & Essay",
-      "summary": "PM Modi said “Women are virtuous, noble and revered as mothers of the world, O King, they sustain this earth, with its forests and gardens”",
-      "prelimsBullets": [
-        "Source Focus: The Hindu (National) — mapped to Current Affairs & Essay.",
-        "Key Point: PM Modi said “Women are virtuous, noble and revered as mothers of the world, O King, they sustain this earth, with its forests and gardens”"
-      ],
-      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper I (Essay) (connect national policy with Telangana state implementation).",
-      "essayTheme": "Current Affairs & Essay"
-    },
-    {
       "id": "bb19c8f01cb2",
       "title": "GDP growth quickens to 7.9% in Q2 on the back of manufacturing, construction and utilities",
       "source": "The Hindu (Economy)",
@@ -569,26 +566,6 @@
       "prelimsBullets": [
         "Source Focus: The Hindu (Economy) — mapped to Indian Economy.",
         "Key Point: Economists expect the strong GDP ‌growth ⁠will give the RBI room to ⁠raise rates for a second consecutive meeting later this week to counter rising inflation."
-      ],
-      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev) (connect national policy with Telangana state implementation).",
-      "essayTheme": null
-    },
-    {
-      "id": "98c273291b6f",
-      "title": "Retail inflation crosses RBI’s 6% limit, food inflation at 9%; interest hikes likely",
-      "source": "Indian Express (Economy)",
-      "editionType": "economy",
-      "publishedAt": "Thu, 12 Nov 2026 10:39:32 +0000",
-      "url": "https://indianexpress.com/article/business/economy/household-inflation-crosses-6-percent-rbi-rate-hike-10960140/",
-      "paperTags": [
-        "Prelims",
-        "Paper IV (Economy & Dev)"
-      ],
-      "subject": "Indian Economy",
-      "summary": "Retail inflation crosses RBI’s 6% limit, food inflation at 9%; interest hikes likely",
-      "prelimsBullets": [
-        "Source Focus: Indian Express (Economy) — mapped to Indian Economy.",
-        "Key Point: Retail inflation crosses RBI’s 6% limit, food inflation at 9%; interest hikes likely"
       ],
       "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev) (connect national policy with Telangana state implementation).",
       "essayTheme": null
@@ -614,26 +591,6 @@
       "essayTheme": null
     },
     {
-      "id": "0c3a56e6e6d7",
-      "title": "GDP growth beats RBI forecast again but interest rate hike looms on Friday",
-      "source": "Indian Express (Economy)",
-      "editionType": "economy",
-      "publishedAt": "Mon, 30 Nov 2026 10:42:40 +0000",
-      "url": "https://indianexpress.com/article/business/economy/gdp-growth-rate-indian-economy-grows-7-9-in-july-september-quarter-beats-rbi-forecast-10984906/",
-      "paperTags": [
-        "Prelims",
-        "Paper IV (Economy & Dev)"
-      ],
-      "subject": "Indian Economy",
-      "summary": "GDP growth beats RBI forecast again but interest rate hike looms on Friday",
-      "prelimsBullets": [
-        "Source Focus: Indian Express (Economy) — mapped to Indian Economy.",
-        "Key Point: GDP growth beats RBI forecast again but interest rate hike looms on Friday"
-      ],
-      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev) (connect national policy with Telangana state implementation).",
-      "essayTheme": null
-    },
-    {
       "id": "7ed40c7d8fdd",
       "title": "Who foots the bill for money lost to phishers",
       "source": "The Hindu (Economy)",
@@ -654,11 +611,51 @@
       "essayTheme": null
     },
     {
+      "id": "49c179d0eb2a",
+      "title": "Coal India’s power-sector supplies surge 12% in November amid elevated festive demand",
+      "source": "The Hindu (Economy)",
+      "editionType": "economy",
+      "publishedAt": "Tue, 01 Dec 2026 22:47:43 +0530",
+      "url": "https://www.thehindu.com/business/Economy/coal-indias-power-sector-supplies-surge-12-in-november-amid-elevated-festive-demand/article71766008.ece",
+      "paperTags": [
+        "Prelims",
+        "Paper I (Essay)"
+      ],
+      "subject": "Current Affairs & Essay",
+      "summary": "India’s power consumption increased 11% in November to 136.54 billion units.",
+      "prelimsBullets": [
+        "Source Focus: The Hindu (Economy) — mapped to Current Affairs & Essay.",
+        "Key Point: India’s power consumption increased 11% in November to 136.54 billion units."
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper I (Essay) (connect national policy with Telangana state implementation).",
+      "essayTheme": "Current Affairs & Essay"
+    },
+    {
+      "id": "1c7a962e9499",
+      "title": "Diesel consumption falls 3.2% in November; petrol demand rises 9.7%",
+      "source": "The Hindu (Economy)",
+      "editionType": "economy",
+      "publishedAt": "Tue, 01 Dec 2026 22:53:51 +0530",
+      "url": "https://www.thehindu.com/business/Economy/diesel-consumption-falls-32-in-november-petrol-demand-rises-97/article71766348.ece",
+      "paperTags": [
+        "Prelims",
+        "Paper I (Essay)"
+      ],
+      "subject": "Current Affairs & Essay",
+      "summary": "Consumption of ATF declined 2.2%, LPG 13.2% in November.",
+      "prelimsBullets": [
+        "Source Focus: The Hindu (Economy) — mapped to Current Affairs & Essay.",
+        "Key Point: Consumption of ATF declined 2.2%, LPG 13.2% in November."
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper I (Essay) (connect national policy with Telangana state implementation).",
+      "essayTheme": "Current Affairs & Essay"
+    },
+    {
       "id": "1007d16b6c09",
       "title": "Has AI cracked the foundations of cryptographic systems?",
       "source": "The Hindu (Tech)",
       "editionType": "scitech",
-      "publishedAt": "Wed, 02 Dec 2026 09:36:49 +0530",
+      "publishedAt": "Wed, 02 Dec 2026 09:38:52 +0530",
       "url": "https://www.thehindu.com/sci-tech/technology/has-anthropics-ai-cracked-the-foundations-of-cryptographic-systems/article71767797.ece",
       "paperTags": [
         "Prelims",
