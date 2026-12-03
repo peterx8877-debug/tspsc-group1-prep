@@ -107,7 +107,7 @@
     "editionType": "editorial",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-02"
+    "date": "2026-12-03"
   },
   "cb475fb3fe44": {
     "id": "cb475fb3fe44",
@@ -117,7 +117,7 @@
     "editionType": "editorial",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-02"
+    "date": "2026-12-03"
   },
   "c19712d9f77d": {
     "id": "c19712d9f77d",
@@ -227,7 +227,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-02"
+    "date": "2026-12-03"
   },
   "98c273291b6f": {
     "id": "98c273291b6f",
@@ -237,7 +237,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-02"
+    "date": "2026-12-03"
   },
   "a747aab9dd0a": {
     "id": "a747aab9dd0a",
@@ -247,7 +247,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-02"
+    "date": "2026-12-03"
   },
   "0c3a56e6e6d7": {
     "id": "0c3a56e6e6d7",
@@ -257,7 +257,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-02"
+    "date": "2026-12-03"
   },
   "7ed40c7d8fdd": {
     "id": "7ed40c7d8fdd",
@@ -297,7 +297,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2026-12-02"
+    "date": "2026-12-03"
   },
   "0408712a3814": {
     "id": "0408712a3814",
@@ -307,7 +307,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2026-12-02"
+    "date": "2026-12-03"
   },
   "2220a0b709b5": {
     "id": "2220a0b709b5",
@@ -317,7 +317,7 @@
     "editionType": "scitech",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-02"
+    "date": "2026-12-03"
   },
   "f15bf5ba1aac": {
     "id": "f15bf5ba1aac",
@@ -347,7 +347,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2026-12-02"
+    "date": "2026-12-03"
   },
   "8a5972976f9f": {
     "id": "8a5972976f9f",
@@ -468,5 +468,265 @@
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
     "date": "2026-12-02"
+  },
+  "94c70a3b14c3": {
+    "id": "94c70a3b14c3",
+    "monthKey": "2026-12",
+    "title": "Telangana HC summons Jangaon Collector over alleged AI-generated revenue orders",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-03"
+  },
+  "bc7c401f5e6a": {
+    "id": "bc7c401f5e6a",
+    "monthKey": "2026-12",
+    "title": "BRS supports delimitation, seeks expansion of Rajya Sabha",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-03"
+  },
+  "7e14dd572d3f": {
+    "id": "7e14dd572d3f",
+    "monthKey": "2026-12",
+    "title": "ED raids Hyderabad, Warangal premises in alleged CPI (Maoist) funding case",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-03"
+  },
+  "6f092236183b": {
+    "id": "6f092236183b",
+    "monthKey": "2026-12",
+    "title": "Telangana: Congress calls Cabinet, CLP meetings on Dec 6",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-03"
+  },
+  "8f62743d46c4": {
+    "id": "8f62743d46c4",
+    "monthKey": "2026-12",
+    "title": "AI surveillance, stricter checks drive Hyderabad traffic reforms",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-03"
+  },
+  "1722f811791e": {
+    "id": "1722f811791e",
+    "monthKey": "2026-12",
+    "title": "Ram Charan moves High Court for Emaar plot release",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-03"
+  },
+  "110c633ea1d7": {
+    "id": "110c633ea1d7",
+    "monthKey": "2026-12",
+    "title": "BRS seeks protection of land proposed for Indiramma houses",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-03"
+  },
+  "f0ad913aef61": {
+    "id": "f0ad913aef61",
+    "monthKey": "2026-12",
+    "title": "Telangana PSC releases schedule for three recruitment exams",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-03"
+  },
+  "67dbffc332c6": {
+    "id": "67dbffc332c6",
+    "monthKey": "2026-12",
+    "title": "Hyderabad-based Youngistaan Foundation founder named in Asia Pacific leadership list",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-03"
+  },
+  "f010e8db1b34": {
+    "id": "f010e8db1b34",
+    "monthKey": "2026-12",
+    "title": "CMC begins preparations for Khelo India Youth Games Telangana 2026",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-03"
+  },
+  "07b39f98d68a": {
+    "id": "07b39f98d68a",
+    "monthKey": "2026-12",
+    "title": "Time and change: on the delimitation Bill",
+    "source": "The Hindu (Editorial)",
+    "editionType": "editorial",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-03"
+  },
+  "86102a66c1ba": {
+    "id": "86102a66c1ba",
+    "monthKey": "2026-12",
+    "title": "An uneven expansion: on GDP numbers",
+    "source": "The Hindu (Editorial)",
+    "editionType": "editorial",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-03"
+  },
+  "9b448030ae57": {
+    "id": "9b448030ae57",
+    "monthKey": "2026-12",
+    "title": "A bigger Lok Sabha: What will need to change in Parliament’s functioning?",
+    "source": "Indian Express (Explained)",
+    "editionType": "editorial",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-03"
+  },
+  "4d3a40ac09fd": {
+    "id": "4d3a40ac09fd",
+    "monthKey": "2026-12",
+    "title": "Headed for ‘failure’? Markets brace for 50 bps RBI rate hike after jump in Q2 GDP deflator",
+    "source": "Indian Express (Explained)",
+    "editionType": "editorial",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-03"
+  },
+  "371df18cb172": {
+    "id": "371df18cb172",
+    "monthKey": "2026-12",
+    "title": "Delimitation Bill Parliament Session: Key developments on Day 3",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-03"
+  },
+  "7744d0f52bf6": {
+    "id": "7744d0f52bf6",
+    "monthKey": "2026-12",
+    "title": "Special Parliament session on delimitation LIVE: Rajya Sabha set to continue debate, vote on Bills",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-03"
+  },
+  "a78d878d5088": {
+    "id": "a78d878d5088",
+    "monthKey": "2026-12",
+    "title": "Friction between institutions not a crisis, it shows the Constitution at work: CJI Surya Kant",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-03"
+  },
+  "c286ff0d2b58": {
+    "id": "c286ff0d2b58",
+    "monthKey": "2026-12",
+    "title": "Gauhati High Court asks why Assam Waqf Board not constituted since 2017",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-03"
+  },
+  "106797bf1d5f": {
+    "id": "106797bf1d5f",
+    "monthKey": "2026-12",
+    "title": "Born into bondage: Telangana rescues expose the human cost of modern slavery",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-03"
+  },
+  "1aa37bff5a77": {
+    "id": "1aa37bff5a77",
+    "monthKey": "2026-12",
+    "title": "Kadapa registers 77.56% turnout in third phase panchayat polls",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-03"
+  },
+  "cbdceaf6ba5f": {
+    "id": "cbdceaf6ba5f",
+    "monthKey": "2026-12",
+    "title": "Q2 GDP growth 7.9%, CEA Nageswaran says ‘number to celebrate’",
+    "source": "Indian Express (Economy)",
+    "editionType": "economy",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-03"
+  },
+  "7967e1937af9": {
+    "id": "7967e1937af9",
+    "monthKey": "2026-12",
+    "title": "Google to assemble the hardware behind its AI in Visakhapatnam, train Andhra teachers on Gemini",
+    "source": "The Hindu (Tech)",
+    "editionType": "scitech",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2026-12-03"
+  },
+  "4c1c25255e8b": {
+    "id": "4c1c25255e8b",
+    "monthKey": "2026-12",
+    "title": "राज्यसभा में प्रधानमंत्री के संबोधन का मूल पाठ",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-03"
+  },
+  "f1acd887a3fa": {
+    "id": "f1acd887a3fa",
+    "monthKey": "2026-12",
+    "title": "वित्त मंत्रालय ने केवाईसी प्रक्रिया के सरलीकरण और डिजिटलीकरण पर एक दिवसीय कार्यशाला का आयोजन किया",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-03"
+  },
+  "1c616ec91d05": {
+    "id": "1c616ec91d05",
+    "monthKey": "2026-12",
+    "title": "पंचायती राज मंत्रालय 4 दिसंबर को नई दिल्ली में पंचायत उन्नति सूचकांक (पीएआई) 3.0 शुरू करेगा",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-03"
+  },
+  "fce87f1cc7cd": {
+    "id": "fce87f1cc7cd",
+    "monthKey": "2026-12",
+    "title": "माईगव (MyGov) ने इसरो के दौरे के माध्यम से अंतरिक्ष में रुचि रखने वाले युवाओं को भारत की अंतरिक्ष यात्रा से जुड़ने का अवसर दिया",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-03"
   }
 }
