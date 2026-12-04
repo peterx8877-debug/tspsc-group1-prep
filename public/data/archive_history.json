@@ -107,7 +107,7 @@
     "editionType": "editorial",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-03"
+    "date": "2026-12-04"
   },
   "cb475fb3fe44": {
     "id": "cb475fb3fe44",
@@ -117,7 +117,7 @@
     "editionType": "editorial",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-03"
+    "date": "2026-12-04"
   },
   "c19712d9f77d": {
     "id": "c19712d9f77d",
@@ -127,7 +127,7 @@
     "editionType": "editorial",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-02"
+    "date": "2026-12-04"
   },
   "2d4938836be0": {
     "id": "2d4938836be0",
@@ -247,7 +247,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-03"
+    "date": "2026-12-04"
   },
   "0c3a56e6e6d7": {
     "id": "0c3a56e6e6d7",
@@ -297,7 +297,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2026-12-03"
+    "date": "2026-12-04"
   },
   "0408712a3814": {
     "id": "0408712a3814",
@@ -307,7 +307,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2026-12-03"
+    "date": "2026-12-04"
   },
   "2220a0b709b5": {
     "id": "2220a0b709b5",
@@ -317,7 +317,7 @@
     "editionType": "scitech",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-03"
+    "date": "2026-12-04"
   },
   "f15bf5ba1aac": {
     "id": "f15bf5ba1aac",
@@ -577,7 +577,7 @@
     "editionType": "editorial",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-03"
+    "date": "2026-12-04"
   },
   "86102a66c1ba": {
     "id": "86102a66c1ba",
@@ -587,7 +587,7 @@
     "editionType": "editorial",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-03"
+    "date": "2026-12-04"
   },
   "9b448030ae57": {
     "id": "9b448030ae57",
@@ -728,5 +728,275 @@
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
     "date": "2026-12-03"
+  },
+  "afaf04ce9015": {
+    "id": "afaf04ce9015",
+    "monthKey": "2026-12",
+    "title": "Hyderabad commuters face uncertainty over metro expansion amid PRTS plans",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-04"
+  },
+  "6298f182f500": {
+    "id": "6298f182f500",
+    "monthKey": "2026-12",
+    "title": "Taj Falaknuma Palace commissions 550 kWp solar power plant",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Environment & Ecology",
+    "paper": "Prelims",
+    "date": "2026-12-04"
+  },
+  "0bd3bfaed7aa": {
+    "id": "0bd3bfaed7aa",
+    "monthKey": "2026-12",
+    "title": "Revanth Reddy reviews arrangements for Invest Telangana Global Summit",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-04"
+  },
+  "9520832ea8f9": {
+    "id": "9520832ea8f9",
+    "monthKey": "2026-12",
+    "title": "Revanth reviews arrangements for Invest Telangana Global Summit",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-04"
+  },
+  "7832c30e6385": {
+    "id": "7832c30e6385",
+    "monthKey": "2026-12",
+    "title": "New joint managing director of Hyderabad Metro Rail takes charge",
+    "source": "The Hindu (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-04"
+  },
+  "c397541caf51": {
+    "id": "c397541caf51",
+    "monthKey": "2026-12",
+    "title": "Telangana introduces Safe Sport framework for Khelo India Youth Games 2026",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-04"
+  },
+  "207c2c7e6fe0": {
+    "id": "207c2c7e6fe0",
+    "monthKey": "2026-12",
+    "title": "Hyderabad hosts 46th AROICON conference on advances in cancer treatment",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-04"
+  },
+  "def40ce3fe5d": {
+    "id": "def40ce3fe5d",
+    "monthKey": "2026-12",
+    "title": "11-year-old girl dies during school outing at Wonderla amusement park near Hyderabad",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-04"
+  },
+  "ed07df4f1118": {
+    "id": "ed07df4f1118",
+    "monthKey": "2026-12",
+    "title": "Alcobev bodies urge Telangana govt. to clear ₹4,851 cr dues",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-04"
+  },
+  "f856c16610e0": {
+    "id": "f856c16610e0",
+    "monthKey": "2026-12",
+    "title": "Separate department, dedicated cadre for disability welfare on the cards in Telangana: Laxman Kumar",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-04"
+  },
+  "dd73bc6e77ad": {
+    "id": "dd73bc6e77ad",
+    "monthKey": "2026-12",
+    "title": "Unequal progress: On India and the UNDP 2026 Human Development Report",
+    "source": "The Hindu (Editorial)",
+    "editionType": "editorial",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-04"
+  },
+  "36001c566efc": {
+    "id": "36001c566efc",
+    "monthKey": "2026-12",
+    "title": "Delimitation Bill Parliament session: Key developments on Day 4",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-04"
+  },
+  "afb69d2259a4": {
+    "id": "afb69d2259a4",
+    "monthKey": "2026-12",
+    "title": "When human eggs become big business",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-04"
+  },
+  "1c5cfbb9e01b": {
+    "id": "1c5cfbb9e01b",
+    "monthKey": "2026-12",
+    "title": "Andhra SRTC’s outsourced workers battle odds to keep the wheels moving",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-04"
+  },
+  "c4b07c5d5db8": {
+    "id": "c4b07c5d5db8",
+    "monthKey": "2026-12",
+    "title": "Indian ship captain, crew win ‘exceptional bravery’ awards for Red Sea rescue",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-04"
+  },
+  "68cba484f59f": {
+    "id": "68cba484f59f",
+    "monthKey": "2026-12",
+    "title": "Attack on vessel near Hormuz Strait: Deceased sailor hailed from Gujarat, kin plan burial in Oman",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-04"
+  },
+  "6888799e2107": {
+    "id": "6888799e2107",
+    "monthKey": "2026-12",
+    "title": "The Stench of Death: the human and environmental cost of juvenile fishing",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-04"
+  },
+  "fbedbcd78220": {
+    "id": "fbedbcd78220",
+    "monthKey": "2026-12",
+    "title": "India’s Russian oil imports rose again in October, coinciding with Trump pausing 100% tariff plan",
+    "source": "The Hindu (Economy)",
+    "editionType": "economy",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-04"
+  },
+  "f24e2c3516f0": {
+    "id": "f24e2c3516f0",
+    "monthKey": "2026-12",
+    "title": "Mineral exchange draws first applicant; Centre expects more before December 17 deadline",
+    "source": "The Hindu (Economy)",
+    "editionType": "economy",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-04"
+  },
+  "5b1ca2757ad0": {
+    "id": "5b1ca2757ad0",
+    "monthKey": "2026-12",
+    "title": "India, U.S. hold ‘positive, forward-looking’ discussions on trade pact",
+    "source": "The Hindu (Economy)",
+    "editionType": "economy",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-04"
+  },
+  "1f9173ab7037": {
+    "id": "1f9173ab7037",
+    "monthKey": "2026-12",
+    "title": "₹500-crore critical mineral parks: Andhra Pradesh land acquisition nears completion, Odisha next",
+    "source": "The Hindu (Economy)",
+    "editionType": "economy",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-04"
+  },
+  "c1acfc49fd08": {
+    "id": "c1acfc49fd08",
+    "monthKey": "2026-12",
+    "title": "EU ban on sexualised AI deepfakes kicks in",
+    "source": "The Hindu (Tech)",
+    "editionType": "scitech",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2026-12-04"
+  },
+  "2c89fade940f": {
+    "id": "2c89fade940f",
+    "monthKey": "2026-12",
+    "title": "Google sued by parents to bar Gemini AI tools from classrooms",
+    "source": "The Hindu (Tech)",
+    "editionType": "scitech",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-04"
+  },
+  "7447cca5d8c4": {
+    "id": "7447cca5d8c4",
+    "monthKey": "2026-12",
+    "title": "राष्ट्रीय समावेशी रंगमंच महोत्सव 2026 में रंगमंच की शक्ति के माध्यम से रचनात्मकता, विविधता और समावेशन का उत्सव मनाया गया",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-04"
+  },
+  "e11f784a62b7": {
+    "id": "e11f784a62b7",
+    "monthKey": "2026-12",
+    "title": "सीएसआईआर-सीआरआरआई ने अमरावती में सड़क बुनियादी ढांचे के विकास, टिकाऊ प्रौद्योगिकियों और सड़क सुरक्षा पर एक दिवसीय कार्यशाला आयोजित की",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-04"
+  },
+  "5d55a22453f7": {
+    "id": "5d55a22453f7",
+    "monthKey": "2026-12",
+    "title": "भारत में 50 करोड़ लोग गरीबी से बाहर आए, एच.डी. कुमारस्वामी ने इसे पीएम नरेन्द्र मोदी के नेतृत्व में एक असाधारण उपलब्धि बताया",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-04"
+  },
+  "b95843127f4b": {
+    "id": "b95843127f4b",
+    "monthKey": "2026-12",
+    "title": "केंद्रीय मंत्री सर्बानंद सोनोवाल ने कहा “ऐतिहासिक महिला आरक्षण विधेयक का संसद से पारित होना भारत के लिए एक ऐतिहासिक मील का पत्थर है",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-04"
   }
 }
