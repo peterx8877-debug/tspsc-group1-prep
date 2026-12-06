@@ -107,7 +107,7 @@
     "editionType": "editorial",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-05"
+    "date": "2026-12-06"
   },
   "cb475fb3fe44": {
     "id": "cb475fb3fe44",
@@ -117,7 +117,7 @@
     "editionType": "editorial",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-05"
+    "date": "2026-12-06"
   },
   "c19712d9f77d": {
     "id": "c19712d9f77d",
@@ -577,7 +577,7 @@
     "editionType": "editorial",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-05"
+    "date": "2026-12-06"
   },
   "86102a66c1ba": {
     "id": "86102a66c1ba",
@@ -587,7 +587,7 @@
     "editionType": "editorial",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-05"
+    "date": "2026-12-06"
   },
   "9b448030ae57": {
     "id": "9b448030ae57",
@@ -907,7 +907,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-05"
+    "date": "2026-12-06"
   },
   "f24e2c3516f0": {
     "id": "f24e2c3516f0",
@@ -1107,7 +1107,7 @@
     "editionType": "editorial",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-05"
+    "date": "2026-12-06"
   },
   "f18a9fbb1fc8": {
     "id": "f18a9fbb1fc8",
@@ -1117,7 +1117,7 @@
     "editionType": "editorial",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-05"
+    "date": "2026-12-06"
   },
   "b80337f6ce26": {
     "id": "b80337f6ce26",
@@ -1187,7 +1187,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-05"
+    "date": "2026-12-06"
   },
   "d0a3e266017b": {
     "id": "d0a3e266017b",
@@ -1197,7 +1197,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-05"
+    "date": "2026-12-06"
   },
   "917ead01a32d": {
     "id": "917ead01a32d",
@@ -1227,7 +1227,7 @@
     "editionType": "scitech",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-05"
+    "date": "2026-12-06"
   },
   "af26993a3d40": {
     "id": "af26993a3d40",
@@ -1237,7 +1237,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2026-12-05"
+    "date": "2026-12-06"
   },
   "9b22ed407753": {
     "id": "9b22ed407753",
@@ -1247,7 +1247,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2026-12-05"
+    "date": "2026-12-06"
   },
   "285e58ac021e": {
     "id": "285e58ac021e",
@@ -1308,5 +1308,245 @@
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
     "date": "2026-12-05"
+  },
+  "1ab45c634917": {
+    "id": "1ab45c634917",
+    "monthKey": "2026-12",
+    "title": "State-Level Youth Parliament concludes first day in Hyderabad",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-06"
+  },
+  "63c8624dd6c0": {
+    "id": "63c8624dd6c0",
+    "monthKey": "2026-12",
+    "title": "BRS seeks white paper on Telangana finances, revised Budget estimates",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-06"
+  },
+  "feff44feca7b": {
+    "id": "feff44feca7b",
+    "monthKey": "2026-12",
+    "title": "BRS will not be cowed down, will continue fight for Telangana’s interests: KCR",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-06"
+  },
+  "96a67022e41f": {
+    "id": "96a67022e41f",
+    "monthKey": "2026-12",
+    "title": "Telangana minister directs Sankranti trial run for Kallurugudem palm oil factory",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-06"
+  },
+  "c81dcc1cd922": {
+    "id": "c81dcc1cd922",
+    "monthKey": "2026-12",
+    "title": "IITH team, NASA scientist observe Europa Clipper during Earth flyby",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2026-12-06"
+  },
+  "eefacd4d99c9": {
+    "id": "eefacd4d99c9",
+    "monthKey": "2026-12",
+    "title": "Brainlab unveils lung radiotherapy solution at AROICON 2026 in Hyderabad",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-06"
+  },
+  "da66c15958aa": {
+    "id": "da66c15958aa",
+    "monthKey": "2026-12",
+    "title": "Rahul, Revanth attend wedding reception of YS Sharmila’s daughter",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-06"
+  },
+  "935c94996fdb": {
+    "id": "935c94996fdb",
+    "monthKey": "2026-12",
+    "title": "EAGLE Force seizes 15 kgs of marijuana in three operations across Telangana",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-06"
+  },
+  "2018d2c512e1": {
+    "id": "2018d2c512e1",
+    "monthKey": "2026-12",
+    "title": "Attracting projects, job creation is focus of Invest Telangana: IT Minister",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-06"
+  },
+  "bb81a15cbf35": {
+    "id": "bb81a15cbf35",
+    "monthKey": "2026-12",
+    "title": "EAGLE Force uncovers Goa-Bengaluru-Hyderabad drug network, six held",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-06"
+  },
+  "a7949cffc201": {
+    "id": "a7949cffc201",
+    "monthKey": "2026-12",
+    "title": "The dirt track to Parliament: Grassroots women leaders of Maharashtra",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-06"
+  },
+  "38c2d2473678": {
+    "id": "38c2d2473678",
+    "monthKey": "2026-12",
+    "title": "Opposing govt policy on merit should not be termed as anti-national: Mirwaiz Umar Farooq",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2026-12-06"
+  },
+  "09eb1ea6ccf0": {
+    "id": "09eb1ea6ccf0",
+    "monthKey": "2026-12",
+    "title": "Digitised land records for 10 Kochi Corporation divisions by fiscal-end",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-06"
+  },
+  "cb2f4ca33874": {
+    "id": "cb2f4ca33874",
+    "monthKey": "2026-12",
+    "title": "Mahakumbh activities in 2025 caused dip in water quality in Prayagraj",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-06"
+  },
+  "f8508132e9b1": {
+    "id": "f8508132e9b1",
+    "monthKey": "2026-12",
+    "title": "Jamiat seeks apology from Amit Shah for remark against Muslims",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-06"
+  },
+  "3e30dd902c3b": {
+    "id": "3e30dd902c3b",
+    "monthKey": "2026-12",
+    "title": "For want of a groyne: Livelihood struggle of Kanniyakumari fishermen",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-06"
+  },
+  "ab69c5e37470": {
+    "id": "ab69c5e37470",
+    "monthKey": "2026-12",
+    "title": "Loans to turn costlier as RBI raises repo rate to 6%",
+    "source": "The Hindu (Economy)",
+    "editionType": "economy",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-06"
+  },
+  "8ed226562e27": {
+    "id": "8ed226562e27",
+    "monthKey": "2026-12",
+    "title": "RBI hikes repo rate by 50 bps to 6%: What it means for your loans, EMIs and savings | Explained",
+    "source": "The Hindu (Economy)",
+    "editionType": "economy",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-06"
+  },
+  "d20c8b19be23": {
+    "id": "d20c8b19be23",
+    "monthKey": "2026-12",
+    "title": "Experts call for standalone AI law, caution against over-regulation",
+    "source": "The Hindu (Tech)",
+    "editionType": "scitech",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2026-12-06"
+  },
+  "615c120a3564": {
+    "id": "615c120a3564",
+    "monthKey": "2026-12",
+    "title": "Why has the U.S.’ National Security Agency advised adoption of ‘post quantum cryptography?’",
+    "source": "The Hindu (Sci-Tech)",
+    "editionType": "scitech",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2026-12-06"
+  },
+  "9bb6673b4590": {
+    "id": "9bb6673b4590",
+    "monthKey": "2026-12",
+    "title": "पेट्रोलियम एवं प्राकृतिक गैस मंत्रालय ने लगभग 50 करोड़ लोगों को गरीबी से बाहर निकालने की भारत की ऐतिहासिक प्रगति और महिला सशक्तीकरण में हाल की उपलब्धियों का जश्न मनाया",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-06"
+  },
+  "26f8b23dc814": {
+    "id": "26f8b23dc814",
+    "monthKey": "2026-12",
+    "title": "काशी तमिल संगमम 5.0 का आठवां दिन: कृषि और संबद्ध क्षेत्रों का प्रतिनिधित्व करने वाले तमिलनाडु के प्रतिनिधियों के चौथे दल ने वाराणसी के कई सांस्कृतिक स्थलों का दौरा किया",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-06"
+  },
+  "cae5cb9ccbe4": {
+    "id": "cae5cb9ccbe4",
+    "monthKey": "2026-12",
+    "title": "केन्द्रीय राज्यमंत्री श्रीमती रक्षा खडसे ने कोहिमा में आयोजित हॉर्नबिल ग्रैंड स्लैम पिकलबॉल चैंपियनशिप के दौरान उभरते खेलों को बढ़ावा देने के महत्व को रेखांकित किया",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-06"
+  },
+  "87c514327a58": {
+    "id": "87c514327a58",
+    "monthKey": "2026-12",
+    "title": "काशी तमिल संगमम 5.0 का 8वां दिन: राष्ट्रीय पुस्तक न्यास ने नमो घाट पर 325 से अधिक विद्यार्थियों के लिए शैक्षिक और रचनात्मक गतिविधियों का आयोजन किया",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-06"
   }
 }

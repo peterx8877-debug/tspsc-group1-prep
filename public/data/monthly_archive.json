@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-05T07:29:15.494632+05:30",
+  "updatedAt": "2026-12-06T07:19:23.331805+05:30",
   "months": [
     {
       "monthKey": "2026-12",
       "label": "December 2026",
-      "nationalCount": 90,
-      "telanganaCount": 41,
+      "nationalCount": 104,
+      "telanganaCount": 51,
       "topThemes": [
         {
           "theme": "Telangana Economy & Policies",
           "paper": "Prelims",
-          "count": 38,
+          "count": 47,
           "highlights": [
             "Delimitation, women’s quota Bills to boost Telangana’s representation",
             "Telangana SIR: ECI extends enumeration form deadline to December 5",
@@ -21,7 +21,7 @@
         {
           "theme": "Current Affairs & Essay",
           "paper": "Prelims",
-          "count": 36,
+          "count": 43,
           "highlights": [
             "How the row over the Simon Commission in 1928 provoked a political turmoil in Tamil Nadu",
             "Devotees question religious identity of police after being told to stop bursting of crackers in Mangaluru",
@@ -32,7 +32,7 @@
         {
           "theme": "Polity & Governance",
           "paper": "Prelims",
-          "count": 26,
+          "count": 27,
           "highlights": [
             "Saying it as it is: on the Supreme Court’s directions to the FSSAI",
             "Intended consequences: on States, welfare and the SIR",
@@ -43,7 +43,7 @@
         {
           "theme": "Indian Economy",
           "paper": "Prelims",
-          "count": 15,
+          "count": 18,
           "highlights": [
             "Telangana oil palm farmers seek Rs 25,000 MSP amid decline in FFB prices",
             "‘Sizzling’ exports gave GDP growth a lift in Sept quarter. Will it hold?",
@@ -54,7 +54,7 @@
         {
           "theme": "Science & Technology",
           "paper": "Prelims",
-          "count": 10,
+          "count": 14,
           "highlights": [
             "India’s 5G subscriptions to hit 1.2 billion and data usage to reach 77 GB by 2032",
             "All eyes on new chairman Jagannath Nayak as Centre splits DRDO leadership",
