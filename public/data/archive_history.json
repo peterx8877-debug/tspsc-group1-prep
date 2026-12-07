@@ -117,7 +117,7 @@
     "editionType": "editorial",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-06"
+    "date": "2026-12-07"
   },
   "c19712d9f77d": {
     "id": "c19712d9f77d",
@@ -577,7 +577,7 @@
     "editionType": "editorial",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-06"
+    "date": "2026-12-07"
   },
   "86102a66c1ba": {
     "id": "86102a66c1ba",
@@ -587,7 +587,7 @@
     "editionType": "editorial",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-06"
+    "date": "2026-12-07"
   },
   "9b448030ae57": {
     "id": "9b448030ae57",
@@ -907,7 +907,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-06"
+    "date": "2026-12-07"
   },
   "f24e2c3516f0": {
     "id": "f24e2c3516f0",
@@ -1107,7 +1107,7 @@
     "editionType": "editorial",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-06"
+    "date": "2026-12-07"
   },
   "f18a9fbb1fc8": {
     "id": "f18a9fbb1fc8",
@@ -1117,7 +1117,7 @@
     "editionType": "editorial",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-06"
+    "date": "2026-12-07"
   },
   "b80337f6ce26": {
     "id": "b80337f6ce26",
@@ -1187,7 +1187,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-06"
+    "date": "2026-12-07"
   },
   "d0a3e266017b": {
     "id": "d0a3e266017b",
@@ -1197,7 +1197,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-06"
+    "date": "2026-12-07"
   },
   "917ead01a32d": {
     "id": "917ead01a32d",
@@ -1227,7 +1227,7 @@
     "editionType": "scitech",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-06"
+    "date": "2026-12-07"
   },
   "af26993a3d40": {
     "id": "af26993a3d40",
@@ -1477,7 +1477,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-06"
+    "date": "2026-12-07"
   },
   "8ed226562e27": {
     "id": "8ed226562e27",
@@ -1487,7 +1487,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-06"
+    "date": "2026-12-07"
   },
   "d20c8b19be23": {
     "id": "d20c8b19be23",
@@ -1497,7 +1497,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2026-12-06"
+    "date": "2026-12-07"
   },
   "615c120a3564": {
     "id": "615c120a3564",
@@ -1507,7 +1507,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2026-12-06"
+    "date": "2026-12-07"
   },
   "9bb6673b4590": {
     "id": "9bb6673b4590",
@@ -1548,5 +1548,235 @@
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
     "date": "2026-12-06"
+  },
+  "428d775b0df5": {
+    "id": "428d775b0df5",
+    "monthKey": "2026-12",
+    "title": "Telangana assures aid to families of deceased farmers not covered under Rythu Bima",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-07"
+  },
+  "b66a833e569c": {
+    "id": "b66a833e569c",
+    "monthKey": "2026-12",
+    "title": "Telangana to begin 2027-28 Budget preparations in third week of December",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-07"
+  },
+  "bf67df0becd0": {
+    "id": "bf67df0becd0",
+    "monthKey": "2026-12",
+    "title": "Telangana Cabinet approves 13 sectoral policies, targets 11 lakh jobs",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-07"
+  },
+  "f5c759a6637d": {
+    "id": "f5c759a6637d",
+    "monthKey": "2026-12",
+    "title": "Singareni Women’s Rescue Team bags national championship",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-07"
+  },
+  "168c3f42928e": {
+    "id": "168c3f42928e",
+    "monthKey": "2026-12",
+    "title": "Revanth to unveil 13 new policies at Invest Telangana Global Summit",
+    "source": "The Hindu (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-07"
+  },
+  "2ac2577be4c9": {
+    "id": "2ac2577be4c9",
+    "monthKey": "2026-12",
+    "title": "Telangana on high alert after Nipah case, Centre deploys outbreak response team",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-07"
+  },
+  "ea65f5e25ba0": {
+    "id": "ea65f5e25ba0",
+    "monthKey": "2026-12",
+    "title": "PM Modi lauds Telangana police initiatives against drug abuse, trafficking",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-07"
+  },
+  "f62783b19c6e": {
+    "id": "f62783b19c6e",
+    "monthKey": "2026-12",
+    "title": "BRS terms Telangana Rising summit bogus, questions Rs 500 crore expenditure",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-07"
+  },
+  "3959355036e9": {
+    "id": "3959355036e9",
+    "monthKey": "2026-12",
+    "title": "Hyderabad police arrest two in dual-passport fraud case",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-07"
+  },
+  "8e1d5c6ece3e": {
+    "id": "8e1d5c6ece3e",
+    "monthKey": "2026-12",
+    "title": "Hyderabad Task Force busts prostitution racket; seizes 18 gram of smack",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-07"
+  },
+  "d616c404d669": {
+    "id": "d616c404d669",
+    "monthKey": "2026-12",
+    "title": "Triple threat: On growth and a trifecta of challenges",
+    "source": "The Hindu (Editorial)",
+    "editionType": "editorial",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-07"
+  },
+  "95ab701e74d1": {
+    "id": "95ab701e74d1",
+    "monthKey": "2026-12",
+    "title": "Telangana issues advisory against Nipah after reported cases in Jagtial district",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-07"
+  },
+  "4780f76da8c4": {
+    "id": "4780f76da8c4",
+    "monthKey": "2026-12",
+    "title": "Tenth Schedule offers parties 15 days to forgive cross-voting legislators",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-07"
+  },
+  "23e3d154e535": {
+    "id": "23e3d154e535",
+    "monthKey": "2026-12",
+    "title": "Centre trying to ‘sensitise’ airlines on surging airfares: Civil Aviation Minister Naidu",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-07"
+  },
+  "acbb89dbf82c": {
+    "id": "acbb89dbf82c",
+    "monthKey": "2026-12",
+    "title": "Careless handling of LPG cylinders raises safety concerns among consumers in Kozhikode",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-07"
+  },
+  "73d2ae7d5512": {
+    "id": "73d2ae7d5512",
+    "monthKey": "2026-12",
+    "title": "‘India has all the ingredients to become a global Sustainable Aviation Fuel player’: Julie Kitcher",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-07"
+  },
+  "42fbe19717ee": {
+    "id": "42fbe19717ee",
+    "monthKey": "2026-12",
+    "title": "Never about women; only delimitation",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-07"
+  },
+  "14ebdade34db": {
+    "id": "14ebdade34db",
+    "monthKey": "2026-12",
+    "title": "COP31 and the unmet promises of climate action",
+    "source": "The Hindu (Sci-Tech)",
+    "editionType": "scitech",
+    "subject": "Environment & Ecology",
+    "paper": "Prelims",
+    "date": "2026-12-07"
+  },
+  "a28eb409b01d": {
+    "id": "a28eb409b01d",
+    "monthKey": "2026-12",
+    "title": "The changing scents of a warming world",
+    "source": "The Hindu (Sci-Tech)",
+    "editionType": "scitech",
+    "subject": "Environment & Ecology",
+    "paper": "Prelims",
+    "date": "2026-12-07"
+  },
+  "b733ff837d47": {
+    "id": "b733ff837d47",
+    "monthKey": "2026-12",
+    "title": "राष्ट्रीय अनुसूचित जाति आयोग ने नागपुर के सिम्बायोसिस लॉ स्कूल में बाबासाहेब डॉ. बी.आर. अम्बेडकर का 71वां महापरिनिर्वाण दिवस मनाया",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-07"
+  },
+  "9030b8d0cf73": {
+    "id": "9030b8d0cf73",
+    "monthKey": "2026-12",
+    "title": "नागर विमानन मंत्रालय ने गुवाहाटी से हब एंड स्पोक अंतरराष्ट्रीय उड़ान सेवाओं की शुरुआत की",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-07"
+  },
+  "dc2173dcda1c": {
+    "id": "dc2173dcda1c",
+    "monthKey": "2026-12",
+    "title": "काशी तमिल संगमम 5.0 का 9वां दिन: किसानों और कृषि छात्रों वाले चौथे बैच के प्रतिनिधियों ने प्रयागराज में आध्यात्मिक स्थलों का दौरा किया",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-07"
+  },
+  "75e46fa22c93": {
+    "id": "75e46fa22c93",
+    "monthKey": "2026-12",
+    "title": "प्रधानमंत्री ने मदुरै पहुंचने पर सैनिक स्कूल वल्लबा की बालिका कैडेटों द्वारा उन्हें जीआई-टैग वाली मदुरै सुंगुडी पगड़ी और शाल भेंट किए जाने पर प्रसन्नता व्यक्त की",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-07"
   }
 }
