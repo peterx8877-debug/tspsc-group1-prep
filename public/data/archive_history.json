@@ -117,7 +117,7 @@
     "editionType": "editorial",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   },
   "c19712d9f77d": {
     "id": "c19712d9f77d",
@@ -577,7 +577,7 @@
     "editionType": "editorial",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   },
   "86102a66c1ba": {
     "id": "86102a66c1ba",
@@ -587,7 +587,7 @@
     "editionType": "editorial",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   },
   "9b448030ae57": {
     "id": "9b448030ae57",
@@ -907,7 +907,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   },
   "f24e2c3516f0": {
     "id": "f24e2c3516f0",
@@ -1107,7 +1107,7 @@
     "editionType": "editorial",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   },
   "f18a9fbb1fc8": {
     "id": "f18a9fbb1fc8",
@@ -1117,7 +1117,7 @@
     "editionType": "editorial",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   },
   "b80337f6ce26": {
     "id": "b80337f6ce26",
@@ -1187,7 +1187,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   },
   "d0a3e266017b": {
     "id": "d0a3e266017b",
@@ -1197,7 +1197,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   },
   "917ead01a32d": {
     "id": "917ead01a32d",
@@ -1223,11 +1223,11 @@
     "id": "1e67ac6b1670",
     "monthKey": "2026-12",
     "title": "UN climate body sets out reforms after collapse of COP31 talks",
-    "source": "The Hindu (Sci-Tech)",
+    "source": "The Hindu (Environment)",
     "editionType": "scitech",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   },
   "af26993a3d40": {
     "id": "af26993a3d40",
@@ -1477,7 +1477,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   },
   "8ed226562e27": {
     "id": "8ed226562e27",
@@ -1487,7 +1487,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   },
   "d20c8b19be23": {
     "id": "d20c8b19be23",
@@ -1497,7 +1497,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   },
   "615c120a3564": {
     "id": "615c120a3564",
@@ -1507,7 +1507,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   },
   "9bb6673b4590": {
     "id": "9bb6673b4590",
@@ -1657,7 +1657,7 @@
     "editionType": "editorial",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   },
   "95ab701e74d1": {
     "id": "95ab701e74d1",
@@ -1727,7 +1727,7 @@
     "editionType": "scitech",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   },
   "a28eb409b01d": {
     "id": "a28eb409b01d",
@@ -1778,5 +1778,215 @@
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
     "date": "2026-12-07"
+  },
+  "09604f45a466": {
+    "id": "09604f45a466",
+    "monthKey": "2026-12",
+    "title": "Telangana High Court issues bailable warrants against TSCAB officials",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-08"
+  },
+  "2bcce3e38b13": {
+    "id": "2bcce3e38b13",
+    "monthKey": "2026-12",
+    "title": "Telangana High Court seeks details of stone-crushing units operating in Kokapet",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-08"
+  },
+  "70f1a2a641cd": {
+    "id": "70f1a2a641cd",
+    "monthKey": "2026-12",
+    "title": "KRMB allocates 4.4 TMCft of Nagarjuna Sagar water each to Telangana, Andhra Pradesh",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-08"
+  },
+  "00876c632533": {
+    "id": "00876c632533",
+    "monthKey": "2026-12",
+    "title": "Rahul takes on Centre as Revanth praises BJP government for support",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-08"
+  },
+  "94484aa5462d": {
+    "id": "94484aa5462d",
+    "monthKey": "2026-12",
+    "title": "Revanth Reddy announces Telangana Global Summit dates for June 2027",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-08"
+  },
+  "17c44a4f40de": {
+    "id": "17c44a4f40de",
+    "monthKey": "2026-12",
+    "title": "First Play Multisports Academy inaugurated in Sainikpuri, Hyderabad",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-08"
+  },
+  "811f6a4d487e": {
+    "id": "811f6a4d487e",
+    "monthKey": "2026-12",
+    "title": "Warangal Congress leader performs fake currency-note abhishekam to Revanth Reddy portrait",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-08"
+  },
+  "68a37381774a": {
+    "id": "68a37381774a",
+    "monthKey": "2026-12",
+    "title": "Nearly half of 108 Telangana investment agreements enter implementation stage: Sridhar Babu",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-08"
+  },
+  "7b3ab9915da0": {
+    "id": "7b3ab9915da0",
+    "monthKey": "2026-12",
+    "title": "Telangana plans Rs 10,000-crore package to tackle El Nino threat: Uttam Kumar Reddy",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-08"
+  },
+  "b1a70241e646": {
+    "id": "b1a70241e646",
+    "monthKey": "2026-12",
+    "title": "Rangareddy farmers criticise Telangana government over Global Summit",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-08"
+  },
+  "4af2a0382b30": {
+    "id": "4af2a0382b30",
+    "monthKey": "2026-12",
+    "title": "Madhya Pradesh Assembly ratifies Constitution (132nd Amendment) Bill, 2026",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-08"
+  },
+  "d766852a7604": {
+    "id": "d766852a7604",
+    "monthKey": "2026-12",
+    "title": "Bill to regulate use of government premises, proposal on reversing anti-conversion Act in Karnataka likely to be brought before Congress Legislature Party",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-08"
+  },
+  "eeedff6dda0f": {
+    "id": "eeedff6dda0f",
+    "monthKey": "2026-12",
+    "title": "Bihar Assembly ratifies 132nd Constitution Amendment Bill on delimitation and women’s quota",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-08"
+  },
+  "050f52ea9514": {
+    "id": "050f52ea9514",
+    "monthKey": "2026-12",
+    "title": "Assam, Manipur Assemblies ratify Constitution (132nd Amendment) Bill",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-08"
+  },
+  "9672f0264ea4": {
+    "id": "9672f0264ea4",
+    "monthKey": "2026-12",
+    "title": "350 under surveillance after two suspected Nipah deaths in Telangana’s Jagtial district",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-08"
+  },
+  "fd6e9e2f3e89": {
+    "id": "fd6e9e2f3e89",
+    "monthKey": "2026-12",
+    "title": "Delimitation Bill stand may adversely impact AIMIM, ASP prospects in U.P. polls: observers",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-08"
+  },
+  "85d1324aed28": {
+    "id": "85d1324aed28",
+    "monthKey": "2026-12",
+    "title": "First pictures from NASA’s Roman Space Telescope reveal the vast beauty of the universe",
+    "source": "The Hindu (Sci-Tech)",
+    "editionType": "scitech",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2026-12-08"
+  },
+  "3743c0af38b9": {
+    "id": "3743c0af38b9",
+    "monthKey": "2026-12",
+    "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने द इंडिया बिएनाले’ 26 का उद्घाटन किया",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-08"
+  },
+  "a8ac4d17ca75": {
+    "id": "a8ac4d17ca75",
+    "monthKey": "2026-12",
+    "title": "श्रम एवं रोजगार मंत्रालय ने लगभग 50 करोड़ नागरिकों को गरीबी से बाहर निकालने की भारत की ऐतिहासिक उपलब्धि का उत्सव मनाया",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-08"
+  },
+  "f1d064e05fee": {
+    "id": "f1d064e05fee",
+    "monthKey": "2026-12",
+    "title": "विधि कार्य विभाग ने सरकारी मुकदमों के कुशल एवं प्रभावी प्रबंधन विषय पर सम्मेलन आयोजित किया",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-08"
+  },
+  "95ca316bed90": {
+    "id": "95ca316bed90",
+    "monthKey": "2026-12",
+    "title": "नई दिल्ली में ‘द इंडिया बिएनाले-26’ के उद्घाटन के अवसर पर प्रधानमंत्री के संबोधन का मूल पाठ",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-08"
   }
 }
