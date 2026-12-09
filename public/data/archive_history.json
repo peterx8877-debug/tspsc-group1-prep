@@ -577,7 +577,7 @@
     "editionType": "editorial",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-08"
+    "date": "2026-12-09"
   },
   "86102a66c1ba": {
     "id": "86102a66c1ba",
@@ -907,7 +907,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-08"
+    "date": "2026-12-09"
   },
   "f24e2c3516f0": {
     "id": "f24e2c3516f0",
@@ -1107,7 +1107,7 @@
     "editionType": "editorial",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-08"
+    "date": "2026-12-09"
   },
   "f18a9fbb1fc8": {
     "id": "f18a9fbb1fc8",
@@ -1117,7 +1117,7 @@
     "editionType": "editorial",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-08"
+    "date": "2026-12-09"
   },
   "b80337f6ce26": {
     "id": "b80337f6ce26",
@@ -1227,7 +1227,7 @@
     "editionType": "scitech",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-08"
+    "date": "2026-12-09"
   },
   "af26993a3d40": {
     "id": "af26993a3d40",
@@ -1477,7 +1477,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-08"
+    "date": "2026-12-09"
   },
   "8ed226562e27": {
     "id": "8ed226562e27",
@@ -1487,7 +1487,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-08"
+    "date": "2026-12-09"
   },
   "d20c8b19be23": {
     "id": "d20c8b19be23",
@@ -1657,7 +1657,7 @@
     "editionType": "editorial",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-08"
+    "date": "2026-12-09"
   },
   "95ab701e74d1": {
     "id": "95ab701e74d1",
@@ -1727,7 +1727,7 @@
     "editionType": "scitech",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-08"
+    "date": "2026-12-09"
   },
   "a28eb409b01d": {
     "id": "a28eb409b01d",
@@ -1737,7 +1737,7 @@
     "editionType": "scitech",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-07"
+    "date": "2026-12-09"
   },
   "b733ff837d47": {
     "id": "b733ff837d47",
@@ -1947,7 +1947,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2026-12-08"
+    "date": "2026-12-09"
   },
   "3743c0af38b9": {
     "id": "3743c0af38b9",
@@ -1988,5 +1988,255 @@
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
     "date": "2026-12-08"
+  },
+  "f0434217fd2e": {
+    "id": "f0434217fd2e",
+    "monthKey": "2026-12",
+    "title": "Army, Air Force chiefs meet Revanth Reddy at Telangana Global Summit",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-09"
+  },
+  "74adb3e3bd72": {
+    "id": "74adb3e3bd72",
+    "monthKey": "2026-12",
+    "title": "Hemant Soren, Bhatti Vikramarka allegedly stopped from receiving Rajnath Singh",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-09"
+  },
+  "f64eb9b4e9e6": {
+    "id": "f64eb9b4e9e6",
+    "monthKey": "2026-12",
+    "title": "BRS leaders condemn arrest of former Telangana Digital Media Director Konatham Dileep",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-09"
+  },
+  "d86302bc0add": {
+    "id": "d86302bc0add",
+    "monthKey": "2026-12",
+    "title": "Singareni Thermal Power Plant accident kills worker, injures two in Telangana",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-09"
+  },
+  "16210e401df4": {
+    "id": "16210e401df4",
+    "monthKey": "2026-12",
+    "title": "Telangana bags 2.56 lakh crore investment pledges: Sridhar Babu",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-09"
+  },
+  "f8759e50d03e": {
+    "id": "f8759e50d03e",
+    "monthKey": "2026-12",
+    "title": "Telangana needs 20,000 MW additional power for new industries: Bhatti",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-09"
+  },
+  "b9ed9c3e66fd": {
+    "id": "b9ed9c3e66fd",
+    "monthKey": "2026-12",
+    "title": "Hyderabad salvage a draw against Haryana in Vijay Merchant Trophy",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-09"
+  },
+  "fd4161bcc8e0": {
+    "id": "fd4161bcc8e0",
+    "monthKey": "2026-12",
+    "title": "Telangana EAGLE Force busts interstate cocaine network, arrests accused in Goa",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-09"
+  },
+  "17b168f4047c": {
+    "id": "17b168f4047c",
+    "monthKey": "2026-12",
+    "title": "Telangana attracts proposals worth ₹5.75 lakh crore in two days",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-09"
+  },
+  "bbe3f4752c6e": {
+    "id": "bbe3f4752c6e",
+    "monthKey": "2026-12",
+    "title": "From Maasai to Gond: Invest Telangana summit brings indigenous communities from four countries",
+    "source": "The Hindu (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-09"
+  },
+  "8313ed82c94a": {
+    "id": "8313ed82c94a",
+    "monthKey": "2026-12",
+    "title": "Tantalising hunt: on the Vandalur tiger T37",
+    "source": "The Hindu (Editorial)",
+    "editionType": "editorial",
+    "subject": "Environment & Ecology",
+    "paper": "Prelims",
+    "date": "2026-12-09"
+  },
+  "9646f4fd6ce6": {
+    "id": "9646f4fd6ce6",
+    "monthKey": "2026-12",
+    "title": "Seizing the opportunity: on India’s trade deals",
+    "source": "The Hindu (Editorial)",
+    "editionType": "editorial",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-09"
+  },
+  "5ad85682e4ec": {
+    "id": "5ad85682e4ec",
+    "monthKey": "2026-12",
+    "title": "Two Bills pertaining to innovation authority and AI university passed in Karnataka Legislative Council",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-09"
+  },
+  "84cd15ec606c": {
+    "id": "84cd15ec606c",
+    "monthKey": "2026-12",
+    "title": "All cost and no living in Telangana",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-09"
+  },
+  "2f9cfd6f020d": {
+    "id": "2f9cfd6f020d",
+    "monthKey": "2026-12",
+    "title": "Four Nipah deaths confirmed in Telangana, surveillance stepped up",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-09"
+  },
+  "782e0326c0be": {
+    "id": "782e0326c0be",
+    "monthKey": "2026-12",
+    "title": "Rahul Gandhi meets Youth Congress protestors who targeted Opposition MPs for supporting Delimitation Bill",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-09"
+  },
+  "35b289ffc986": {
+    "id": "35b289ffc986",
+    "monthKey": "2026-12",
+    "title": "Actor Imran Khan should be directed to ‘leave India’, apology not enough: BJP leader",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-09"
+  },
+  "2a830ff47a7a": {
+    "id": "2a830ff47a7a",
+    "monthKey": "2026-12",
+    "title": "When a black panther was shot dead by police in Chennai",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-09"
+  },
+  "477ef8181f45": {
+    "id": "477ef8181f45",
+    "monthKey": "2026-12",
+    "title": "What are general-purpose bonds, the RBI’s proposed funding route for banks? | Explained",
+    "source": "The Hindu (Economy)",
+    "editionType": "economy",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-09"
+  },
+  "f7a0d2682a97": {
+    "id": "f7a0d2682a97",
+    "monthKey": "2026-12",
+    "title": "Seven mines auctioned on first day of Round 16 of Commercial Coal Mine auctions",
+    "source": "The Hindu (Economy)",
+    "editionType": "economy",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-09"
+  },
+  "f46f80bd48a8": {
+    "id": "f46f80bd48a8",
+    "monthKey": "2026-12",
+    "title": "U.K. PM Burnham and OpenAI’s Altman discuss international AI safeguards",
+    "source": "The Hindu (Tech)",
+    "editionType": "scitech",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2026-12-09"
+  },
+  "aa041cd13708": {
+    "id": "aa041cd13708",
+    "monthKey": "2026-12",
+    "title": "भारत और यूनाइटेड किंगडम को अपने ऐतिहासिक संबंधों को नई गति देने के लिए संसदीय सहयोग को और गहरा करना चाहिए: लोक सभा अध्यक्ष",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-09"
+  },
+  "44284cf2d767": {
+    "id": "44284cf2d767",
+    "monthKey": "2026-12",
+    "title": "आर्थिक चुनौतियों को पीछे छोड़ शिक्षा से सशक्तिकरण की राह",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-09"
+  },
+  "24c9ba8f4a0a": {
+    "id": "24c9ba8f4a0a",
+    "monthKey": "2026-12",
+    "title": "ग्रामीण विकास मंत्रालय द्वारा नई दिल्ली के सुंदर नर्सरी में आयोजित सरस शक्ति फूड फेस्टिवल 2026 का समापन",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-09"
+  },
+  "853777c9ef86": {
+    "id": "853777c9ef86",
+    "monthKey": "2026-12",
+    "title": "केंद्रीय मंत्री श्री सी. आर. पाटील ने अबू धाबी में आयोजित संयुक्त राष्ट्र जल सम्मेलन, 2026 में भारतीय प्रतिनिधिमंडल का नेतृत्व किया; जल संरक्षण और प्रबंधन में भारत की परिवर्तनकारी यात्रा का उल्लेख किया",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-09"
   }
 }
