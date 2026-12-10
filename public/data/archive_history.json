@@ -1107,7 +1107,7 @@
     "editionType": "editorial",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-09"
+    "date": "2026-12-10"
   },
   "f18a9fbb1fc8": {
     "id": "f18a9fbb1fc8",
@@ -1117,7 +1117,7 @@
     "editionType": "editorial",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-09"
+    "date": "2026-12-10"
   },
   "b80337f6ce26": {
     "id": "b80337f6ce26",
@@ -1657,7 +1657,7 @@
     "editionType": "editorial",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-09"
+    "date": "2026-12-10"
   },
   "95ab701e74d1": {
     "id": "95ab701e74d1",
@@ -1723,11 +1723,11 @@
     "id": "14ebdade34db",
     "monthKey": "2026-12",
     "title": "COP31 and the unmet promises of climate action",
-    "source": "The Hindu (Sci-Tech)",
+    "source": "The Hindu (Environment)",
     "editionType": "scitech",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-09"
+    "date": "2026-12-10"
   },
   "a28eb409b01d": {
     "id": "a28eb409b01d",
@@ -1947,7 +1947,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2026-12-09"
+    "date": "2026-12-10"
   },
   "3743c0af38b9": {
     "id": "3743c0af38b9",
@@ -2238,5 +2238,315 @@
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
     "date": "2026-12-09"
+  },
+  "91dcbb232e4b": {
+    "id": "91dcbb232e4b",
+    "monthKey": "2026-12",
+    "title": "Revanth Reddy credits NTR, YSR and KCR for policies driving Hyderabad’s growth",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-10"
+  },
+  "0f1d33959e6e": {
+    "id": "0f1d33959e6e",
+    "monthKey": "2026-12",
+    "title": "KCR predicts BRS sweep in next Assembly, Lok Sabha elections",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-10"
+  },
+  "623583a535d3": {
+    "id": "623583a535d3",
+    "monthKey": "2026-12",
+    "title": "Telangana govt orders tighter Nipah surveillance, quarantine of primary contacts",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-10"
+  },
+  "dd7585eb9c0b": {
+    "id": "dd7585eb9c0b",
+    "monthKey": "2026-12",
+    "title": "Telangana on high alert as CM reviews Nipah preparedness",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-10"
+  },
+  "ae9f492fce11": {
+    "id": "ae9f492fce11",
+    "monthKey": "2026-12",
+    "title": "Nipah situation in Telangana under control: NJORT",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-10"
+  },
+  "ccac6b627c1d": {
+    "id": "ccac6b627c1d",
+    "monthKey": "2026-12",
+    "title": "Telangana: Nipah death toll rises to five; one patient under treatment",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-10"
+  },
+  "cbb1dc73fce2": {
+    "id": "cbb1dc73fce2",
+    "monthKey": "2026-12",
+    "title": "BRS activists celebrate ‘Deeksha Vijaya Divas’, hail KCR hunger strike",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-10"
+  },
+  "de518ba7dc8f": {
+    "id": "de518ba7dc8f",
+    "monthKey": "2026-12",
+    "title": "Bars asked to pay ‘kickbacks’ for scrapping privilege fee",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-10"
+  },
+  "6bd3baf22dc9": {
+    "id": "6bd3baf22dc9",
+    "monthKey": "2026-12",
+    "title": "Telangana’s Nipah death toll rises to four",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-10"
+  },
+  "06bdd7a195bc": {
+    "id": "06bdd7a195bc",
+    "monthKey": "2026-12",
+    "title": "DPS Nacharam student wins gold at Telangana shooting championship",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-10"
+  },
+  "bd12a7bd8261": {
+    "id": "bd12a7bd8261",
+    "monthKey": "2026-12",
+    "title": "Stop the spread: on the Nipah cases in Telangana",
+    "source": "The Hindu (Editorial)",
+    "editionType": "editorial",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-10"
+  },
+  "888d376381db": {
+    "id": "888d376381db",
+    "monthKey": "2026-12",
+    "title": "Tantalising hunt: on the elusive Vandalur tiger",
+    "source": "The Hindu (Editorial)",
+    "editionType": "editorial",
+    "subject": "Environment & Ecology",
+    "paper": "Prelims",
+    "date": "2026-12-10"
+  },
+  "8075bf9b30f5": {
+    "id": "8075bf9b30f5",
+    "monthKey": "2026-12",
+    "title": "A new start: on forming the next government in Israel",
+    "source": "The Hindu (Editorial)",
+    "editionType": "editorial",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-10"
+  },
+  "e3e18461dfcc": {
+    "id": "e3e18461dfcc",
+    "monthKey": "2026-12",
+    "title": "Vandalur tiger trail: Day-wise updates as massive search is on to capture the big cat near Chennai",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Environment & Ecology",
+    "paper": "Prelims",
+    "date": "2026-12-10"
+  },
+  "9236cb1ff594": {
+    "id": "9236cb1ff594",
+    "monthKey": "2026-12",
+    "title": "U.P. BJP leaders write to ECI pushing demands, calls for state-wide verification of suspected dual voters",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-10"
+  },
+  "0bd763463cbd": {
+    "id": "0bd763463cbd",
+    "monthKey": "2026-12",
+    "title": "Man poses as writer, steals clothes worth ₹50,000 from Janhvi Kapoor’s Mumbai residence; arrested",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-10"
+  },
+  "16120eb346a3": {
+    "id": "16120eb346a3",
+    "monthKey": "2026-12",
+    "title": "Nipah not airborne like Covid, but highly fatal; hygiene is key, says scientist",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-10"
+  },
+  "c84afe35c785": {
+    "id": "c84afe35c785",
+    "monthKey": "2026-12",
+    "title": "IRCTC allows passengers to opt out of meals on 39 Vande Bharat trains after criticism over compulsory charges",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-10"
+  },
+  "819d0480be28": {
+    "id": "819d0480be28",
+    "monthKey": "2026-12",
+    "title": "How secure is the open-source code powering India’s digital systems? | Explained",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-10"
+  },
+  "546923c69718": {
+    "id": "546923c69718",
+    "monthKey": "2026-12",
+    "title": "India's cropped area, irrigation, women's land ownership rise in latest agriculture census: Government",
+    "source": "The Hindu (Economy)",
+    "editionType": "economy",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-10"
+  },
+  "096765ed78c4": {
+    "id": "096765ed78c4",
+    "monthKey": "2026-12",
+    "title": "U.S. Fed rate hike: Fed chair says not late in raising rates to fight inflation",
+    "source": "The Hindu (Economy)",
+    "editionType": "economy",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-10"
+  },
+  "856dfa3fb137": {
+    "id": "856dfa3fb137",
+    "monthKey": "2026-12",
+    "title": "U.S. Fed raises interest rates despite extraordinary Trump pressure",
+    "source": "The Hindu (Economy)",
+    "editionType": "economy",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-10"
+  },
+  "ee30841a0c7c": {
+    "id": "ee30841a0c7c",
+    "monthKey": "2026-12",
+    "title": "Seeing COP31 through a metaphor",
+    "source": "The Hindu (Economy)",
+    "editionType": "economy",
+    "subject": "Environment & Ecology",
+    "paper": "Prelims",
+    "date": "2026-12-10"
+  },
+  "0677f162aa3f": {
+    "id": "0677f162aa3f",
+    "monthKey": "2026-12",
+    "title": "RBI eyes durable liquidity tools as core surplus seen narrowing to ₹2 trillion",
+    "source": "The Hindu (Economy)",
+    "editionType": "economy",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-10"
+  },
+  "a7897eace623": {
+    "id": "a7897eace623",
+    "monthKey": "2026-12",
+    "title": "This tiger eats dosa: How Chennai marketeers are banking on Vandalur’s GFD-22",
+    "source": "The Hindu (Environment)",
+    "editionType": "scitech",
+    "subject": "Environment & Ecology",
+    "paper": "Prelims",
+    "date": "2026-12-10"
+  },
+  "2e5c38f94b88": {
+    "id": "2e5c38f94b88",
+    "monthKey": "2026-12",
+    "title": "Lava launches Bold N4 5G with Vayu AI and Bold N4 Pro in India",
+    "source": "The Hindu (Tech)",
+    "editionType": "scitech",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2026-12-10"
+  },
+  "505a82ffc3bd": {
+    "id": "505a82ffc3bd",
+    "monthKey": "2026-12",
+    "title": "U.S. House to consider Bill with new China tech curbs amid Nvidia scandal",
+    "source": "The Hindu (Tech)",
+    "editionType": "scitech",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-10"
+  },
+  "9329e7f75705": {
+    "id": "9329e7f75705",
+    "monthKey": "2026-12",
+    "title": "सामाजिक उपेक्षा से आर्थिक सशक्तिकरण की ओर",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-10"
+  },
+  "0e986537402d": {
+    "id": "0e986537402d",
+    "monthKey": "2026-12",
+    "title": "लोक सभा अध्यक्ष ने वंचित वर्गों तक स्वास्थ्य सेवाएं और सम्मान पहुंचाने के लिए सामूहिक प्रयासों का आह्वान किया",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-10"
+  },
+  "601165ac4cbe": {
+    "id": "601165ac4cbe",
+    "monthKey": "2026-12",
+    "title": "MY भारत का ‘विकसित भारत युवा संवाद - नारी शक्ति संस्करण’ उत्तर प्रदेश में शुरू; पहले दिन तीन जिलों में आयोजित हुए कार्यक्रम",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-10"
+  },
+  "308cf0f09862": {
+    "id": "308cf0f09862",
+    "monthKey": "2026-12",
+    "title": "काशी तमिल संगमम 5.0 का 12वां दिन: तमिलनाडु की महिलाओं की भागीदारी वाले प्रतिनिधिमंडल के छठे जत्थे ने वाराणसी के ऐतिहासिक और सांस्कृतिक स्थलों का भ्रमण किया",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-10"
   }
 }
