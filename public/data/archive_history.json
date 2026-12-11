@@ -1107,7 +1107,7 @@
     "editionType": "editorial",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
   },
   "f18a9fbb1fc8": {
     "id": "f18a9fbb1fc8",
@@ -1657,7 +1657,7 @@
     "editionType": "editorial",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
   },
   "95ab701e74d1": {
     "id": "95ab701e74d1",
@@ -1947,7 +1947,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
   },
   "3743c0af38b9": {
     "id": "3743c0af38b9",
@@ -2347,7 +2347,7 @@
     "editionType": "editorial",
     "subject": "Telangana Economy & Policies",
     "paper": "Prelims",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
   },
   "888d376381db": {
     "id": "888d376381db",
@@ -2357,7 +2357,7 @@
     "editionType": "editorial",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
   },
   "8075bf9b30f5": {
     "id": "8075bf9b30f5",
@@ -2437,7 +2437,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
   },
   "096765ed78c4": {
     "id": "096765ed78c4",
@@ -2447,7 +2447,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
   },
   "856dfa3fb137": {
     "id": "856dfa3fb137",
@@ -2457,7 +2457,7 @@
     "editionType": "economy",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
   },
   "ee30841a0c7c": {
     "id": "ee30841a0c7c",
@@ -2467,7 +2467,7 @@
     "editionType": "economy",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
   },
   "0677f162aa3f": {
     "id": "0677f162aa3f",
@@ -2477,7 +2477,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
   },
   "a7897eace623": {
     "id": "a7897eace623",
@@ -2487,7 +2487,7 @@
     "editionType": "scitech",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
   },
   "2e5c38f94b88": {
     "id": "2e5c38f94b88",
@@ -2497,7 +2497,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
   },
   "505a82ffc3bd": {
     "id": "505a82ffc3bd",
@@ -2548,5 +2548,245 @@
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
     "date": "2026-12-10"
+  },
+  "d1f3cbf842ac": {
+    "id": "d1f3cbf842ac",
+    "monthKey": "2026-12",
+    "title": "Courts not a playground for political battles: Supreme Court",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-11"
+  },
+  "bd62d44be639": {
+    "id": "bd62d44be639",
+    "monthKey": "2026-12",
+    "title": "Telangana set for Khelo India Youth Games 2026 opening ceremony",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-11"
+  },
+  "c82b7eab01c5": {
+    "id": "c82b7eab01c5",
+    "monthKey": "2026-12",
+    "title": "Telangana to convert Rs 9.7 lakh crore investment pacts into projects: Bhatti",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-11"
+  },
+  "e96f2f290e84": {
+    "id": "e96f2f290e84",
+    "monthKey": "2026-12",
+    "title": "Telangana TET 2026 results to be released on Friday after 12 noon",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-11"
+  },
+  "a8a76af4f9fb": {
+    "id": "a8a76af4f9fb",
+    "monthKey": "2026-12",
+    "title": "Fruit bats suspected of contaminating toddy in Telangana Nipah outbreak",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-11"
+  },
+  "dd7e89640168": {
+    "id": "dd7e89640168",
+    "monthKey": "2026-12",
+    "title": "Congress in deep slumber as AP moves to divert Telangana’s water: KTR",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-11"
+  },
+  "f9acfac0b571": {
+    "id": "f9acfac0b571",
+    "monthKey": "2026-12",
+    "title": "University of Colorado Denver opens applications for Hyderabad campus for 2027 intake",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-11"
+  },
+  "99dfd0fc15ec": {
+    "id": "99dfd0fc15ec",
+    "monthKey": "2026-12",
+    "title": "Persian Ramayana, Taj Mahal cost record on display at Telangana summit expo",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-11"
+  },
+  "ed834c30ef14": {
+    "id": "ed834c30ef14",
+    "monthKey": "2026-12",
+    "title": "Hyderabad traffic restrictions around LB Stadium on Friday for Khelo India Youth Games",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-11"
+  },
+  "32f7945a9fb7": {
+    "id": "32f7945a9fb7",
+    "monthKey": "2026-12",
+    "title": "Hyderabad makes registration mandatory for private water tankers",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-11"
+  },
+  "34eed351216f": {
+    "id": "34eed351216f",
+    "monthKey": "2026-12",
+    "title": "Symbol of syncretism: on the Court interim order and Thiruppurankundram",
+    "source": "The Hindu (Editorial)",
+    "editionType": "editorial",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-11"
+  },
+  "2145d0c1c35f": {
+    "id": "2145d0c1c35f",
+    "monthKey": "2026-12",
+    "title": "Turbulent skies: On the SpiceJet crisis",
+    "source": "The Hindu (Editorial)",
+    "editionType": "editorial",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-11"
+  },
+  "5c2d6620c441": {
+    "id": "5c2d6620c441",
+    "monthKey": "2026-12",
+    "title": "A bold new orbit for Telangana’s growth ambition",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-11"
+  },
+  "316b57afd86a": {
+    "id": "316b57afd86a",
+    "monthKey": "2026-12",
+    "title": "Maharashtra Assembly passes Bill against organised exam paper leaks",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-11"
+  },
+  "db4c5761874d": {
+    "id": "db4c5761874d",
+    "monthKey": "2026-12",
+    "title": "India, Czech Republic elevate ties to strategic partnership, set five-year goal to triple bilateral trade",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2026-12-11"
+  },
+  "d752a8285be7": {
+    "id": "d752a8285be7",
+    "monthKey": "2026-12",
+    "title": "Speculation rife in Bihar over who will be the next JD(U) chief",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-11"
+  },
+  "0b4a6d8d92a3": {
+    "id": "0b4a6d8d92a3",
+    "monthKey": "2026-12",
+    "title": "In Assam, alleged mafia payments, hiked land revenue rates hurt families already facing high inflation",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-11"
+  },
+  "c6d091788219": {
+    "id": "c6d091788219",
+    "monthKey": "2026-12",
+    "title": "Andhra Pradesh’s traditional terracotta artisans stare at crumbling future",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-11"
+  },
+  "0546fc6dc10d": {
+    "id": "0546fc6dc10d",
+    "monthKey": "2026-12",
+    "title": "Decoding the kitchen with data: How an IIIT-Delhi scientist is teaching AI to decode Indian flavours and invent healthier recipes",
+    "source": "The Hindu (Tech)",
+    "editionType": "scitech",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2026-12-11"
+  },
+  "76ceafdd2371": {
+    "id": "76ceafdd2371",
+    "monthKey": "2026-12",
+    "title": "India’s cyber systems are facing a reckoning driven by AI agents",
+    "source": "The Hindu (Tech)",
+    "editionType": "scitech",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2026-12-11"
+  },
+  "7748140f0c6b": {
+    "id": "7748140f0c6b",
+    "monthKey": "2026-12",
+    "title": "चेक रिपब्लिक के प्रधानमंत्री के साथ जॉइंट प्रेस स्टेटमेंट के दौरान प्रधानमंत्री का प्रेस स्टेटमेंट",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-11"
+  },
+  "4d2c66997d74": {
+    "id": "4d2c66997d74",
+    "monthKey": "2026-12",
+    "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने कहा - नशीले पदार्थों के कार्टेलों के खिलाफ हमारी निर्णायक कार्रवाई जारी",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-11"
+  },
+  "485453c8ea2a": {
+    "id": "485453c8ea2a",
+    "monthKey": "2026-12",
+    "title": "भारत-अमेरिका ऊर्जा सुरक्षा साझेदारी का शुभारंभ",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-11"
+  },
+  "c6b0bd565e6d": {
+    "id": "c6b0bd565e6d",
+    "monthKey": "2026-12",
+    "title": "केंद्रीय मंत्री ज्योतिरादित्य एम. सिंधिया ने एनईसी (एसओएनईसी) की योजनाओं पर संसदीय सलाहकार समिति की बैठक की अध्यक्षता की",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-11"
   }
 }
