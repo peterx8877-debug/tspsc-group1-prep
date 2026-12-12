@@ -1947,7 +1947,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2026-12-11"
+    "date": "2026-12-12"
   },
   "3743c0af38b9": {
     "id": "3743c0af38b9",
@@ -2347,7 +2347,7 @@
     "editionType": "editorial",
     "subject": "Telangana Economy & Policies",
     "paper": "Prelims",
-    "date": "2026-12-11"
+    "date": "2026-12-12"
   },
   "888d376381db": {
     "id": "888d376381db",
@@ -2357,7 +2357,7 @@
     "editionType": "editorial",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-11"
+    "date": "2026-12-12"
   },
   "8075bf9b30f5": {
     "id": "8075bf9b30f5",
@@ -2367,7 +2367,7 @@
     "editionType": "editorial",
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
-    "date": "2026-12-10"
+    "date": "2026-12-12"
   },
   "e3e18461dfcc": {
     "id": "e3e18461dfcc",
@@ -2377,7 +2377,7 @@
     "editionType": "national",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-10"
+    "date": "2026-12-12"
   },
   "9236cb1ff594": {
     "id": "9236cb1ff594",
@@ -2447,7 +2447,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-11"
+    "date": "2026-12-12"
   },
   "856dfa3fb137": {
     "id": "856dfa3fb137",
@@ -2457,7 +2457,7 @@
     "editionType": "economy",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-11"
+    "date": "2026-12-12"
   },
   "ee30841a0c7c": {
     "id": "ee30841a0c7c",
@@ -2467,7 +2467,7 @@
     "editionType": "economy",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-11"
+    "date": "2026-12-12"
   },
   "0677f162aa3f": {
     "id": "0677f162aa3f",
@@ -2487,7 +2487,7 @@
     "editionType": "scitech",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-11"
+    "date": "2026-12-12"
   },
   "2e5c38f94b88": {
     "id": "2e5c38f94b88",
@@ -2657,7 +2657,7 @@
     "editionType": "editorial",
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
-    "date": "2026-12-11"
+    "date": "2026-12-12"
   },
   "2145d0c1c35f": {
     "id": "2145d0c1c35f",
@@ -2737,7 +2737,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2026-12-11"
+    "date": "2026-12-12"
   },
   "76ceafdd2371": {
     "id": "76ceafdd2371",
@@ -2788,5 +2788,255 @@
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
     "date": "2026-12-11"
+  },
+  "219e4b1a481d": {
+    "id": "219e4b1a481d",
+    "monthKey": "2026-12",
+    "title": "Khelo India Youth Games 2026 begin with grand opening ceremony in Hyderabad",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-12"
+  },
+  "ae1b4516a19b": {
+    "id": "ae1b4516a19b",
+    "monthKey": "2026-12",
+    "title": "32 teams, 617 players to compete in All India Police T20 Cricket Tournament in Hyderabad",
+    "source": "The Hindu (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-12"
+  },
+  "bfdda7d9d10e": {
+    "id": "bfdda7d9d10e",
+    "monthKey": "2026-12",
+    "title": "AIDSO Hyderabad council opposes proposed merger of intermediate education",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-12"
+  },
+  "9a18605694bc": {
+    "id": "9a18605694bc",
+    "monthKey": "2026-12",
+    "title": "Hoorain Adeeba wins Telangana’s first Khelo India Youth Games medal",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-12"
+  },
+  "e4ea462f61ef": {
+    "id": "e4ea462f61ef",
+    "monthKey": "2026-12",
+    "title": "CPI(M) cautions against ‘Modimandering’ through delimitation exercise",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-12"
+  },
+  "bed9535ded83": {
+    "id": "bed9535ded83",
+    "monthKey": "2026-12",
+    "title": "Telangana BIE extends Intermediate exam fee payment deadline",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-12"
+  },
+  "cb0b0c6631ca": {
+    "id": "cb0b0c6631ca",
+    "monthKey": "2026-12",
+    "title": "No fresh Nipah cases in Telangana; all 78 samples test negative",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-12"
+  },
+  "67c6b7823403": {
+    "id": "67c6b7823403",
+    "monthKey": "2026-12",
+    "title": "Support BRS out of love for Telangana, not anger against Congress: KCR",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-12"
+  },
+  "66cbfd15336c": {
+    "id": "66cbfd15336c",
+    "monthKey": "2026-12",
+    "title": "Srinivas Goud threatens agitation over Almatti dam height expansion",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-12"
+  },
+  "f361f60395bc": {
+    "id": "f361f60395bc",
+    "monthKey": "2026-12",
+    "title": "Rajalingam Goud wins silver at 3rd Telangana Police Duty Meet",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-12"
+  },
+  "cd511a502378": {
+    "id": "cd511a502378",
+    "monthKey": "2026-12",
+    "title": "Bitter blowback: On Pakistan and the Balochistan terror attack",
+    "source": "The Hindu (Editorial)",
+    "editionType": "editorial",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-12"
+  },
+  "92ebcea1cf60": {
+    "id": "92ebcea1cf60",
+    "monthKey": "2026-12",
+    "title": "Checks on squares: On Sindarov’s chess victory",
+    "source": "The Hindu (Editorial)",
+    "editionType": "editorial",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-12"
+  },
+  "740b80dd07e9": {
+    "id": "740b80dd07e9",
+    "monthKey": "2026-12",
+    "title": "Vandalur tiger: Expression ‘hunt’ doesn’t necessarily mean shooting down, Madras High Court told",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Environment & Ecology",
+    "paper": "Prelims",
+    "date": "2026-12-12"
+  },
+  "236d22a12c9e": {
+    "id": "236d22a12c9e",
+    "monthKey": "2026-12",
+    "title": "Haryana issues advisory on Nipah virus; death of three Sirsa residents under scrutiny",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-12"
+  },
+  "7fc295305b70": {
+    "id": "7fc295305b70",
+    "monthKey": "2026-12",
+    "title": "Majhi calls for Odisha to become a $500-billion economy by 2036",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-12"
+  },
+  "19b755a01695": {
+    "id": "19b755a01695",
+    "monthKey": "2026-12",
+    "title": "PM Modi four-nation tour LIVE: At Toronto rally, Modi credits Carney for 'new momentum' in India-Canada ties",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-12"
+  },
+  "9bb690545708": {
+    "id": "9bb690545708",
+    "monthKey": "2026-12",
+    "title": "Keralam student held for selling stolen SBI customer data on dark web; 3,500 customers affected",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-12"
+  },
+  "da58a384ae3b": {
+    "id": "da58a384ae3b",
+    "monthKey": "2026-12",
+    "title": "Explained | Will the RBI MPC continue with more rate hikes?",
+    "source": "The Hindu (Economy)",
+    "editionType": "economy",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-12"
+  },
+  "ba54ae40debf": {
+    "id": "ba54ae40debf",
+    "monthKey": "2026-12",
+    "title": "In Bihar, everyone feels the pinch of inflation",
+    "source": "The Hindu (Economy)",
+    "editionType": "economy",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-12"
+  },
+  "5d1687b0cec7": {
+    "id": "5d1687b0cec7",
+    "monthKey": "2026-12",
+    "title": "Nvidia boss pledges overhaul of AI chip sales to stop China diversion",
+    "source": "The Hindu (Tech)",
+    "editionType": "scitech",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-12"
+  },
+  "9388cde28512": {
+    "id": "9388cde28512",
+    "monthKey": "2026-12",
+    "title": "Daily Quiz: On Apollo 17 mission",
+    "source": "The Hindu (Sci-Tech)",
+    "editionType": "scitech",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2026-12-12"
+  },
+  "c79fd585c839": {
+    "id": "c79fd585c839",
+    "monthKey": "2026-12",
+    "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने हैदराबाद में खेलो इंडिया यूथ गेम्स 2026 के शुभारंभ के अवसर पर युवा खिलाड़ियों से उत्साह और खेल भावना के साथ प्रतिस्पर्धा करने का आग्रह किया",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-12"
+  },
+  "d7f4afdf4125": {
+    "id": "d7f4afdf4125",
+    "monthKey": "2026-12",
+    "title": "रक्षा सचिव राजेश कुमार सिंह ने अखिल भारतीय डीएडी प्रश्नोत्तरी प्रतियोगिता 2026 के फाइनल समारोह में भाग लिया",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-12"
+  },
+  "70664e7d84df": {
+    "id": "70664e7d84df",
+    "monthKey": "2026-12",
+    "title": "केन्द्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने कहा, अब ड्रग कार्टेल के पास छिपने की कोई जगह नहीं बची है",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-12"
+  },
+  "502f21289b8d": {
+    "id": "502f21289b8d",
+    "monthKey": "2026-12",
+    "title": "सीएक्यूएम ने गाजियाबाद और हापुड़ में विंटर एक्शन प्लान के क्रियान्वयन की समीक्षा की; प्रदूषण नियंत्रण के लिए ठोस प्रगति सुनिश्चित करने के निर्देश दिए",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-12"
   }
 }
