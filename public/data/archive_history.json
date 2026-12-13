@@ -2347,7 +2347,7 @@
     "editionType": "editorial",
     "subject": "Telangana Economy & Policies",
     "paper": "Prelims",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   "888d376381db": {
     "id": "888d376381db",
@@ -2357,7 +2357,7 @@
     "editionType": "editorial",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   "8075bf9b30f5": {
     "id": "8075bf9b30f5",
@@ -2367,7 +2367,7 @@
     "editionType": "editorial",
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   "e3e18461dfcc": {
     "id": "e3e18461dfcc",
@@ -2377,7 +2377,7 @@
     "editionType": "national",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   "9236cb1ff594": {
     "id": "9236cb1ff594",
@@ -2447,7 +2447,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   "856dfa3fb137": {
     "id": "856dfa3fb137",
@@ -2457,7 +2457,7 @@
     "editionType": "economy",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   "ee30841a0c7c": {
     "id": "ee30841a0c7c",
@@ -2467,7 +2467,7 @@
     "editionType": "economy",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   "0677f162aa3f": {
     "id": "0677f162aa3f",
@@ -2487,7 +2487,7 @@
     "editionType": "scitech",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   "2e5c38f94b88": {
     "id": "2e5c38f94b88",
@@ -2657,7 +2657,7 @@
     "editionType": "editorial",
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   "2145d0c1c35f": {
     "id": "2145d0c1c35f",
@@ -2897,7 +2897,7 @@
     "editionType": "editorial",
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   "92ebcea1cf60": {
     "id": "92ebcea1cf60",
@@ -2907,7 +2907,7 @@
     "editionType": "editorial",
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   "740b80dd07e9": {
     "id": "740b80dd07e9",
@@ -2967,7 +2967,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   "ba54ae40debf": {
     "id": "ba54ae40debf",
@@ -2977,7 +2977,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   "5d1687b0cec7": {
     "id": "5d1687b0cec7",
@@ -2987,7 +2987,7 @@
     "editionType": "scitech",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   "9388cde28512": {
     "id": "9388cde28512",
@@ -2997,7 +2997,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   "c79fd585c839": {
     "id": "c79fd585c839",
@@ -3038,5 +3038,215 @@
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
     "date": "2026-12-12"
+  },
+  "ebd4374ed3de": {
+    "id": "ebd4374ed3de",
+    "monthKey": "2026-12",
+    "title": "OpenAI to explore setting up global AI Centre of Excellence in Telangana",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-13"
+  },
+  "f12e614c7132": {
+    "id": "f12e614c7132",
+    "monthKey": "2026-12",
+    "title": "Government effects reshuffle of IAS officers in Telangana",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-13"
+  },
+  "7dc63f1c59a0": {
+    "id": "7dc63f1c59a0",
+    "monthKey": "2026-12",
+    "title": "Former ISRO scientist stresses technology education, social awareness in schools",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2026-12-13"
+  },
+  "e58fa0d18159": {
+    "id": "e58fa0d18159",
+    "monthKey": "2026-12",
+    "title": "Hyderabad-based Dr. Shravan Raj elected ABVP’s national general secretary",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-13"
+  },
+  "1472723cffb4": {
+    "id": "1472723cffb4",
+    "monthKey": "2026-12",
+    "title": "Expedite Uppal flyover work: Telangana CM Revanth",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-13"
+  },
+  "d3181a5d8a72": {
+    "id": "d3181a5d8a72",
+    "monthKey": "2026-12",
+    "title": "Governor calls for drug-free Telangana",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-13"
+  },
+  "246d2f57be3c": {
+    "id": "246d2f57be3c",
+    "monthKey": "2026-12",
+    "title": "Newly eligible senior citizens await Cheyutha pensions in Telangana",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-13"
+  },
+  "45a93d671a03": {
+    "id": "45a93d671a03",
+    "monthKey": "2026-12",
+    "title": "Telangana confirms one more Nipah case, tally rises to seven",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-13"
+  },
+  "7641d1973751": {
+    "id": "7641d1973751",
+    "monthKey": "2026-12",
+    "title": "Around 4,000 avail passport services at Telangana Passport Mela",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-13"
+  },
+  "dea3a37f8f36": {
+    "id": "dea3a37f8f36",
+    "monthKey": "2026-12",
+    "title": "Hyderabad police book over 23,000 cases in wrong-side driving crackdown",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-13"
+  },
+  "0cb7e032a445": {
+    "id": "0cb7e032a445",
+    "monthKey": "2026-12",
+    "title": "Tiger in the city",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Environment & Ecology",
+    "paper": "Prelims",
+    "date": "2026-12-13"
+  },
+  "1af38797be51": {
+    "id": "1af38797be51",
+    "monthKey": "2026-12",
+    "title": "Escaped Vandalur tiger ‘safely recaptured alive’ after eight-day search",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Environment & Ecology",
+    "paper": "Prelims",
+    "date": "2026-12-13"
+  },
+  "bb9b2d1252da": {
+    "id": "bb9b2d1252da",
+    "monthKey": "2026-12",
+    "title": "Modi says India, Canada to deepen energy partnership; eyes greater nuclear cooperation",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2026-12-13"
+  },
+  "cd8ca52fb6e9": {
+    "id": "cd8ca52fb6e9",
+    "monthKey": "2026-12",
+    "title": "PM Modi four-nation tour LIVE: PM to meet Trump, attend G20 Leaders’ meeting in U.S.",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-13"
+  },
+  "dadb7a55ecf3": {
+    "id": "dadb7a55ecf3",
+    "monthKey": "2026-12",
+    "title": "Modi, Carney announce India-Canada trade deal and a new era in ties",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-13"
+  },
+  "a8b70fdb29e1": {
+    "id": "a8b70fdb29e1",
+    "monthKey": "2026-12",
+    "title": "External Affairs Minister Jaishankar highlights potential of responsible AI at Canada-India hackathon",
+    "source": "The Hindu (Tech)",
+    "editionType": "scitech",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2026-12-13"
+  },
+  "0f1ec41e8586": {
+    "id": "0f1ec41e8586",
+    "monthKey": "2026-12",
+    "title": "U.S. lawmakers blast Nvidia despite new move to fight chip smuggling",
+    "source": "The Hindu (Tech)",
+    "editionType": "scitech",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-13"
+  },
+  "7e9a85da4a91": {
+    "id": "7e9a85da4a91",
+    "monthKey": "2026-12",
+    "title": "कनाडा के प्रधानमंत्री के साथ जॉइंट प्रेस स्टेटमेंट के दौरान प्रधानमंत्री का प्रेस स्टेटमेंट",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-13"
+  },
+  "d5aec808b982": {
+    "id": "d5aec808b982",
+    "monthKey": "2026-12",
+    "title": "कनाडा-भारत व्यापक आर्थिक भागीदारी समझौते के लिए वार्ता पूरी होने पर संयुक्त वक्‍तव्‍य",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-13"
+  },
+  "8892961dcf50": {
+    "id": "8892961dcf50",
+    "monthKey": "2026-12",
+    "title": "जयपुर में आयोजित 71वें अति विशिष्ट रेल सेवा पुरस्कार-2026 समारोह में केंद्रीय रेल, सूचना एवं प्रसारण तथा इलेक्ट्रॉनिकी एवं सूचना प्रौद्योगिकी मंत्री श्री अश्विनी वैष्णव ने उत्कृष्ट कार्य करने वाले रेलकर्मियों को किया सम्मानित",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-13"
+  },
+  "f809650195e8": {
+    "id": "f809650195e8",
+    "monthKey": "2026-12",
+    "title": "देश की प्रतिभा केवल महानगरों तक सीमित नहीं, जोधपुर के गाँवों और ढाणियों में भी अपार हुनर मौजूद है” – श्री जयन्त चौधरी",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-13"
   }
 }
