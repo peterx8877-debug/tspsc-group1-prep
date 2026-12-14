@@ -237,7 +237,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-03"
+    "date": "2026-12-14"
   },
   "a747aab9dd0a": {
     "id": "a747aab9dd0a",
@@ -2347,7 +2347,7 @@
     "editionType": "editorial",
     "subject": "Telangana Economy & Policies",
     "paper": "Prelims",
-    "date": "2026-12-13"
+    "date": "2026-12-14"
   },
   "888d376381db": {
     "id": "888d376381db",
@@ -2357,7 +2357,7 @@
     "editionType": "editorial",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-13"
+    "date": "2026-12-14"
   },
   "8075bf9b30f5": {
     "id": "8075bf9b30f5",
@@ -2463,11 +2463,11 @@
     "id": "ee30841a0c7c",
     "monthKey": "2026-12",
     "title": "Seeing COP31 through a metaphor",
-    "source": "The Hindu (Economy)",
-    "editionType": "economy",
+    "source": "The Hindu (Environment)",
+    "editionType": "scitech",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-13"
+    "date": "2026-12-14"
   },
   "0677f162aa3f": {
     "id": "0677f162aa3f",
@@ -2487,7 +2487,7 @@
     "editionType": "scitech",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-13"
+    "date": "2026-12-14"
   },
   "2e5c38f94b88": {
     "id": "2e5c38f94b88",
@@ -2967,7 +2967,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-13"
+    "date": "2026-12-14"
   },
   "ba54ae40debf": {
     "id": "ba54ae40debf",
@@ -2977,7 +2977,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-13"
+    "date": "2026-12-14"
   },
   "5d1687b0cec7": {
     "id": "5d1687b0cec7",
@@ -2987,7 +2987,7 @@
     "editionType": "scitech",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-13"
+    "date": "2026-12-14"
   },
   "9388cde28512": {
     "id": "9388cde28512",
@@ -2997,7 +2997,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2026-12-13"
+    "date": "2026-12-14"
   },
   "c79fd585c839": {
     "id": "c79fd585c839",
@@ -3197,7 +3197,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2026-12-13"
+    "date": "2026-12-14"
   },
   "0f1ec41e8586": {
     "id": "0f1ec41e8586",
@@ -3248,5 +3248,265 @@
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
     "date": "2026-12-13"
+  },
+  "bf3ed0a9e7a9": {
+    "id": "bf3ed0a9e7a9",
+    "monthKey": "2026-12",
+    "title": "Hyderabad-based Skyroot Aerospace gets target of one rocket launch a week from PM Modi",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-14"
+  },
+  "b7f5dc19562f": {
+    "id": "b7f5dc19562f",
+    "monthKey": "2026-12",
+    "title": "Telangana to firmly oppose Almatti height increase: Uttam",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-14"
+  },
+  "ae3cfe24b6c6": {
+    "id": "ae3cfe24b6c6",
+    "monthKey": "2026-12",
+    "title": "Hyderabad hosts international meet on biotechnology, biomedicine and green chemistry",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-14"
+  },
+  "4be67a86cc3d": {
+    "id": "4be67a86cc3d",
+    "monthKey": "2026-12",
+    "title": "Govt. brings down appeal period for land owners aggrieved by resurvey",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-14"
+  },
+  "83c7839bb982": {
+    "id": "83c7839bb982",
+    "monthKey": "2026-12",
+    "title": "Hyderabad startup develops street-level flood forecasting and early warning system",
+    "source": "The Hindu (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-14"
+  },
+  "3744af0cde34": {
+    "id": "3744af0cde34",
+    "monthKey": "2026-12",
+    "title": "No new Nipah cases detected in Telangana",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-14"
+  },
+  "e5480fe8f415": {
+    "id": "e5480fe8f415",
+    "monthKey": "2026-12",
+    "title": "Hyderabad man held for alleged overseas job fraud in Jannaram",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-14"
+  },
+  "cf6b00aa5916": {
+    "id": "cf6b00aa5916",
+    "monthKey": "2026-12",
+    "title": "Five held for selling banned ‘Chinese Manja’ in Hyderabad",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-14"
+  },
+  "be0158039a6c": {
+    "id": "be0158039a6c",
+    "monthKey": "2026-12",
+    "title": "MBT urges Revanth to fill key vacancies in two GHMC circles",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-14"
+  },
+  "ffeba0a55415": {
+    "id": "ffeba0a55415",
+    "monthKey": "2026-12",
+    "title": "Former NTV editor Donthu Ramesh granted bail in social media posts case",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-14"
+  },
+  "61413768669e": {
+    "id": "61413768669e",
+    "monthKey": "2026-12",
+    "title": "High growth, low confidence: RBI surveys show consumers, GDP data are not vibing",
+    "source": "Indian Express (Explained)",
+    "editionType": "editorial",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-14"
+  },
+  "a7b5f51fb3ca": {
+    "id": "a7b5f51fb3ca",
+    "monthKey": "2026-12",
+    "title": "25 years of Parliament attacks: How terrorists breached security, who was responsible",
+    "source": "Indian Express (Explained)",
+    "editionType": "editorial",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-14"
+  },
+  "28b6b9483413": {
+    "id": "28b6b9483413",
+    "monthKey": "2026-12",
+    "title": "Ports in a storm: on Sagarmala 2.0",
+    "source": "The Hindu (Editorial)",
+    "editionType": "editorial",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-14"
+  },
+  "a449c0a29c50": {
+    "id": "a449c0a29c50",
+    "monthKey": "2026-12",
+    "title": "New road map: on delimitation assent",
+    "source": "The Hindu (Editorial)",
+    "editionType": "editorial",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-14"
+  },
+  "88e1b17a52c0": {
+    "id": "88e1b17a52c0",
+    "monthKey": "2026-12",
+    "title": "Telangana will firmly oppose Karnataka’s proposal on Almatti dam height increase: Uttam Kumar Reddy",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-14"
+  },
+  "f76707279d88": {
+    "id": "f76707279d88",
+    "monthKey": "2026-12",
+    "title": "IndiGo flight services rescheduled or cancelled due to Microsoft Azure disruption",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-14"
+  },
+  "137aec220c20": {
+    "id": "137aec220c20",
+    "monthKey": "2026-12",
+    "title": "IndiGo flight disruption due to Microsoft outage impacts air travellers across the world",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-14"
+  },
+  "ff7fc381e4ed": {
+    "id": "ff7fc381e4ed",
+    "monthKey": "2026-12",
+    "title": "PM Modi four-nation tour highlights: PM Modi holds bilateral meeting with U.K. Prime Minister Andy Burnham",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-14"
+  },
+  "6aa3e2905de1": {
+    "id": "6aa3e2905de1",
+    "monthKey": "2026-12",
+    "title": "Asansol coal mine explosion: Ventilation restored, rescue operation gathers pace; 48 workers remain trapped",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-14"
+  },
+  "11410e0034a7": {
+    "id": "11410e0034a7",
+    "monthKey": "2026-12",
+    "title": "PM Modi meets his U.K. counterpart Burnham in Miami ahead of G20 meeting",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-14"
+  },
+  "306b8ae54096": {
+    "id": "306b8ae54096",
+    "monthKey": "2026-12",
+    "title": "RBI hikes repo rate by 50 bps to 6% in fight against inflation",
+    "source": "Indian Express (Economy)",
+    "editionType": "economy",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-14"
+  },
+  "852cc790af65": {
+    "id": "852cc790af65",
+    "monthKey": "2026-12",
+    "title": "RBI not worried about gold loan stress, monitoring specific cases: Governor Sanjay Malhotra",
+    "source": "Indian Express (Economy)",
+    "editionType": "economy",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-14"
+  },
+  "9d22c82b2bd6": {
+    "id": "9d22c82b2bd6",
+    "monthKey": "2026-12",
+    "title": "प्रधानमंत्री ने श्री काशी विश्वनाथ धाम के लोकार्पण की पांचवीं वर्षगांठ पर देशवासियों को हार्दिक शुभकामनाएं दीं",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-14"
+  },
+  "fd687e20b4ee": {
+    "id": "fd687e20b4ee",
+    "monthKey": "2026-12",
+    "title": "भारत ने फरार नशीले पदार्थों के तस्करों को वापस लाकर कानून के सामने खड़ा कर दिया",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-14"
+  },
+  "209b91f53877": {
+    "id": "209b91f53877",
+    "monthKey": "2026-12",
+    "title": "केंद्रीय वस्त्र राज्य मंत्री श्री पबित्रा मार्गेरिटा ने राष्ट्रीय हस्तशिल्प सप्ताह के दौरान ‘क्राफ्टेड फॉर द फ्यूचर’ और ‘काशी रिविजिटेड’ का उद्घाटन किया",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-14"
+  },
+  "d97ab90a8cf5": {
+    "id": "d97ab90a8cf5",
+    "monthKey": "2026-12",
+    "title": "सीसीआरएएस ने 11वीं विश्व आयुर्वेद कांग्रेस में पंचकर्म, नेत्र क्रियाकल्प और अनुशस्त्र कर्म के लिए मानक संचालन प्रक्रिया जारी की",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-14"
   }
 }

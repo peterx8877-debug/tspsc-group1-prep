@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-13T07:47:30.197982+05:30",
+  "updatedAt": "2026-12-14T07:53:19.066659+05:30",
   "months": [
     {
       "monthKey": "2026-12",
       "label": "December 2026",
-      "nationalCount": 204,
-      "telanganaCount": 121,
+      "nationalCount": 220,
+      "telanganaCount": 131,
       "topThemes": [
         {
           "theme": "Telangana Economy & Policies",
           "paper": "Prelims",
-          "count": 122,
+          "count": 133,
           "highlights": [
             "Delimitation, women’s quota Bills to boost Telangana’s representation",
             "Telangana SIR: ECI extends enumeration form deadline to December 5",
@@ -21,7 +21,7 @@
         {
           "theme": "Current Affairs & Essay",
           "paper": "Prelims",
-          "count": 90,
+          "count": 101,
           "highlights": [
             "How the row over the Simon Commission in 1928 provoked a political turmoil in Tamil Nadu",
             "Devotees question religious identity of police after being told to stop bursting of crackers in Mangaluru",
@@ -32,7 +32,7 @@
         {
           "theme": "Polity & Governance",
           "paper": "Prelims",
-          "count": 43,
+          "count": 45,
           "highlights": [
             "Saying it as it is: on the Supreme Court’s directions to the FSSAI",
             "Intended consequences: on States, welfare and the SIR",
@@ -43,7 +43,7 @@
         {
           "theme": "Indian Economy",
           "paper": "Prelims",
-          "count": 30,
+          "count": 32,
           "highlights": [
             "Telangana oil palm farmers seek Rs 25,000 MSP amid decline in FFB prices",
             "‘Sizzling’ exports gave GDP growth a lift in Sept quarter. Will it hold?",
