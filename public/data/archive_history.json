@@ -2347,7 +2347,7 @@
     "editionType": "editorial",
     "subject": "Telangana Economy & Policies",
     "paper": "Prelims",
-    "date": "2026-12-14"
+    "date": "2026-12-15"
   },
   "888d376381db": {
     "id": "888d376381db",
@@ -2467,7 +2467,7 @@
     "editionType": "scitech",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-14"
+    "date": "2026-12-15"
   },
   "0677f162aa3f": {
     "id": "0677f162aa3f",
@@ -2487,7 +2487,7 @@
     "editionType": "scitech",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-14"
+    "date": "2026-12-15"
   },
   "2e5c38f94b88": {
     "id": "2e5c38f94b88",
@@ -2897,7 +2897,7 @@
     "editionType": "editorial",
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
-    "date": "2026-12-13"
+    "date": "2026-12-15"
   },
   "92ebcea1cf60": {
     "id": "92ebcea1cf60",
@@ -3377,7 +3377,7 @@
     "editionType": "editorial",
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
-    "date": "2026-12-14"
+    "date": "2026-12-15"
   },
   "a449c0a29c50": {
     "id": "a449c0a29c50",
@@ -3387,7 +3387,7 @@
     "editionType": "editorial",
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
-    "date": "2026-12-14"
+    "date": "2026-12-15"
   },
   "88e1b17a52c0": {
     "id": "88e1b17a52c0",
@@ -3508,5 +3508,305 @@
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
     "date": "2026-12-14"
+  },
+  "bcd1dfb29e76": {
+    "id": "bcd1dfb29e76",
+    "monthKey": "2026-12",
+    "title": "Bhaskar Engineering College organises six-day FDP on AI and quantum communication",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2026-12-15"
+  },
+  "cb496bc63bd5": {
+    "id": "cb496bc63bd5",
+    "monthKey": "2026-12",
+    "title": "Revanth Reddy attacks Modi over Delimitation Bill, accuses BJP of political gains",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-15"
+  },
+  "7da0d131296a": {
+    "id": "7da0d131296a",
+    "monthKey": "2026-12",
+    "title": "Telangana seeks Rs 30,000 crore drought assistance in Union Budget 2027-28",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-15"
+  },
+  "95a79f84d9d8": {
+    "id": "95a79f84d9d8",
+    "monthKey": "2026-12",
+    "title": "Telangana High Court quashes Wakf Board’s cancellation of 15-acre sale deed",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-15"
+  },
+  "f973260be970": {
+    "id": "f973260be970",
+    "monthKey": "2026-12",
+    "title": "Almatti Dam Row: Is Karnataka Blocking Telangana’s Krishna Water?",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-15"
+  },
+  "7f174aaaaed3": {
+    "id": "7f174aaaaed3",
+    "monthKey": "2026-12",
+    "title": "Telangana HC pulls up police for failing to arrest Miyapur brothel case accused",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-15"
+  },
+  "78be2c531ccf": {
+    "id": "78be2c531ccf",
+    "monthKey": "2026-12",
+    "title": "Telangana employees, contractors question pending dues despite investment claims",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-15"
+  },
+  "f5b20e84c039": {
+    "id": "f5b20e84c039",
+    "monthKey": "2026-12",
+    "title": "Class 6 student injured after touching overhead power line at Telangana railway station",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-15"
+  },
+  "724ffa66e744": {
+    "id": "724ffa66e744",
+    "monthKey": "2026-12",
+    "title": "Olectra rolls out 5,000th electric bus at Hyderabad facility",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-15"
+  },
+  "cfef23d70a08": {
+    "id": "cfef23d70a08",
+    "monthKey": "2026-12",
+    "title": "Kishan Reddy inaugurates third Critical Minerals Symposium at IIT Hyderabad",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-15"
+  },
+  "0c97a4928092": {
+    "id": "0c97a4928092",
+    "monthKey": "2026-12",
+    "title": "Back on track: On India-Canada bilateral ties",
+    "source": "The Hindu (Editorial)",
+    "editionType": "editorial",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-15"
+  },
+  "e7b14b0f83c3": {
+    "id": "e7b14b0f83c3",
+    "monthKey": "2026-12",
+    "title": "Occupation loop: On Israel’s Gadi Eisenkot government",
+    "source": "The Hindu (Editorial)",
+    "editionType": "editorial",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-15"
+  },
+  "14f948b06655": {
+    "id": "14f948b06655",
+    "monthKey": "2026-12",
+    "title": "Nirmala Sitharaman holds pre-Budget consultation with states and UTs",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-15"
+  },
+  "365aa2e0f12c": {
+    "id": "365aa2e0f12c",
+    "monthKey": "2026-12",
+    "title": "Kerala High Court seeks status report on probe against BJP leader R. Sreelekha",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-15"
+  },
+  "6e0fb32e0d4c": {
+    "id": "6e0fb32e0d4c",
+    "monthKey": "2026-12",
+    "title": "Kerala High Court allows publication of Mayilpeeli scholarship exam results",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-15"
+  },
+  "0fb9302faa17": {
+    "id": "0fb9302faa17",
+    "monthKey": "2026-12",
+    "title": "Bengal assembly repeals 2 colonial-era acts, amends 2 others due to ‘redundancy’",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-15"
+  },
+  "783e6a0871aa": {
+    "id": "783e6a0871aa",
+    "monthKey": "2026-12",
+    "title": "Patience wears thin as families wait for answers on workers trapped in Bengal mine",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-15"
+  },
+  "aa0a71705bc9": {
+    "id": "aa0a71705bc9",
+    "monthKey": "2026-12",
+    "title": "Complaints over unauthorised charity collections resurface in Kozhikode",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-15"
+  },
+  "6461c07a1be8": {
+    "id": "6461c07a1be8",
+    "monthKey": "2026-12",
+    "title": "Why the RBI may raise rates further",
+    "source": "The Hindu (Economy)",
+    "editionType": "economy",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-15"
+  },
+  "e7bc53b6269c": {
+    "id": "e7bc53b6269c",
+    "monthKey": "2026-12",
+    "title": "Retail inflation continues rising, hits 25-month high of 6.2% in November 2026",
+    "source": "The Hindu (Economy)",
+    "editionType": "economy",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-15"
+  },
+  "e9491f8995f4": {
+    "id": "e9491f8995f4",
+    "monthKey": "2026-12",
+    "title": "States ask Centre for GST revenue loss compensation, continuation of capex scheme",
+    "source": "The Hindu (Economy)",
+    "editionType": "economy",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-15"
+  },
+  "0785d5b0ecf7": {
+    "id": "0785d5b0ecf7",
+    "monthKey": "2026-12",
+    "title": "WPI inflation eases to 11.92% in November",
+    "source": "The Hindu (Economy)",
+    "editionType": "economy",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-15"
+  },
+  "90d5a0b5da5b": {
+    "id": "90d5a0b5da5b",
+    "monthKey": "2026-12",
+    "title": "Over 4-fold rise in pollution-linked claims in three years, working professionals account for the largest share",
+    "source": "The Hindu (Economy)",
+    "editionType": "economy",
+    "subject": "Environment & Ecology",
+    "paper": "Prelims",
+    "date": "2026-12-15"
+  },
+  "bd654c8155ca": {
+    "id": "bd654c8155ca",
+    "monthKey": "2026-12",
+    "title": "Supreme Court slams Tamil Nadu pollution board, orders immediate closure of 198 tanneries polluting Palar river",
+    "source": "The Hindu (Environment)",
+    "editionType": "scitech",
+    "subject": "Environment & Ecology",
+    "paper": "Prelims",
+    "date": "2026-12-15"
+  },
+  "fe7b3b6adcc9": {
+    "id": "fe7b3b6adcc9",
+    "monthKey": "2026-12",
+    "title": "Vandalur tiger: Do conflict carnivores belong in rescue facilities?",
+    "source": "The Hindu (Sci-Tech)",
+    "editionType": "scitech",
+    "subject": "Environment & Ecology",
+    "paper": "Prelims",
+    "date": "2026-12-15"
+  },
+  "bfa54b399f96": {
+    "id": "bfa54b399f96",
+    "monthKey": "2026-12",
+    "title": "Climate equity abroad but displacement at home",
+    "source": "The Hindu (Environment)",
+    "editionType": "scitech",
+    "subject": "Environment & Ecology",
+    "paper": "Prelims",
+    "date": "2026-12-15"
+  },
+  "7effe5e10bc2": {
+    "id": "7effe5e10bc2",
+    "monthKey": "2026-12",
+    "title": "G20 समिट के दौरान प्रधानमंत्री की टिप्पणी: Session 1 “Growth and Deregulation\"",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-15"
+  },
+  "798d04128f80": {
+    "id": "798d04128f80",
+    "monthKey": "2026-12",
+    "title": "सीएक्यूएम की 145वीं एनफोर्समेंट टास्क फोर्स बैठक में एनसीआर में अनुपालन की स्थिति और प्रवर्तन संबंधी कार्रवाइयों की समीक्षा",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-15"
+  },
+  "cf4d98d98279": {
+    "id": "cf4d98d98279",
+    "monthKey": "2026-12",
+    "title": "केंद्रीय स्वास्थ्य मंत्री श्री जे.पी. नड्डा ने एम्स मंगलागिरी की प्रगति की समीक्षा की, रोगी-केंद्रित स्वास्थ्य सेवाओं और संस्थागत क्षमता को सुदृढ़ करने पर जोर दिया",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-15"
+  },
+  "32624a571acc": {
+    "id": "32624a571acc",
+    "monthKey": "2026-12",
+    "title": "केंद्रीय वित्त और कॉर्पोरेट कार्य मंत्री श्रीमती निर्मला सीतारमण ने आज नई दिल्ली में राज्यों और केंद्र शासित प्रदेशों (जिनमें विधानमंडल हैं) के साथ बजट-पूर्व परामर्श बैठक की अध्यक्षता की",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-15"
   }
 }
