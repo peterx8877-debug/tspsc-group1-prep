@@ -237,7 +237,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-14"
+    "date": "2026-12-16"
   },
   "a747aab9dd0a": {
     "id": "a747aab9dd0a",
@@ -2737,7 +2737,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2026-12-12"
+    "date": "2026-12-16"
   },
   "76ceafdd2371": {
     "id": "76ceafdd2371",
@@ -3457,7 +3457,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-14"
+    "date": "2026-12-16"
   },
   "852cc790af65": {
     "id": "852cc790af65",
@@ -3627,7 +3627,7 @@
     "editionType": "editorial",
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
-    "date": "2026-12-15"
+    "date": "2026-12-16"
   },
   "14f948b06655": {
     "id": "14f948b06655",
@@ -3697,7 +3697,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-15"
+    "date": "2026-12-16"
   },
   "e7bc53b6269c": {
     "id": "e7bc53b6269c",
@@ -3707,7 +3707,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-15"
+    "date": "2026-12-16"
   },
   "e9491f8995f4": {
     "id": "e9491f8995f4",
@@ -3717,7 +3717,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-15"
+    "date": "2026-12-16"
   },
   "0785d5b0ecf7": {
     "id": "0785d5b0ecf7",
@@ -3747,7 +3747,7 @@
     "editionType": "scitech",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-15"
+    "date": "2026-12-16"
   },
   "fe7b3b6adcc9": {
     "id": "fe7b3b6adcc9",
@@ -3757,7 +3757,7 @@
     "editionType": "scitech",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-15"
+    "date": "2026-12-16"
   },
   "bfa54b399f96": {
     "id": "bfa54b399f96",
@@ -3808,5 +3808,275 @@
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
     "date": "2026-12-15"
+  },
+  "04d5137fc243": {
+    "id": "04d5137fc243",
+    "monthKey": "2026-12",
+    "title": "Telangana HC grants bail to Konatham Dileep",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-16"
+  },
+  "5c5d7319a35f": {
+    "id": "5c5d7319a35f",
+    "monthKey": "2026-12",
+    "title": "Telangana HC asks State to appoint interim Jangaon Collector",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-16"
+  },
+  "c1bcdc500ea4": {
+    "id": "c1bcdc500ea4",
+    "monthKey": "2026-12",
+    "title": "KRMB team inspects Nagarjuna Sagar dam amid Telangana-AP water dispute",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-16"
+  },
+  "bd5fe0adeeae": {
+    "id": "bd5fe0adeeae",
+    "monthKey": "2026-12",
+    "title": "Telangana bags four National Water Awards",
+    "source": "The Hindu (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-16"
+  },
+  "eaaf6d494005": {
+    "id": "eaaf6d494005",
+    "monthKey": "2026-12",
+    "title": "Moist air, lower temperatures cover Telangana with fog on December 15",
+    "source": "The Hindu (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-16"
+  },
+  "df5ff6016559": {
+    "id": "df5ff6016559",
+    "monthKey": "2026-12",
+    "title": "No new Nipah cases or deaths reported in Telangana on Tuesday",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-16"
+  },
+  "bb718eecde26": {
+    "id": "bb718eecde26",
+    "monthKey": "2026-12",
+    "title": "Telangana wins four silver, eight bronze medals at Khelo India Youth Games",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-16"
+  },
+  "a62e325e81cd": {
+    "id": "a62e325e81cd",
+    "monthKey": "2026-12",
+    "title": "Telangana Police begin preparations for 2027 Godavari Pushkaralu",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-16"
+  },
+  "83821f04dadc": {
+    "id": "83821f04dadc",
+    "monthKey": "2026-12",
+    "title": "Telangana EAGLE Force arrests 22 in international drug trafficking crackdown",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-16"
+  },
+  "232087516cb8": {
+    "id": "232087516cb8",
+    "monthKey": "2026-12",
+    "title": "Ponnam Prabhakar seeks Jaishankar’s help to bring Telangana man’s body from US",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-16"
+  },
+  "94e634c64e76": {
+    "id": "94e634c64e76",
+    "monthKey": "2026-12",
+    "title": "Mend the farm: on November’s retail inflation",
+    "source": "The Hindu (Editorial)",
+    "editionType": "editorial",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-16"
+  },
+  "73309020cf85": {
+    "id": "73309020cf85",
+    "monthKey": "2026-12",
+    "title": "Beyond the headline number: 3 inflation red flags the RBI can’t ignore",
+    "source": "Indian Express (Explained)",
+    "editionType": "editorial",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-16"
+  },
+  "9d06c9a79569": {
+    "id": "9d06c9a79569",
+    "monthKey": "2026-12",
+    "title": "Nipah in Telangana: Is the virus spreading and forming new hotspots?",
+    "source": "Indian Express (Explained)",
+    "editionType": "editorial",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-16"
+  },
+  "e3bdd412dc36": {
+    "id": "e3bdd412dc36",
+    "monthKey": "2026-12",
+    "title": "Despite past failures, why new satellite matters for India’s homegrown GPS ‘NavIC’",
+    "source": "Indian Express (Explained)",
+    "editionType": "editorial",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2026-12-16"
+  },
+  "b33cd83589d6": {
+    "id": "b33cd83589d6",
+    "monthKey": "2026-12",
+    "title": "Stress test: on India and the Azure outage",
+    "source": "The Hindu (Editorial)",
+    "editionType": "editorial",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-16"
+  },
+  "3581ea57ee47": {
+    "id": "3581ea57ee47",
+    "monthKey": "2026-12",
+    "title": "Free Trade Agreement about to be signed, EU and India must conclude Bilateral Investment Treaty soon: EU Ambassador",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-16"
+  },
+  "fd8c79247ac9": {
+    "id": "fd8c79247ac9",
+    "monthKey": "2026-12",
+    "title": "Delhi High Court directs preservation of CDRs of Sunjay Kapur, wife Priya",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-16"
+  },
+  "00c4aca3f3d2": {
+    "id": "00c4aca3f3d2",
+    "monthKey": "2026-12",
+    "title": "PM Modi four-nation tour LIVE: PM on the way to Brussels after concluding U.S. visit",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-16"
+  },
+  "bbcbe995a484": {
+    "id": "bbcbe995a484",
+    "monthKey": "2026-12",
+    "title": "Dhami’s T.N.-inspired ritual sparks concerns over Uttarakhand’s ecology",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-16"
+  },
+  "08e5ef6d1bbf": {
+    "id": "08e5ef6d1bbf",
+    "monthKey": "2026-12",
+    "title": "Trade unions demand strict action against guilty in Asansol mine blast issue",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-16"
+  },
+  "ee1df567dc0f": {
+    "id": "ee1df567dc0f",
+    "monthKey": "2026-12",
+    "title": "Bengal mine explosion HIGHLIGHTS: Army joins rescue operations at Asansol coal mine accident site; death toll rises to five",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-16"
+  },
+  "ed6aa0c5b2f9": {
+    "id": "ed6aa0c5b2f9",
+    "monthKey": "2026-12",
+    "title": "Climate’s impact on seasonal migration in Maharashtra",
+    "source": "The Hindu (Environment)",
+    "editionType": "scitech",
+    "subject": "Environment & Ecology",
+    "paper": "Prelims",
+    "date": "2026-12-16"
+  },
+  "19805f7e71c2": {
+    "id": "19805f7e71c2",
+    "monthKey": "2026-12",
+    "title": "U.S. space, energy and patent agencies hit by new AI hacking wave, data shows",
+    "source": "The Hindu (Tech)",
+    "editionType": "scitech",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2026-12-16"
+  },
+  "448caea1a6bc": {
+    "id": "448caea1a6bc",
+    "monthKey": "2026-12",
+    "title": "G20 समिट के दौरान प्रधानमंत्री की टिप्पणी: Session 2 “Energy Abundance\"",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-16"
+  },
+  "1e62f40713b2": {
+    "id": "1e62f40713b2",
+    "monthKey": "2026-12",
+    "title": "भारतीय रेलवे ने यात्रियों की सुविधा के लिए प्रमुख मार्गों पर 22 विशेष ट्रेन ट्रिप्स की व्यवस्था की",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-16"
+  },
+  "b3f943591738": {
+    "id": "b3f943591738",
+    "monthKey": "2026-12",
+    "title": "पर्यटन मंत्रालय ने चीन के हाइकोउ में आयोजित चीन इंटरनेशनल ट्रैवल मार्ट (सीआईटीएम) 2026 में हिस्सा लिया",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-16"
+  },
+  "252ab712a131": {
+    "id": "252ab712a131",
+    "monthKey": "2026-12",
+    "title": "360वें प्रकाश पर्व के लिए भारतीय रेल की विशेष तैयारी",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-16"
   }
 }

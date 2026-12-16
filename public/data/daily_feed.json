@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T07:43:29.598760+05:30",
-  "istDate": "2026-12-15",
+  "generatedAt": "2026-12-16T07:11:27.511160+05:30",
+  "istDate": "2026-12-16",
   "aiEnhanced": false,
   "sourcesChecked": [
     {
@@ -16,7 +16,7 @@
     {
       "name": "The Hindu (Hyderabad)",
       "status": "ok",
-      "count": 5
+      "count": 4
     },
     {
       "name": "The Hindu (Editorial)",
@@ -41,32 +41,32 @@
     {
       "name": "The Hindu (Environment)",
       "status": "ok",
-      "count": 11
+      "count": 10
     },
     {
       "name": "Indian Express (Explained)",
-      "status": "error",
-      "count": 0
+      "status": "ok",
+      "count": 12
     },
     {
       "name": "Indian Express (Editorials)",
-      "status": "error",
-      "count": 0
+      "status": "ok",
+      "count": 12
     },
     {
       "name": "Indian Express (Economy)",
-      "status": "error",
-      "count": 0
+      "status": "ok",
+      "count": 12
     },
     {
       "name": "Telangana Today (State)",
       "status": "ok",
-      "count": 11
+      "count": 12
     },
     {
       "name": "Telangana Today (Hyderabad)",
       "status": "ok",
-      "count": 12
+      "count": 10
     },
     {
       "name": "PIB India",
@@ -78,272 +78,335 @@
     {
       "name": "TGPSC Official Portal",
       "url": "https://www.tgpsc.gov.in/",
-      "lastChecked": "2026-12-15 07:43 IST",
-      "note": "Portal link ready — Check Group 1 exam schedules, notifications & syllabus"
+      "lastChecked": "2026-12-16 07:11 IST",
+      "note": "Live (HTTP 200) — Check Group 1 exam schedules, notifications & syllabus"
     },
     {
       "name": "Telangana State Portal (Socio-Economic Outlook)",
       "url": "https://www.telangana.gov.in/",
-      "lastChecked": "2026-12-15 07:43 IST",
+      "lastChecked": "2026-12-16 07:11 IST",
       "note": "Live (HTTP 200) — Planning Dept Socio-Economic Outlook & state schemes"
     },
     {
       "name": "Union Budget & Economic Survey",
       "url": "https://www.indiabudget.gov.in/",
-      "lastChecked": "2026-12-15 07:43 IST",
+      "lastChecked": "2026-12-16 07:11 IST",
       "note": "Live (HTTP 200) — Official Union Budget & Economic Survey documents"
     },
     {
       "name": "NCERT Official e-Books",
       "url": "https://ncert.nic.in/textbook.php",
-      "lastChecked": "2026-12-15 07:43 IST",
+      "lastChecked": "2026-12-16 07:11 IST",
       "note": "Portal link ready — Class 11-12 Geography, Sociology & Fine Arts PDFs"
     },
     {
       "name": "Press Information Bureau (PIB)",
       "url": "https://www.pib.gov.in/",
-      "lastChecked": "2026-12-15 07:43 IST",
+      "lastChecked": "2026-12-16 07:11 IST",
       "note": "Live (HTTP 200) — Official Govt of India releases & cabinet decisions"
     }
   ],
   "items": [
     {
-      "id": "bcd1dfb29e76",
-      "title": "Bhaskar Engineering College organises six-day FDP on AI and quantum communication",
-      "source": "Telangana Today (Hyderabad)",
-      "editionType": "telangana",
-      "publishedAt": "Mon, 14 Dec 2026 18:05:56 +0530",
-      "url": "https://telanganatoday.com/page-4-advt-must-bhaskar-engineering-college-hosts-quantum-ai-fdp",
-      "paperTags": [
-        "Prelims",
-        "Paper V (S&T & DI)"
-      ],
-      "subject": "Science & Technology",
-      "summary": "Bhaskar Engineering College is organising a six-day AICTE-ATAL-sponsored faculty development programme on advanced communication engineering, focusing on quantum systems and artificial intelligence. The event features 10 expert-led sessions and an industrial visit to ISRO's National Remote Sensing Centre",
-      "prelimsBullets": [
-        "Source Focus: Telangana Today (Hyderabad) — mapped to Science & Technology.",
-        "Key Point: Bhaskar Engineering College is organising a six-day AICTE-ATAL-sponsored faculty development programme on advanced communication engineering, focusing on quantu"
-      ],
-      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper V (S&T & DI) (connect national policy with Telangana state implementation).",
-      "essayTheme": null
-    },
-    {
-      "id": "cb496bc63bd5",
-      "title": "Revanth Reddy attacks Modi over Delimitation Bill, accuses BJP of political gains",
+      "id": "04d5137fc243",
+      "title": "Telangana HC grants bail to Konatham Dileep",
       "source": "Telangana Today (State)",
       "editionType": "telangana",
-      "publishedAt": "Mon, 14 Dec 2026 17:40:39 +0530",
-      "url": "https://telanganatoday.com/revanth-sees-electoral-motive-in-delimitation",
+      "publishedAt": "Tue, 15 Dec 2026 12:00:43 +0530",
+      "url": "https://telanganatoday.com/hc-grants-bail-to-konatham-dileep",
       "paperTags": [
         "Prelims",
         "Paper IV (Economy & Dev)"
       ],
       "subject": "Telangana Economy & Policies",
-      "summary": "Chief Minister A. Revanth Reddy alleged that the proposed Delimitation Bill was intended to help the BJP gain more seats, while accusing BRS president K. Chandrashekhar Rao of supporting the legislation",
+      "summary": "The Telangana High Court granted bail to former Telangana Digital Media Director Konatham Dileep after finding procedural lapses in his arrest by Cyber Crime police in a case over social media posts.",
       "prelimsBullets": [
         "Source Focus: Telangana Today (State) — mapped to Telangana Economy & Policies.",
-        "Key Point: Chief Minister A. Revanth Reddy alleged that the proposed Delimitation Bill was intended to help the BJP gain more seats, while accusing BRS president K. Chandr"
+        "Key Point: The Telangana High Court granted bail to former Telangana Digital Media Director Konatham Dileep after finding procedural lapses in his arrest by Cyber Crime po"
       ],
       "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev) (connect national policy with Telangana state implementation).",
       "essayTheme": null
     },
     {
-      "id": "7da0d131296a",
-      "title": "Telangana seeks Rs 30,000 crore drought assistance in Union Budget 2027-28",
-      "source": "Telangana Today (State)",
-      "editionType": "telangana",
-      "publishedAt": "Mon, 14 Dec 2026 14:14:43 +0530",
-      "url": "https://telanganatoday.com/telangana-seeks-rs-30-000-crore-drought-aid",
-      "paperTags": [
-        "Prelims",
-        "Paper IV (Economy & Dev)"
-      ],
-      "subject": "Telangana Economy & Policies",
-      "summary": "Telangana has sought Rs 30,000 crore in drought assistance and a higher borrowing limit in the 2027-28 Union Budget. Deputy Chief Minister Bhatti Vikramarka also urged the Centre to fund major irrigation, transport, infrastructure and education projects across the State",
-      "prelimsBullets": [
-        "Source Focus: Telangana Today (State) — mapped to Telangana Economy & Policies.",
-        "Key Point: Telangana has sought Rs 30,000 crore in drought assistance and a higher borrowing limit in the 2027-28 Union Budget. Deputy Chief Minister Bhatti Vikramarka als"
-      ],
-      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev) (connect national policy with Telangana state implementation).",
-      "essayTheme": null
-    },
-    {
-      "id": "95a79f84d9d8",
-      "title": "Telangana High Court quashes Wakf Board’s cancellation of 15-acre sale deed",
+      "id": "5c5d7319a35f",
+      "title": "Telangana HC asks State to appoint interim Jangaon Collector",
       "source": "Telangana Today (Hyderabad)",
       "editionType": "telangana",
-      "publishedAt": "Mon, 14 Dec 2026 17:35:02 +0530",
-      "url": "https://telanganatoday.com/telangana-high-court-quashes-wakf-boards-cancellation-of-15-acre-sale-deed",
+      "publishedAt": "Tue, 15 Dec 2026 16:13:47 +0530",
+      "url": "https://telanganatoday.com/telangana-hc-asks-state-to-appoint-interim-jangaon-collector",
       "paperTags": [
         "Prelims",
         "Paper IV (Economy & Dev)"
       ],
       "subject": "Telangana Economy & Policies",
-      "summary": "The Telangana High Court has set aside the Wakf Board's cancellation of a registered sale deed covering 15 acres in Sangareddy district, citing procedural lapses and lack of notice. It said the Board could approach a civil court",
+      "summary": "The Telangana High Court asked the State Government to consider appointing an interim Jangaon Collector after the incumbent was advised three weeks’ bed rest. The Court also noted over 30 petitions challenging revenue orders allegedly prepared using artificial intelligence",
       "prelimsBullets": [
         "Source Focus: Telangana Today (Hyderabad) — mapped to Telangana Economy & Policies.",
-        "Key Point: The Telangana High Court has set aside the Wakf Board's cancellation of a registered sale deed covering 15 acres in Sangareddy district, citing procedural lapse"
+        "Key Point: The Telangana High Court asked the State Government to consider appointing an interim Jangaon Collector after the incumbent was advised three weeks’ bed rest. T"
       ],
       "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev) (connect national policy with Telangana state implementation).",
       "essayTheme": null
     },
     {
-      "id": "f973260be970",
-      "title": "Almatti Dam Row: Is Karnataka Blocking Telangana’s Krishna Water?",
+      "id": "c1bcdc500ea4",
+      "title": "KRMB team inspects Nagarjuna Sagar dam amid Telangana-AP water dispute",
       "source": "Telangana Today (State)",
       "editionType": "telangana",
-      "publishedAt": "Mon, 14 Dec 2026 13:55:34 +0530",
-      "url": "https://telanganatoday.com/almatti-dam-row-is-karnataka-blocking-telanganas-krishna-water",
+      "publishedAt": "Tue, 15 Dec 2026 13:51:58 +0530",
+      "url": "https://telanganatoday.com/krmb-team-inspects-ap-water-projects",
       "paperTags": [
         "Prelims",
         "Paper IV (Economy & Dev)"
       ],
       "subject": "Telangana Economy & Policies",
-      "summary": "Karnataka's move to raise Almatti Dam's height has sparked fresh concerns over Telangana's Krishna water security. With up to 130 TMC potentially held upstream, irrigation projects and downstream inflows could be affected. What does the Supreme Court stay mean?",
+      "summary": "A high-level KRMB team inspected Nagarjuna Sagar dam and two Andhra Pradesh irrigation projects facing objections from Telangana. The team held a brief meeting with officials from both States, while BRS leaders submitted a representation seeking protection of Telangana's Krishna water rights",
       "prelimsBullets": [
         "Source Focus: Telangana Today (State) — mapped to Telangana Economy & Policies.",
-        "Key Point: Karnataka's move to raise Almatti Dam's height has sparked fresh concerns over Telangana's Krishna water security. With up to 130 TMC potentially held upstream,"
+        "Key Point: A high-level KRMB team inspected Nagarjuna Sagar dam and two Andhra Pradesh irrigation projects facing objections from Telangana. The team held a brief meeting "
       ],
       "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev) (connect national policy with Telangana state implementation).",
       "essayTheme": null
     },
     {
-      "id": "7f174aaaaed3",
-      "title": "Telangana HC pulls up police for failing to arrest Miyapur brothel case accused",
-      "source": "Telangana Today (Hyderabad)",
+      "id": "bd5fe0adeeae",
+      "title": "Telangana bags four National Water Awards",
+      "source": "The Hindu (Hyderabad)",
       "editionType": "telangana",
-      "publishedAt": "Mon, 14 Dec 2026 17:38:06 +0530",
-      "url": "https://telanganatoday.com/telangana-hc-pulls-up-police-for-failing-to-arrest-miyapur-brothel-case-accused",
+      "publishedAt": "Tue, 15 Dec 2026 19:44:01 +0530",
+      "url": "https://www.thehindu.com/news/national/telangana/telangana-bags-four-national-water-awards/article71816461.ece",
       "paperTags": [
         "Prelims",
         "Paper IV (Economy & Dev)"
       ],
       "subject": "Telangana Economy & Policies",
-      "summary": "The Telangana High Court criticised police for failing to arrest a man accused of human trafficking and running a brothel in Miyapur, despite his name appearing in the FIR. It granted him anticipatory bail with conditions and ordered police appearances",
+      "summary": "Hyderabad ranks first in the South Zone under Jal Sanchay Jan Bhagidari; Jogulamba Gadwal, Mahabubnagar and Adilabad districts secure honours; 11 districts and one Municipal Corporation picked for incentives",
       "prelimsBullets": [
-        "Source Focus: Telangana Today (Hyderabad) — mapped to Telangana Economy & Policies.",
-        "Key Point: The Telangana High Court criticised police for failing to arrest a man accused of human trafficking and running a brothel in Miyapur, despite his name appearing"
+        "Source Focus: The Hindu (Hyderabad) — mapped to Telangana Economy & Policies.",
+        "Key Point: Hyderabad ranks first in the South Zone under Jal Sanchay Jan Bhagidari; Jogulamba Gadwal, Mahabubnagar and Adilabad districts secure honours; 11 districts and "
       ],
       "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev) (connect national policy with Telangana state implementation).",
       "essayTheme": null
     },
     {
-      "id": "78be2c531ccf",
-      "title": "Telangana employees, contractors question pending dues despite investment claims",
-      "source": "Telangana Today (Hyderabad)",
+      "id": "eaaf6d494005",
+      "title": "Moist air, lower temperatures cover Telangana with fog on December 15",
+      "source": "The Hindu (Hyderabad)",
       "editionType": "telangana",
-      "publishedAt": "Mon, 14 Dec 2026 16:14:25 +0530",
-      "url": "https://telanganatoday.com/employees-pensioners-seek-pending-dues",
+      "publishedAt": "Tue, 15 Dec 2026 15:23:37 +0530",
+      "url": "https://www.thehindu.com/news/national/telangana/moist-air-lower-temperatures-cover-telangana-with-fog-on-december-15/article71817408.ece",
       "paperTags": [
         "Prelims",
         "Paper IV (Economy & Dev)"
       ],
       "subject": "Telangana Economy & Policies",
-      "summary": "Telangana employees, pensioners and contractors are questioning the government's delay in clearing pending dues despite claims of grounded investments and record GST collections. Demands include PRC implementation, Dearness Allowances and payments for outstanding contractual bills",
+      "summary": "IMD Hyderabad Centre forecasts no change in mercury levels forecast over three days",
       "prelimsBullets": [
-        "Source Focus: Telangana Today (Hyderabad) — mapped to Telangana Economy & Policies.",
-        "Key Point: Telangana employees, pensioners and contractors are questioning the government's delay in clearing pending dues despite claims of grounded investments and recor"
+        "Source Focus: The Hindu (Hyderabad) — mapped to Telangana Economy & Policies.",
+        "Key Point: IMD Hyderabad Centre forecasts no change in mercury levels forecast over three days"
       ],
       "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev) (connect national policy with Telangana state implementation).",
       "essayTheme": null
     },
     {
-      "id": "f5b20e84c039",
-      "title": "Class 6 student injured after touching overhead power line at Telangana railway station",
+      "id": "df5ff6016559",
+      "title": "No new Nipah cases or deaths reported in Telangana on Tuesday",
       "source": "Telangana Today (State)",
       "editionType": "telangana",
-      "publishedAt": "Mon, 14 Dec 2026 19:01:24 +0530",
-      "url": "https://telanganatoday.com/11-year-old-suffers-shock-on-coal-train",
+      "publishedAt": "Tue, 15 Dec 2026 16:44:11 +0530",
+      "url": "https://telanganatoday.com/no-new-nipah-cases-reported-in-telangana",
       "paperTags": [
         "Prelims",
         "Paper IV (Economy & Dev)"
       ],
       "subject": "Telangana Economy & Policies",
-      "summary": "An 11-year-old boy suffered a severe electric shock after climbing a coal-laden goods train at Pandurangapuram railway station near Kothagudem in Telangana. He was initially taken to Bhadrachalam Area Hospital and later referred to MGM Hospital in Warangal",
+      "summary": "Telangana reported no new Nipah cases or deaths on Tuesday, with all 41 samples collected from suspected patients testing negative. The State has recorded seven positive cases so far, while 280 contacts remain in hospital isolation",
       "prelimsBullets": [
         "Source Focus: Telangana Today (State) — mapped to Telangana Economy & Policies.",
-        "Key Point: An 11-year-old boy suffered a severe electric shock after climbing a coal-laden goods train at Pandurangapuram railway station near Kothagudem in Telangana. He "
+        "Key Point: Telangana reported no new Nipah cases or deaths on Tuesday, with all 41 samples collected from suspected patients testing negative. The State has recorded seven"
       ],
       "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev) (connect national policy with Telangana state implementation).",
       "essayTheme": null
     },
     {
-      "id": "724ffa66e744",
-      "title": "Olectra rolls out 5,000th electric bus at Hyderabad facility",
-      "source": "Telangana Today (State)",
-      "editionType": "telangana",
-      "publishedAt": "Mon, 14 Dec 2026 14:09:31 +0530",
-      "url": "https://telanganatoday.com/olectra-rolls-out-5-000th-electric-bus-for-web",
-      "paperTags": [
-        "Prelims",
-        "Paper IV (Economy & Dev)"
-      ],
-      "subject": "Telangana Economy & Policies",
-      "summary": "Olectra Greentech has rolled out its 5,000th electric bus at its Hyderabad manufacturing facility, becoming the first Indian electric bus maker to reach the milestone, according to the company. Its fleet operates across 10 States and three Union Territories",
-      "prelimsBullets": [
-        "Source Focus: Telangana Today (State) — mapped to Telangana Economy & Policies.",
-        "Key Point: Olectra Greentech has rolled out its 5,000th electric bus at its Hyderabad manufacturing facility, becoming the first Indian electric bus maker to reach the mil"
-      ],
-      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev) (connect national policy with Telangana state implementation).",
-      "essayTheme": null
-    },
-    {
-      "id": "cfef23d70a08",
-      "title": "Kishan Reddy inaugurates third Critical Minerals Symposium at IIT Hyderabad",
+      "id": "bb718eecde26",
+      "title": "Telangana wins four silver, eight bronze medals at Khelo India Youth Games",
       "source": "Telangana Today (Hyderabad)",
       "editionType": "telangana",
-      "publishedAt": "Mon, 14 Dec 2026 17:47:17 +0530",
-      "url": "https://telanganatoday.com/critical-minerals-research-focus-at-iith",
+      "publishedAt": "Tue, 15 Dec 2026 19:40:25 +0530",
+      "url": "https://telanganatoday.com/telangana-win-four-silver-at-kiyg",
       "paperTags": [
         "Prelims",
         "Paper IV (Economy & Dev)"
       ],
       "subject": "Telangana Economy & Policies",
-      "summary": "Union Minister G. Kishan Reddy inaugurated the third Critical Minerals Symposium at IIT Hyderabad. Organised by the Australia-India Critical Minerals Research Hub, the event brought together experts from four countries to discuss sustainable mining, research and resilient supply chains",
+      "summary": "Telangana enjoyed its most productive day at the Khelo India Youth Games, winning four silver and eight bronze medals. Meanwhile, Haryana claimed six rowing gold medals to move into second place, while Maharashtra continued to lead the overall standings",
       "prelimsBullets": [
         "Source Focus: Telangana Today (Hyderabad) — mapped to Telangana Economy & Policies.",
-        "Key Point: Union Minister G. Kishan Reddy inaugurated the third Critical Minerals Symposium at IIT Hyderabad. Organised by the Australia-India Critical Minerals Research H"
+        "Key Point: Telangana enjoyed its most productive day at the Khelo India Youth Games, winning four silver and eight bronze medals. Meanwhile, Haryana claimed six rowing gol"
       ],
       "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev) (connect national policy with Telangana state implementation).",
       "essayTheme": null
     },
     {
-      "id": "bd12a7bd8261",
-      "title": "Stop the spread: on the Nipah cases in Telangana",
+      "id": "a62e325e81cd",
+      "title": "Telangana Police begin preparations for 2027 Godavari Pushkaralu",
+      "source": "Telangana Today (Hyderabad)",
+      "editionType": "telangana",
+      "publishedAt": "Tue, 15 Dec 2026 18:37:42 +0530",
+      "url": "https://telanganatoday.com/meeting-held",
+      "paperTags": [
+        "Prelims",
+        "Paper IV (Economy & Dev)"
+      ],
+      "subject": "Telangana Economy & Policies",
+      "summary": "Telangana Police have begun planning security and crowd management for the 2027 Godavari Pushkaralu. The State has identified 74 locations across eight districts, with proposed facilities including bathing ghats, parking areas, CCTV surveillance and command centres",
+      "prelimsBullets": [
+        "Source Focus: Telangana Today (Hyderabad) — mapped to Telangana Economy & Policies.",
+        "Key Point: Telangana Police have begun planning security and crowd management for the 2027 Godavari Pushkaralu. The State has identified 74 locations across eight district"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev) (connect national policy with Telangana state implementation).",
+      "essayTheme": null
+    },
+    {
+      "id": "83821f04dadc",
+      "title": "Telangana EAGLE Force arrests 22 in international drug trafficking crackdown",
+      "source": "Telangana Today (Hyderabad)",
+      "editionType": "telangana",
+      "publishedAt": "Tue, 15 Dec 2026 18:06:10 +0530",
+      "url": "https://telanganatoday.com/drug-syndicate",
+      "paperTags": [
+        "Prelims",
+        "Paper IV (Economy & Dev)"
+      ],
+      "subject": "Telangana Economy & Policies",
+      "summary": "Telangana EAGLE Force has busted an alleged international drug trafficking syndicate and arrested 22 operatives, including eight Nigerian nationals. Investigators uncovered a network spanning several States, with alleged links to shell companies, mule accounts and hawala transactions",
+      "prelimsBullets": [
+        "Source Focus: Telangana Today (Hyderabad) — mapped to Telangana Economy & Policies.",
+        "Key Point: Telangana EAGLE Force has busted an alleged international drug trafficking syndicate and arrested 22 operatives, including eight Nigerian nationals. Investigato"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev) (connect national policy with Telangana state implementation).",
+      "essayTheme": null
+    },
+    {
+      "id": "232087516cb8",
+      "title": "Ponnam Prabhakar seeks Jaishankar’s help to bring Telangana man’s body from US",
+      "source": "Telangana Today (Hyderabad)",
+      "editionType": "telangana",
+      "publishedAt": "Tue, 15 Dec 2026 17:48:02 +0530",
+      "url": "https://telanganatoday.com/minister-urges-centre-to-get-harish-s-body-from-us",
+      "paperTags": [
+        "Prelims",
+        "Paper IV (Economy & Dev)"
+      ],
+      "subject": "Telangana Economy & Policies",
+      "summary": "Minister Ponnam Prabhakar has urged the Centre and Telangana Chief Minister to facilitate the repatriation of Voggu Harish's body from the US. He also sought financial assistance for the family, which is struggling to meet transportation and other expenses",
+      "prelimsBullets": [
+        "Source Focus: Telangana Today (Hyderabad) — mapped to Telangana Economy & Policies.",
+        "Key Point: Minister Ponnam Prabhakar has urged the Centre and Telangana Chief Minister to facilitate the repatriation of Voggu Harish's body from the US. He also sought fi"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev) (connect national policy with Telangana state implementation).",
+      "essayTheme": null
+    },
+    {
+      "id": "94e634c64e76",
+      "title": "Mend the farm: on November’s retail inflation",
       "source": "The Hindu (Editorial)",
       "editionType": "editorial",
-      "publishedAt": "Thu, 10 Dec 2026 01:13:27 +0530",
-      "url": "https://www.thehindu.com/opinion/editorial/stop-the-spread-on-the-nipah-cases-in-telangana/article71795751.ece",
+      "publishedAt": "Wed, 16 Dec 2026 00:30:02 +0530",
+      "url": "https://www.thehindu.com/opinion/editorial/mend-the-farm-on-novembers-retail-inflation/article71818530.ece",
+      "paperTags": [
+        "Prelims",
+        "Paper IV (Economy & Dev)",
+        "Paper I (Essay)"
+      ],
+      "subject": "Indian Economy",
+      "summary": "Inflation may remain above RBI’s upper tolerance limit in the near term",
+      "prelimsBullets": [
+        "Source Focus: The Hindu (Editorial) — mapped to Indian Economy.",
+        "Key Point: Inflation may remain above RBI’s upper tolerance limit in the near term"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev), Paper I (Essay) (connect national policy with Telangana state implementation).",
+      "essayTheme": "Indian Economy"
+    },
+    {
+      "id": "73309020cf85",
+      "title": "Beyond the headline number: 3 inflation red flags the RBI can’t ignore",
+      "source": "Indian Express (Explained)",
+      "editionType": "editorial",
+      "publishedAt": "Tue, 15 Dec 2026 04:47:02 +0000",
+      "url": "https://indianexpress.com/article/explained/explained-economics/the-three-red-flags-in-indias-inflation-data-the-rbi-will-have-to-navigate-11006136/",
+      "paperTags": [
+        "Prelims",
+        "Paper IV (Economy & Dev)",
+        "Paper I (Essay)"
+      ],
+      "subject": "Indian Economy",
+      "summary": "Beyond the headline number: 3 inflation red flags the RBI can’t ignore",
+      "prelimsBullets": [
+        "Source Focus: Indian Express (Explained) — mapped to Indian Economy.",
+        "Key Point: Beyond the headline number: 3 inflation red flags the RBI can’t ignore"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev), Paper I (Essay) (connect national policy with Telangana state implementation).",
+      "essayTheme": "Indian Economy"
+    },
+    {
+      "id": "9d06c9a79569",
+      "title": "Nipah in Telangana: Is the virus spreading and forming new hotspots?",
+      "source": "Indian Express (Explained)",
+      "editionType": "editorial",
+      "publishedAt": "Wed, 16 Dec 2026 00:50:42 +0000",
+      "url": "https://indianexpress.com/article/explained/explained-health/nipah-telangana-virus-spread-new-states-11007291/",
       "paperTags": [
         "Prelims",
         "Paper IV (Economy & Dev)",
         "Paper I (Essay)"
       ],
       "subject": "Telangana Economy & Policies",
-      "summary": "New Nipah cases must not lead to fears of a wider epidemic",
+      "summary": "Nipah in Telangana: Is the virus spreading and forming new hotspots?",
       "prelimsBullets": [
-        "Source Focus: The Hindu (Editorial) — mapped to Telangana Economy & Policies.",
-        "Key Point: New Nipah cases must not lead to fears of a wider epidemic"
+        "Source Focus: Indian Express (Explained) — mapped to Telangana Economy & Policies.",
+        "Key Point: Nipah in Telangana: Is the virus spreading and forming new hotspots?"
       ],
       "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev), Paper I (Essay) (connect national policy with Telangana state implementation).",
       "essayTheme": "Telangana Economy & Policies"
     },
     {
-      "id": "0c97a4928092",
-      "title": "Back on track: On India-Canada bilateral ties",
+      "id": "e3bdd412dc36",
+      "title": "Despite past failures, why new satellite matters for India’s homegrown GPS ‘NavIC’",
+      "source": "Indian Express (Explained)",
+      "editionType": "editorial",
+      "publishedAt": "Tue, 15 Dec 2026 00:30:50 +0000",
+      "url": "https://indianexpress.com/article/explained/explained-sci-tech/india-navic-kargil-critical-national-security-11005624/",
+      "paperTags": [
+        "Prelims",
+        "Paper V (S&T & DI)",
+        "Paper I (Essay)"
+      ],
+      "subject": "Science & Technology",
+      "summary": "Despite past failures, why new satellite matters for India’s homegrown GPS ‘NavIC’",
+      "prelimsBullets": [
+        "Source Focus: Indian Express (Explained) — mapped to Science & Technology.",
+        "Key Point: Despite past failures, why new satellite matters for India’s homegrown GPS ‘NavIC’"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper V (S&T & DI), Paper I (Essay) (connect national policy with Telangana state implementation).",
+      "essayTheme": "Science & Technology"
+    },
+    {
+      "id": "b33cd83589d6",
+      "title": "Stress test: on India and the Azure outage",
       "source": "The Hindu (Editorial)",
       "editionType": "editorial",
-      "publishedAt": "Tue, 15 Dec 2026 00:46:30 +0530",
-      "url": "https://www.thehindu.com/opinion/editorial/back-on-track-on-india-canada-bilateral-ties/article71814254.ece",
+      "publishedAt": "Wed, 16 Dec 2026 00:22:30 +0530",
+      "url": "https://www.thehindu.com/opinion/editorial/stress-test-on-india-and-the-azure-outage/article71818491.ece",
       "paperTags": [
         "Prelims",
         "Paper I (Essay)"
       ],
       "subject": "Current Affairs & Essay",
-      "summary": "India and Canada have been brought together by transactional pragmatism",
+      "summary": "India must adopt a mixed-ownership computing economy",
       "prelimsBullets": [
         "Source Focus: The Hindu (Editorial) — mapped to Current Affairs & Essay.",
-        "Key Point: India and Canada have been brought together by transactional pragmatism"
+        "Key Point: India must adopt a mixed-ownership computing economy"
       ],
       "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper I (Essay) (connect national policy with Telangana state implementation).",
       "essayTheme": "Current Affairs & Essay"
@@ -353,7 +416,7 @@
       "title": "Occupation loop: On Israel’s Gadi Eisenkot government",
       "source": "The Hindu (Editorial)",
       "editionType": "editorial",
-      "publishedAt": "Tue, 15 Dec 2026 00:40:06 +0530",
+      "publishedAt": "Tue, 15 Dec 2026 13:00:48 +0530",
       "url": "https://www.thehindu.com/opinion/editorial/occupation-loop-on-israels-gadi-eisenkot-government/article71814228.ece",
       "paperTags": [
         "Prelims",
@@ -369,181 +432,121 @@
       "essayTheme": "Current Affairs & Essay"
     },
     {
-      "id": "28b6b9483413",
-      "title": "Ports in a storm: on Sagarmala 2.0",
-      "source": "The Hindu (Editorial)",
-      "editionType": "editorial",
-      "publishedAt": "Mon, 14 Dec 2026 10:59:25 +0530",
-      "url": "https://www.thehindu.com/opinion/editorial/ports-in-a-storm-on-sagarmala-20/article71810950.ece",
-      "paperTags": [
-        "Prelims",
-        "Paper I (Essay)"
-      ],
-      "subject": "Current Affairs & Essay",
-      "summary": "Subsidising supply without ensuring demand may stress Sagarmala scheme",
-      "prelimsBullets": [
-        "Source Focus: The Hindu (Editorial) — mapped to Current Affairs & Essay.",
-        "Key Point: Subsidising supply without ensuring demand may stress Sagarmala scheme"
-      ],
-      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper I (Essay) (connect national policy with Telangana state implementation).",
-      "essayTheme": "Current Affairs & Essay"
-    },
-    {
-      "id": "a449c0a29c50",
-      "title": "New road map: on delimitation assent",
-      "source": "The Hindu (Editorial)",
-      "editionType": "editorial",
-      "publishedAt": "Mon, 14 Dec 2026 10:58:19 +0530",
-      "url": "https://www.thehindu.com/opinion/editorial/new-road-map-on-delimitation-assent/article71810963.ece",
-      "paperTags": [
-        "Prelims",
-        "Paper I (Essay)"
-      ],
-      "subject": "Current Affairs & Essay",
-      "summary": "Too much is being left in the hands of a delimitation commission",
-      "prelimsBullets": [
-        "Source Focus: The Hindu (Editorial) — mapped to Current Affairs & Essay.",
-        "Key Point: Too much is being left in the hands of a delimitation commission"
-      ],
-      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper I (Essay) (connect national policy with Telangana state implementation).",
-      "essayTheme": "Current Affairs & Essay"
-    },
-    {
-      "id": "cd511a502378",
-      "title": "Bitter blowback: On Pakistan and the Balochistan terror attack",
-      "source": "The Hindu (Editorial)",
-      "editionType": "editorial",
-      "publishedAt": "Sat, 12 Dec 2026 00:02:35 +0530",
-      "url": "https://www.thehindu.com/opinion/editorial/bitter-blowback-on-pakistan-and-the-balochistan-terror-attack/article71804637.ece",
-      "paperTags": [
-        "Prelims",
-        "Paper I (Essay)"
-      ],
-      "subject": "Current Affairs & Essay",
-      "summary": "Pakistan should address public resentment in Balochistan",
-      "prelimsBullets": [
-        "Source Focus: The Hindu (Editorial) — mapped to Current Affairs & Essay.",
-        "Key Point: Pakistan should address public resentment in Balochistan"
-      ],
-      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper I (Essay) (connect national policy with Telangana state implementation).",
-      "essayTheme": "Current Affairs & Essay"
-    },
-    {
-      "id": "14f948b06655",
-      "title": "Nirmala Sitharaman holds pre-Budget consultation with states and UTs",
+      "id": "3581ea57ee47",
+      "title": "Free Trade Agreement about to be signed, EU and India must conclude Bilateral Investment Treaty soon: EU Ambassador",
       "source": "The Hindu (National)",
       "editionType": "national",
-      "publishedAt": "Tue, 15 Dec 2026 01:37:55 +0530",
-      "url": "https://www.thehindu.com/news/national/nirmala-sitharaman-holds-pre-budget-consultation-with-states-and-uts/article71815551.ece",
+      "publishedAt": "Wed, 16 Dec 2026 05:02:23 +0530",
+      "url": "https://www.thehindu.com/news/international/free-trade-agreement-about-to-be-signed-eu-and-india-must-conclude-bilateral-investment-treaty-soon-ambassador/article71818625.ece",
       "paperTags": [
         "Prelims",
         "Paper IV (Economy & Dev)"
       ],
       "subject": "Indian Economy",
-      "summary": "Nirmala Sitharaman is likely to present her tenth consecutive Union Budget on February 1, against the backdrop of geopolitical uncertainties and rising inflation",
+      "summary": "‘The FTA represents more than 20% of the world’s GDP, two billion people, the biggest FTA we have ever had, either India or Europe’ said the Ambassador of the European Union to India Jean Eric Pacquet",
       "prelimsBullets": [
         "Source Focus: The Hindu (National) — mapped to Indian Economy.",
-        "Key Point: Nirmala Sitharaman is likely to present her tenth consecutive Union Budget on February 1, against the backdrop of geopolitical uncertainties and rising inflatio"
+        "Key Point: ‘The FTA represents more than 20% of the world’s GDP, two billion people, the biggest FTA we have ever had, either India or Europe’ said the Ambassador of the E"
       ],
       "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev) (connect national policy with Telangana state implementation).",
       "essayTheme": null
     },
     {
-      "id": "365aa2e0f12c",
-      "title": "Kerala High Court seeks status report on probe against BJP leader R. Sreelekha",
+      "id": "fd8c79247ac9",
+      "title": "Delhi High Court directs preservation of CDRs of Sunjay Kapur, wife Priya",
       "source": "The Hindu (National)",
       "editionType": "national",
-      "publishedAt": "Tue, 15 Dec 2026 01:30:30 +0530",
-      "url": "https://www.thehindu.com/news/national/kerala/kerala-high-court-seeks-status-report-on-probe-against-bjp-leader-r-sreelekha/article71815340.ece",
+      "publishedAt": "Wed, 16 Dec 2026 04:36:31 +0530",
+      "url": "https://www.thehindu.com/news/cities/Delhi/delhi-high-court-directs-preservation-of-cdrs-of-sunjay-kapur-wife-priya/article71818757.ece",
       "paperTags": [
         "Prelims",
         "Paper III (Society & Polity)"
       ],
       "subject": "Polity & Governance",
-      "summary": "She was booked by the police under the POCSO Act on charge of divulging details of minor rape survivors through her YouTube channel",
+      "summary": "The order came on a suit filed by Sunjay Kapur’s children from his marriage with actor Karisma Kapoor, who have challenged the authenticity of the purported will",
       "prelimsBullets": [
         "Source Focus: The Hindu (National) — mapped to Polity & Governance.",
-        "Key Point: She was booked by the police under the POCSO Act on charge of divulging details of minor rape survivors through her YouTube channel"
+        "Key Point: The order came on a suit filed by Sunjay Kapur’s children from his marriage with actor Karisma Kapoor, who have challenged the authenticity of the purported wil"
       ],
       "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper III (Society & Polity) (connect national policy with Telangana state implementation).",
       "essayTheme": null
     },
     {
-      "id": "6e0fb32e0d4c",
-      "title": "Kerala High Court allows publication of Mayilpeeli scholarship exam results",
+      "id": "00c4aca3f3d2",
+      "title": "PM Modi four-nation tour LIVE: PM on the way to Brussels after concluding U.S. visit",
       "source": "The Hindu (National)",
       "editionType": "national",
-      "publishedAt": "Tue, 15 Dec 2026 01:29:26 +0530",
-      "url": "https://www.thehindu.com/news/national/kerala/kerala-high-court-allows-publication-of-mayilpeeli-scholarship-exam-results/article71815291.ece",
-      "paperTags": [
-        "Prelims",
-        "Paper III (Society & Polity)"
-      ],
-      "subject": "Polity & Governance",
-      "summary": "It would be an injustice to students who are awaiting results to receive scholarships if the final results are withheld, observes court",
-      "prelimsBullets": [
-        "Source Focus: The Hindu (National) — mapped to Polity & Governance.",
-        "Key Point: It would be an injustice to students who are awaiting results to receive scholarships if the final results are withheld, observes court"
-      ],
-      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper III (Society & Polity) (connect national policy with Telangana state implementation).",
-      "essayTheme": null
-    },
-    {
-      "id": "0fb9302faa17",
-      "title": "Bengal assembly repeals 2 colonial-era acts, amends 2 others due to ‘redundancy’",
-      "source": "The Hindu (National)",
-      "editionType": "national",
-      "publishedAt": "Tue, 15 Dec 2026 01:17:01 +0530",
-      "url": "https://www.thehindu.com/news/national/west-bengal/bengal-assembly-repeals-2-colonial-era-acts-amends-2-others-due-to-redundancy/article71815543.ece",
-      "paperTags": [
-        "Prelims",
-        "Paper III (Society & Polity)"
-      ],
-      "subject": "Polity & Governance",
-      "summary": "Speaking on the bill, Minister of State for Hill and Home Affairs Bishal Lama said the Law Commission of India had proposed repeal of old and redundant laws",
-      "prelimsBullets": [
-        "Source Focus: The Hindu (National) — mapped to Polity & Governance.",
-        "Key Point: Speaking on the bill, Minister of State for Hill and Home Affairs Bishal Lama said the Law Commission of India had proposed repeal of old and redundant laws"
-      ],
-      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper III (Society & Polity) (connect national policy with Telangana state implementation).",
-      "essayTheme": null
-    },
-    {
-      "id": "783e6a0871aa",
-      "title": "Patience wears thin as families wait for answers on workers trapped in Bengal mine",
-      "source": "The Hindu (National)",
-      "editionType": "national",
-      "publishedAt": "Tue, 15 Dec 2026 07:24:39 +0530",
-      "url": "https://www.thehindu.com/news/national/west-bengal/sleepless-night-anxious-wait-families-keep-vigil-as-48-workers-remain-trapped-in-asansol-mine/article71812671.ece",
+      "publishedAt": "Wed, 16 Dec 2026 06:57:59 +0530",
+      "url": "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece",
       "paperTags": [
         "Prelims",
         "Paper I (Essay)"
       ],
       "subject": "Current Affairs & Essay",
-      "summary": "Tensions escalate in the Chinakuri area near Asansol as relatives and locals clash with police; prohibitory orders issued to stop large gatherings around the mine; families accuse mine operators of failing to take safety precautions",
+      "summary": "In Brussels, PM Modi is scheduled to sign a landmark trade deal with the European Union",
       "prelimsBullets": [
         "Source Focus: The Hindu (National) — mapped to Current Affairs & Essay.",
-        "Key Point: Tensions escalate in the Chinakuri area near Asansol as relatives and locals clash with police; prohibitory orders issued to stop large gatherings around the mi"
+        "Key Point: In Brussels, PM Modi is scheduled to sign a landmark trade deal with the European Union"
       ],
       "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper I (Essay) (connect national policy with Telangana state implementation).",
       "essayTheme": "Current Affairs & Essay"
     },
     {
-      "id": "aa0a71705bc9",
-      "title": "Complaints over unauthorised charity collections resurface in Kozhikode",
+      "id": "bbcbe995a484",
+      "title": "Dhami’s T.N.-inspired ritual sparks concerns over Uttarakhand’s ecology",
       "source": "The Hindu (National)",
       "editionType": "national",
-      "publishedAt": "Tue, 15 Dec 2026 06:49:28 +0530",
-      "url": "https://www.thehindu.com/news/national/kerala/complaints-over-unauthorised-charity-collections-resurface-in-kozhikode/article71813964.ece",
+      "publishedAt": "Wed, 16 Dec 2026 06:50:49 +0530",
+      "url": "https://www.thehindu.com/news/national/uttarakhand/uttarakhand-cm-inaugurates-tn-inspired-karthik-mahadeepam-ritual-on-kraunch-parvat/article71819082.ece",
       "paperTags": [
         "Prelims",
         "Paper I (Essay)"
       ],
       "subject": "Current Affairs & Essay",
-      "summary": "Illegal fund collectors approach families at recreational spots, claiming to represent organisations without verifiable credentials; police warn of fake charity appeals circulating on social media",
+      "summary": "The ceremonial lamp was lit amid Vedic chants and traditional rituals, marking what the State government described as “a confluence of the spiritual traditions of north and south India”",
       "prelimsBullets": [
         "Source Focus: The Hindu (National) — mapped to Current Affairs & Essay.",
-        "Key Point: Illegal fund collectors approach families at recreational spots, claiming to represent organisations without verifiable credentials; police warn of fake charity"
+        "Key Point: The ceremonial lamp was lit amid Vedic chants and traditional rituals, marking what the State government described as “a confluence of the spiritual traditions "
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper I (Essay) (connect national policy with Telangana state implementation).",
+      "essayTheme": "Current Affairs & Essay"
+    },
+    {
+      "id": "08e5ef6d1bbf",
+      "title": "Trade unions demand strict action against guilty in Asansol mine blast issue",
+      "source": "The Hindu (National)",
+      "editionType": "national",
+      "publishedAt": "Wed, 16 Dec 2026 06:27:27 +0530",
+      "url": "https://www.thehindu.com/news/national/west-bengal/trade-unions-demand-strict-action-against-guilty-in-asansol-mine-blast-issue/article71819467.ece",
+      "paperTags": [
+        "Prelims",
+        "Paper I (Essay)"
+      ],
+      "subject": "Current Affairs & Essay",
+      "summary": "AITUC said the Asansol mine blast revealed the “profit-hungry privatisation” merchants exploiting contract workers and ignoring minimum safety conditions",
+      "prelimsBullets": [
+        "Source Focus: The Hindu (National) — mapped to Current Affairs & Essay.",
+        "Key Point: AITUC said the Asansol mine blast revealed the “profit-hungry privatisation” merchants exploiting contract workers and ignoring minimum safety conditions"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper I (Essay) (connect national policy with Telangana state implementation).",
+      "essayTheme": "Current Affairs & Essay"
+    },
+    {
+      "id": "ee1df567dc0f",
+      "title": "Bengal mine explosion HIGHLIGHTS: Army joins rescue operations at Asansol coal mine accident site; death toll rises to five",
+      "source": "The Hindu (National)",
+      "editionType": "national",
+      "publishedAt": "Wed, 16 Dec 2026 03:34:31 +0530",
+      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece",
+      "paperTags": [
+        "Prelims",
+        "Paper I (Essay)"
+      ],
+      "subject": "Current Affairs & Essay",
+      "summary": "Almost 57 miners are feared to be trapped and five people have died. The scale of the tragedy remains uncertain",
+      "prelimsBullets": [
+        "Source Focus: The Hindu (National) — mapped to Current Affairs & Essay.",
+        "Key Point: Almost 57 miners are feared to be trapped and five people have died. The scale of the tragedy remains uncertain"
       ],
       "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper I (Essay) (connect national policy with Telangana state implementation).",
       "essayTheme": "Current Affairs & Essay"
@@ -573,7 +576,7 @@
       "title": "Retail inflation continues rising, hits 25-month high of 6.2% in November 2026",
       "source": "The Hindu (Economy)",
       "editionType": "economy",
-      "publishedAt": "Mon, 14 Dec 2026 23:26:33 +0530",
+      "publishedAt": "Tue, 15 Dec 2026 08:18:06 +0530",
       "url": "https://www.thehindu.com/business/Economy/retail-inflation-rises-to-617-in-november/article71813746.ece",
       "paperTags": [
         "Prelims",
@@ -584,6 +587,46 @@
       "prelimsBullets": [
         "Source Focus: The Hindu (Economy) — mapped to Indian Economy.",
         "Key Point: While the Consumer Price Index showed that retail inflation continues to spread across categories, wholesale inflation cooled marginally on lower oil prices, bu"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev) (connect national policy with Telangana state implementation).",
+      "essayTheme": null
+    },
+    {
+      "id": "306b8ae54096",
+      "title": "RBI hikes repo rate by 50 bps to 6% in fight against inflation",
+      "source": "Indian Express (Economy)",
+      "editionType": "economy",
+      "publishedAt": "Fri, 04 Dec 2026 23:04:44 +0000",
+      "url": "https://indianexpress.com/article/business/economy/rbi-hikes-repo-rate-by-50-bps-to-6-in-fight-against-inflation-10992302/",
+      "paperTags": [
+        "Prelims",
+        "Paper IV (Economy & Dev)"
+      ],
+      "subject": "Indian Economy",
+      "summary": "RBI hikes repo rate by 50 bps to 6% in fight against inflation",
+      "prelimsBullets": [
+        "Source Focus: Indian Express (Economy) — mapped to Indian Economy.",
+        "Key Point: RBI hikes repo rate by 50 bps to 6% in fight against inflation"
+      ],
+      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev) (connect national policy with Telangana state implementation).",
+      "essayTheme": null
+    },
+    {
+      "id": "98c273291b6f",
+      "title": "Retail inflation crosses RBI’s 6% limit, food inflation at 9%; interest hikes likely",
+      "source": "Indian Express (Economy)",
+      "editionType": "economy",
+      "publishedAt": "Thu, 12 Nov 2026 10:39:32 +0000",
+      "url": "https://indianexpress.com/article/business/economy/household-inflation-crosses-6-percent-rbi-rate-hike-10960140/",
+      "paperTags": [
+        "Prelims",
+        "Paper IV (Economy & Dev)"
+      ],
+      "subject": "Indian Economy",
+      "summary": "Retail inflation crosses RBI’s 6% limit, food inflation at 9%; interest hikes likely",
+      "prelimsBullets": [
+        "Source Focus: Indian Express (Economy) — mapped to Indian Economy.",
+        "Key Point: Retail inflation crosses RBI’s 6% limit, food inflation at 9%; interest hikes likely"
       ],
       "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev) (connect national policy with Telangana state implementation).",
       "essayTheme": null
@@ -609,61 +652,21 @@
       "essayTheme": null
     },
     {
-      "id": "0785d5b0ecf7",
-      "title": "WPI inflation eases to 11.92% in November",
-      "source": "The Hindu (Economy)",
-      "editionType": "economy",
-      "publishedAt": "Mon, 14 Dec 2026 12:36:12 +0530",
-      "url": "https://www.thehindu.com/business/Economy/wpi-inflation-eases-to-1192-in-november/article71813090.ece",
-      "paperTags": [
-        "Prelims",
-        "Paper IV (Economy & Dev)"
-      ],
-      "subject": "Indian Economy",
-      "summary": "Food articles' inflation was at 7.81% in November, lower than 8.26% in October",
-      "prelimsBullets": [
-        "Source Focus: The Hindu (Economy) — mapped to Indian Economy.",
-        "Key Point: Food articles' inflation was at 7.81% in November, lower than 8.26% in October"
-      ],
-      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper IV (Economy & Dev) (connect national policy with Telangana state implementation).",
-      "essayTheme": null
-    },
-    {
-      "id": "90d5a0b5da5b",
-      "title": "Over 4-fold rise in pollution-linked claims in three years, working professionals account for the largest share",
-      "source": "The Hindu (Economy)",
-      "editionType": "economy",
-      "publishedAt": "Mon, 14 Dec 2026 09:19:39 +0530",
-      "url": "https://www.thehindu.com/business/Economy/over-4-fold-rise-in-pollution-linked-claims-in-three-years-working-professionals-account-for-the-largest-share/article71810240.ece",
-      "paperTags": [
-        "Prelims",
-        "Paper V (S&T & DI)"
-      ],
-      "subject": "Environment & Ecology",
-      "summary": "Once largely viewed as an annual seasonal problem affecting a few highly polluted cities, it is now reflected in health insurance claims from across the country, including Tier-2 and Tier-3 centres",
-      "prelimsBullets": [
-        "Source Focus: The Hindu (Economy) — mapped to Environment & Ecology.",
-        "Key Point: Once largely viewed as an annual seasonal problem affecting a few highly polluted cities, it is now reflected in health insurance claims from across the country"
-      ],
-      "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper V (S&T & DI) (connect national policy with Telangana state implementation).",
-      "essayTheme": null
-    },
-    {
-      "id": "a7897eace623",
-      "title": "This tiger eats dosa: How Chennai marketeers are banking on Vandalur’s GFD-22",
+      "id": "ed6aa0c5b2f9",
+      "title": "Climate’s impact on seasonal migration in Maharashtra",
       "source": "The Hindu (Environment)",
       "editionType": "scitech",
-      "publishedAt": "Thu, 10 Dec 2026 11:09:44 +0530",
-      "url": "https://www.thehindu.com/news/cities/chennai/ai-tiger-memes-chennai-vandalur-gfd22-marketing-viral-video/article71794387.ece",
+      "publishedAt": "Wed, 16 Dec 2026 00:13:29 +0530",
+      "url": "https://www.thehindu.com/opinion/op-ed/climates-impact-on-seasonal-migration-in-maharashtra/article71819676.ece",
       "paperTags": [
         "Prelims",
         "Paper V (S&T & DI)"
       ],
       "subject": "Environment & Ecology",
-      "summary": "What’s the ROI on using an AI tiger to market your product? As the elusive 12-year-old male tiger, GFD-22, continues to evade security personnel in Tamil Nadu, social media marketeers who are using AI videos of the tiger to sell ghee roast and health insurance, speak to The Hindu about what it means for businesses...",
+      "summary": "As the climate crisis intensifies, seasonal migration may become more pronounced, making it increasingly urgent for both traditional destinations and emerging ones, including cities and industrial zones, to recognise migrant workers’ climate vulnerabilities",
       "prelimsBullets": [
         "Source Focus: The Hindu (Environment) — mapped to Environment & Ecology.",
-        "Key Point: What’s the ROI on using an AI tiger to market your product? As the elusive 12-year-old male tiger, GFD-22, continues to evade security personnel in Tamil Nadu, "
+        "Key Point: As the climate crisis intensifies, seasonal migration may become more pronounced, making it increasingly urgent for both traditional destinations and emerging o"
       ],
       "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper V (S&T & DI) (connect national policy with Telangana state implementation).",
       "essayTheme": null
@@ -673,7 +676,7 @@
       "title": "Supreme Court slams Tamil Nadu pollution board, orders immediate closure of 198 tanneries polluting Palar river",
       "source": "The Hindu (Environment)",
       "editionType": "scitech",
-      "publishedAt": "Mon, 14 Dec 2026 18:22:29 +0530",
+      "publishedAt": "Tue, 15 Dec 2026 10:25:02 +0530",
       "url": "https://www.thehindu.com/news/national/sc-slams-tamil-nadu-pollution-board-orders-immediate-closure-of-198-tanneries-polluting-palar-river/article71813836.ece",
       "paperTags": [
         "Prelims",
@@ -709,121 +712,121 @@
       "essayTheme": null
     },
     {
-      "id": "bfa54b399f96",
-      "title": "Climate equity abroad but displacement at home",
-      "source": "The Hindu (Environment)",
+      "id": "19805f7e71c2",
+      "title": "U.S. space, energy and patent agencies hit by new AI hacking wave, data shows",
+      "source": "The Hindu (Tech)",
       "editionType": "scitech",
-      "publishedAt": "Tue, 15 Dec 2026 00:20:13 +0530",
-      "url": "https://www.thehindu.com/opinion/op-ed/climate-equity-abroad-but-displacement-at-home/article71815021.ece",
+      "publishedAt": "Tue, 15 Dec 2026 12:10:38 +0530",
+      "url": "https://www.thehindu.com/news/international/us-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows/article71816815.ece",
       "paperTags": [
         "Prelims",
         "Paper V (S&T & DI)"
       ],
-      "subject": "Environment & Ecology",
-      "summary": "India’s global climate justice demands sound hollow when its local communities face dispossession and displacement",
+      "subject": "Science & Technology",
+      "summary": "Experts expressed alarm at how quickly the discovery of a single crack ‌in commonly deployed software could escalate into a global cybercrime spree",
       "prelimsBullets": [
-        "Source Focus: The Hindu (Environment) — mapped to Environment & Ecology.",
-        "Key Point: India’s global climate justice demands sound hollow when its local communities face dispossession and displacement"
+        "Source Focus: The Hindu (Tech) — mapped to Science & Technology.",
+        "Key Point: Experts expressed alarm at how quickly the discovery of a single crack ‌in commonly deployed software could escalate into a global cybercrime spree"
       ],
       "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper V (S&T & DI) (connect national policy with Telangana state implementation).",
       "essayTheme": null
     },
     {
-      "id": "ee30841a0c7c",
-      "title": "Seeing COP31 through a metaphor",
-      "source": "The Hindu (Environment)",
+      "id": "0546fc6dc10d",
+      "title": "Decoding the kitchen with data: How an IIIT-Delhi scientist is teaching AI to decode Indian flavours and invent healthier recipes",
+      "source": "The Hindu (Tech)",
       "editionType": "scitech",
-      "publishedAt": "Wed, 09 Dec 2026 22:54:03 +0530",
-      "url": "https://www.thehindu.com/news/international/seeing-cop31-through-a-metaphor/article71795262.ece",
+      "publishedAt": "Tue, 15 Dec 2026 11:09:05 +0530",
+      "url": "https://www.thehindu.com/life-and-style/decoding-the-kitchen-with-data-how-an-iiit-delhi-scientist-is-teaching-ai-to-decode-indian-flavours-and-invent-healthier-recipes/article71794163.ece",
       "paperTags": [
         "Prelims",
         "Paper V (S&T & DI)"
       ],
-      "subject": "Environment & Ecology",
-      "summary": "A bathtub metaphor proposed in 2001 by two MIT researchers is quite instructive to show why delayed action is as good as no action when it comes to climate change; unless the speed of inflow (emissions) is balanced to outflow (natural sinks), it will not be possible to stop the tub from overflowing",
+      "subject": "Science & Technology",
+      "summary": "Ahead of the eighth Symposium on Computational Gastronomy, professor Ganesh Bagler shares how databases like RecipeDB and FlavorDB, alongside AI Chef Ruchira and cooking prototypes, are using algorithms to reimagine how India cooks and eats",
       "prelimsBullets": [
-        "Source Focus: The Hindu (Environment) — mapped to Environment & Ecology.",
-        "Key Point: A bathtub metaphor proposed in 2001 by two MIT researchers is quite instructive to show why delayed action is as good as no action when it comes to climate chan"
+        "Source Focus: The Hindu (Tech) — mapped to Science & Technology.",
+        "Key Point: Ahead of the eighth Symposium on Computational Gastronomy, professor Ganesh Bagler shares how databases like RecipeDB and FlavorDB, alongside AI Chef Ruchira an"
       ],
       "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper V (S&T & DI) (connect national policy with Telangana state implementation).",
       "essayTheme": null
     },
     {
-      "id": "7effe5e10bc2",
-      "title": "G20 समिट के दौरान प्रधानमंत्री की टिप्पणी: Session 1 “Growth and Deregulation\"",
+      "id": "448caea1a6bc",
+      "title": "G20 समिट के दौरान प्रधानमंत्री की टिप्पणी: Session 2 “Energy Abundance\"",
       "source": "PIB India",
       "editionType": "official",
-      "publishedAt": "2026-12-15",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349656",
+      "publishedAt": "2026-12-16",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350135",
       "paperTags": [
         "Prelims",
         "Paper I (Essay)"
       ],
       "subject": "Current Affairs & Essay",
-      "summary": "G20 समिट के दौरान प्रधानमंत्री की टिप्पणी: Session 1 “Growth and Deregulation\"",
+      "summary": "G20 समिट के दौरान प्रधानमंत्री की टिप्पणी: Session 2 “Energy Abundance\"",
       "prelimsBullets": [
         "Source Focus: PIB India — mapped to Current Affairs & Essay.",
-        "Key Point: G20 समिट के दौरान प्रधानमंत्री की टिप्पणी: Session 1 “Growth and Deregulation\""
+        "Key Point: G20 समिट के दौरान प्रधानमंत्री की टिप्पणी: Session 2 “Energy Abundance\""
       ],
       "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper I (Essay) (connect national policy with Telangana state implementation).",
       "essayTheme": "Current Affairs & Essay"
     },
     {
-      "id": "798d04128f80",
-      "title": "सीएक्यूएम की 145वीं एनफोर्समेंट टास्क फोर्स बैठक में एनसीआर में अनुपालन की स्थिति और प्रवर्तन संबंधी कार्रवाइयों की समीक्षा",
+      "id": "1e62f40713b2",
+      "title": "भारतीय रेलवे ने यात्रियों की सुविधा के लिए प्रमुख मार्गों पर 22 विशेष ट्रेन ट्रिप्स की व्यवस्था की",
       "source": "PIB India",
       "editionType": "official",
-      "publishedAt": "2026-12-15",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349616",
+      "publishedAt": "2026-12-16",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350097",
       "paperTags": [
         "Prelims",
         "Paper I (Essay)"
       ],
       "subject": "Current Affairs & Essay",
-      "summary": "सीएक्यूएम की 145वीं एनफोर्समेंट टास्क फोर्स बैठक में एनसीआर में अनुपालन की स्थिति और प्रवर्तन संबंधी कार्रवाइयों की समीक्षा",
+      "summary": "भारतीय रेलवे ने यात्रियों की सुविधा के लिए प्रमुख मार्गों पर 22 विशेष ट्रेन ट्रिप्स की व्यवस्था की",
       "prelimsBullets": [
         "Source Focus: PIB India — mapped to Current Affairs & Essay.",
-        "Key Point: सीएक्यूएम की 145वीं एनफोर्समेंट टास्क फोर्स बैठक में एनसीआर में अनुपालन की स्थिति और प्रवर्तन संबंधी कार्रवाइयों की समीक्षा"
+        "Key Point: भारतीय रेलवे ने यात्रियों की सुविधा के लिए प्रमुख मार्गों पर 22 विशेष ट्रेन ट्रिप्स की व्यवस्था की"
       ],
       "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper I (Essay) (connect national policy with Telangana state implementation).",
       "essayTheme": "Current Affairs & Essay"
     },
     {
-      "id": "cf4d98d98279",
-      "title": "केंद्रीय स्वास्थ्य मंत्री श्री जे.पी. नड्डा ने एम्स मंगलागिरी की प्रगति की समीक्षा की, रोगी-केंद्रित स्वास्थ्य सेवाओं और संस्थागत क्षमता को सुदृढ़ करने पर जोर दिया",
+      "id": "b3f943591738",
+      "title": "पर्यटन मंत्रालय ने चीन के हाइकोउ में आयोजित चीन इंटरनेशनल ट्रैवल मार्ट (सीआईटीएम) 2026 में हिस्सा लिया",
       "source": "PIB India",
       "editionType": "official",
-      "publishedAt": "2026-12-15",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349608",
+      "publishedAt": "2026-12-16",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350060",
       "paperTags": [
         "Prelims",
         "Paper I (Essay)"
       ],
       "subject": "Current Affairs & Essay",
-      "summary": "केंद्रीय स्वास्थ्य मंत्री श्री जे.पी. नड्डा ने एम्स मंगलागिरी की प्रगति की समीक्षा की, रोगी-केंद्रित स्वास्थ्य सेवाओं और संस्थागत क्षमता को सुदृढ़ करने पर जोर दिया",
+      "summary": "पर्यटन मंत्रालय ने चीन के हाइकोउ में आयोजित चीन इंटरनेशनल ट्रैवल मार्ट (सीआईटीएम) 2026 में हिस्सा लिया",
       "prelimsBullets": [
         "Source Focus: PIB India — mapped to Current Affairs & Essay.",
-        "Key Point: केंद्रीय स्वास्थ्य मंत्री श्री जे.पी. नड्डा ने एम्स मंगलागिरी की प्रगति की समीक्षा की, रोगी-केंद्रित स्वास्थ्य सेवाओं और संस्थागत क्षमता को सुदृढ़ करने पर जोर द"
+        "Key Point: पर्यटन मंत्रालय ने चीन के हाइकोउ में आयोजित चीन इंटरनेशनल ट्रैवल मार्ट (सीआईटीएम) 2026 में हिस्सा लिया"
       ],
       "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper I (Essay) (connect national policy with Telangana state implementation).",
       "essayTheme": "Current Affairs & Essay"
     },
     {
-      "id": "32624a571acc",
-      "title": "केंद्रीय वित्त और कॉर्पोरेट कार्य मंत्री श्रीमती निर्मला सीतारमण ने आज नई दिल्ली में राज्यों और केंद्र शासित प्रदेशों (जिनमें विधानमंडल हैं) के साथ बजट-पूर्व परामर्श बैठक की अध्यक्षता की",
+      "id": "252ab712a131",
+      "title": "360वें प्रकाश पर्व के लिए भारतीय रेल की विशेष तैयारी",
       "source": "PIB India",
       "editionType": "official",
-      "publishedAt": "2026-12-15",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349589",
+      "publishedAt": "2026-12-16",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350002",
       "paperTags": [
         "Prelims",
         "Paper I (Essay)"
       ],
       "subject": "Current Affairs & Essay",
-      "summary": "केंद्रीय वित्त और कॉर्पोरेट कार्य मंत्री श्रीमती निर्मला सीतारमण ने आज नई दिल्ली में राज्यों और केंद्र शासित प्रदेशों (जिनमें विधानमंडल हैं) के साथ बजट-पूर्व परामर्श बैठक की अध्यक्षता की",
+      "summary": "360वें प्रकाश पर्व के लिए भारतीय रेल की विशेष तैयारी",
       "prelimsBullets": [
         "Source Focus: PIB India — mapped to Current Affairs & Essay.",
-        "Key Point: केंद्रीय वित्त और कॉर्पोरेट कार्य मंत्री श्रीमती निर्मला सीतारमण ने आज नई दिल्ली में राज्यों और केंद्र शासित प्रदेशों (जिनमें विधानमंडल हैं) के साथ बजट-पूर्व पर"
+        "Key Point: 360वें प्रकाश पर्व के लिए भारतीय रेल की विशेष तैयारी"
       ],
       "mainsAngle": "Use as a contemporary example/data point under Prelims, Paper I (Essay) (connect national policy with Telangana state implementation).",
       "essayTheme": "Current Affairs & Essay"
@@ -831,85 +834,13 @@
   ],
   "dailyMcqs": [
     {
-      "id": "daily-2026-12-15-1",
-      "subject": "Science & Technology",
-      "bookId": "ca-monthly-compilations",
-      "paper": "Prelims",
-      "difficulty": "Moderate",
-      "type": "single",
-      "stem": "[Daily CA • 2026-12-15] \"Bhaskar Engineering College organises six-day FDP on AI and quantum communication\" — Which TSPSC Group 1 syllabus domain & paper does this development primarily fall under?",
-      "options": [
-        "Science & Technology",
-        "Polity & Governance",
-        "Indian Economy",
-        "Telangana Economy & Policies"
-      ],
-      "correctIndex": 0,
-      "explanation": "Bhaskar Engineering College is organising a six-day AICTE-ATAL-sponsored faculty development programme on advanced communication engineering, focusing on quantum systems and artificial intelligence. The event features 10 expert-led sessions and an industrial visit to ISRO's National Remote Sensing Centre (Source: Telangana Today (Hyderabad)). Mapped to Prelims, Paper V (S&T & DI).",
-      "sourceTag": "Auto-Updated • Telangana Today (Hyderabad)"
-    },
-    {
-      "id": "daily-2026-12-15-2",
+      "id": "daily-2026-12-16-1",
       "subject": "Telangana Economy & Policies",
       "bookId": "ca-monthly-compilations",
       "paper": "Prelims",
       "difficulty": "Moderate",
       "type": "single",
-      "stem": "[Daily CA • 2026-12-15] \"Revanth Reddy attacks Modi over Delimitation Bill, accuses BJP of political gains\" — Which TSPSC Group 1 syllabus domain & paper does this development primarily fall under?",
-      "options": [
-        "Polity & Governance",
-        "Indian Economy",
-        "Science & Technology",
-        "Telangana Economy & Policies"
-      ],
-      "correctIndex": 3,
-      "explanation": "Chief Minister A. Revanth Reddy alleged that the proposed Delimitation Bill was intended to help the BJP gain more seats, while accusing BRS president K. Chandrashekhar Rao of supporting the legislation (Source: Telangana Today (State)). Mapped to Prelims, Paper IV (Economy & Dev).",
-      "sourceTag": "Auto-Updated • Telangana Today (State)"
-    },
-    {
-      "id": "daily-2026-12-15-3",
-      "subject": "Telangana Economy & Policies",
-      "bookId": "ca-monthly-compilations",
-      "paper": "Prelims",
-      "difficulty": "Moderate",
-      "type": "single",
-      "stem": "[Daily CA • 2026-12-15] \"Telangana seeks Rs 30,000 crore drought assistance in Union Budget 2027-28\" — Which TSPSC Group 1 syllabus domain & paper does this development primarily fall under?",
-      "options": [
-        "Indian Economy",
-        "Science & Technology",
-        "Telangana Economy & Policies",
-        "Polity & Governance"
-      ],
-      "correctIndex": 2,
-      "explanation": "Telangana has sought Rs 30,000 crore in drought assistance and a higher borrowing limit in the 2027-28 Union Budget. Deputy Chief Minister Bhatti Vikramarka also urged the Centre to fund major irrigation, transport, infrastructure and education projects across the State (Source: Telangana Today (State)). Mapped to Prelims, Paper IV (Economy & Dev).",
-      "sourceTag": "Auto-Updated • Telangana Today (State)"
-    },
-    {
-      "id": "daily-2026-12-15-4",
-      "subject": "Telangana Economy & Policies",
-      "bookId": "ca-monthly-compilations",
-      "paper": "Prelims",
-      "difficulty": "Moderate",
-      "type": "single",
-      "stem": "[Daily CA • 2026-12-15] \"Telangana High Court quashes Wakf Board’s cancellation of 15-acre sale deed\" — Which TSPSC Group 1 syllabus domain & paper does this development primarily fall under?",
-      "options": [
-        "Science & Technology",
-        "Telangana Economy & Policies",
-        "Polity & Governance",
-        "Indian Economy"
-      ],
-      "correctIndex": 1,
-      "explanation": "The Telangana High Court has set aside the Wakf Board's cancellation of a registered sale deed covering 15 acres in Sangareddy district, citing procedural lapses and lack of notice. It said the Board could approach a civil court (Source: Telangana Today (Hyderabad)). Mapped to Prelims, Paper IV (Economy & Dev).",
-      "sourceTag": "Auto-Updated • Telangana Today (Hyderabad)"
-    },
-    {
-      "id": "daily-2026-12-15-5",
-      "subject": "Telangana Economy & Policies",
-      "bookId": "ca-monthly-compilations",
-      "paper": "Prelims",
-      "difficulty": "Moderate",
-      "type": "single",
-      "stem": "[Daily CA • 2026-12-15] \"Almatti Dam Row: Is Karnataka Blocking Telangana’s Krishna Water?\" — Which TSPSC Group 1 syllabus domain & paper does this development primarily fall under?",
+      "stem": "[Daily CA • 2026-12-16] \"Telangana HC grants bail to Konatham Dileep\" — Which TSPSC Group 1 syllabus domain & paper does this development primarily fall under?",
       "options": [
         "Telangana Economy & Policies",
         "Polity & Governance",
@@ -917,26 +848,98 @@
         "Science & Technology"
       ],
       "correctIndex": 0,
-      "explanation": "Karnataka's move to raise Almatti Dam's height has sparked fresh concerns over Telangana's Krishna water security. With up to 130 TMC potentially held upstream, irrigation projects and downstream inflows could be affected. What does the Supreme Court stay mean? (Source: Telangana Today (State)). Mapped to Prelims, Paper IV (Economy & Dev).",
+      "explanation": "The Telangana High Court granted bail to former Telangana Digital Media Director Konatham Dileep after finding procedural lapses in his arrest by Cyber Crime police in a case over social media posts. (Source: Telangana Today (State)). Mapped to Prelims, Paper IV (Economy & Dev).",
       "sourceTag": "Auto-Updated • Telangana Today (State)"
+    },
+    {
+      "id": "daily-2026-12-16-2",
+      "subject": "Telangana Economy & Policies",
+      "bookId": "ca-monthly-compilations",
+      "paper": "Prelims",
+      "difficulty": "Moderate",
+      "type": "single",
+      "stem": "[Daily CA • 2026-12-16] \"Telangana HC asks State to appoint interim Jangaon Collector\" — Which TSPSC Group 1 syllabus domain & paper does this development primarily fall under?",
+      "options": [
+        "Polity & Governance",
+        "Indian Economy",
+        "Science & Technology",
+        "Telangana Economy & Policies"
+      ],
+      "correctIndex": 3,
+      "explanation": "The Telangana High Court asked the State Government to consider appointing an interim Jangaon Collector after the incumbent was advised three weeks’ bed rest. The Court also noted over 30 petitions challenging revenue orders allegedly prepared using artificial intelligence (Source: Telangana Today (Hyderabad)). Mapped to Prelims, Paper IV (Economy & Dev).",
+      "sourceTag": "Auto-Updated • Telangana Today (Hyderabad)"
+    },
+    {
+      "id": "daily-2026-12-16-3",
+      "subject": "Telangana Economy & Policies",
+      "bookId": "ca-monthly-compilations",
+      "paper": "Prelims",
+      "difficulty": "Moderate",
+      "type": "single",
+      "stem": "[Daily CA • 2026-12-16] \"KRMB team inspects Nagarjuna Sagar dam amid Telangana-AP water dispute\" — Which TSPSC Group 1 syllabus domain & paper does this development primarily fall under?",
+      "options": [
+        "Indian Economy",
+        "Science & Technology",
+        "Telangana Economy & Policies",
+        "Polity & Governance"
+      ],
+      "correctIndex": 2,
+      "explanation": "A high-level KRMB team inspected Nagarjuna Sagar dam and two Andhra Pradesh irrigation projects facing objections from Telangana. The team held a brief meeting with officials from both States, while BRS leaders submitted a representation seeking protection of Telangana's Krishna water rights (Source: Telangana Today (State)). Mapped to Prelims, Paper IV (Economy & Dev).",
+      "sourceTag": "Auto-Updated • Telangana Today (State)"
+    },
+    {
+      "id": "daily-2026-12-16-4",
+      "subject": "Telangana Economy & Policies",
+      "bookId": "ca-monthly-compilations",
+      "paper": "Prelims",
+      "difficulty": "Moderate",
+      "type": "single",
+      "stem": "[Daily CA • 2026-12-16] \"Telangana bags four National Water Awards\" — Which TSPSC Group 1 syllabus domain & paper does this development primarily fall under?",
+      "options": [
+        "Science & Technology",
+        "Telangana Economy & Policies",
+        "Polity & Governance",
+        "Indian Economy"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hyderabad ranks first in the South Zone under Jal Sanchay Jan Bhagidari; Jogulamba Gadwal, Mahabubnagar and Adilabad districts secure honours; 11 districts and one Municipal Corporation picked for incentives (Source: The Hindu (Hyderabad)). Mapped to Prelims, Paper IV (Economy & Dev).",
+      "sourceTag": "Auto-Updated • The Hindu (Hyderabad)"
+    },
+    {
+      "id": "daily-2026-12-16-5",
+      "subject": "Telangana Economy & Policies",
+      "bookId": "ca-monthly-compilations",
+      "paper": "Prelims",
+      "difficulty": "Moderate",
+      "type": "single",
+      "stem": "[Daily CA • 2026-12-16] \"Moist air, lower temperatures cover Telangana with fog on December 15\" — Which TSPSC Group 1 syllabus domain & paper does this development primarily fall under?",
+      "options": [
+        "Telangana Economy & Policies",
+        "Polity & Governance",
+        "Indian Economy",
+        "Science & Technology"
+      ],
+      "correctIndex": 0,
+      "explanation": "IMD Hyderabad Centre forecasts no change in mercury levels forecast over three days (Source: The Hindu (Hyderabad)). Mapped to Prelims, Paper IV (Economy & Dev).",
+      "sourceTag": "Auto-Updated • The Hindu (Hyderabad)"
     }
   ],
   "dailyEssayPrompt": {
-    "id": "daily-essay-2026-12-15",
+    "id": "daily-essay-2026-12-16",
     "paper": "Paper I (Essay)",
     "marks": 50,
     "durationMin": 45,
     "sourceBook": "Daily Editorial Digest (The Hindu / IE + Telangana Today)",
-    "question": "Inspired by today's editorial ('Stop the spread: on the Nipah cases in Telangana'): Evaluate the policy trade-offs between institutional reform, fiscal sustainability, and citizen welfare in India and Telangana.",
+    "question": "Inspired by today's editorial ('Mend the farm: on November’s retail inflation'): Evaluate the policy trade-offs between institutional reform, fiscal sustainability, and citizen welfare in India and Telangana.",
     "modelStructure": {
-      "intro": "Open with context from 'Stop the spread: on the Nipah cases in Telangana' and frame the constitutional & developmental balance required across Centre and States.",
+      "intro": "Open with context from 'Mend the farm: on November’s retail inflation' and frame the constitutional & developmental balance required across Centre and States.",
       "bodyPoints": [
         "Governance & Constitutional Angle: Institutional accountability, transparency, and federal coordination.",
         "Economic & Fiscal Dimension: Resource mobilization vs targeted expenditure and long-term capital creation.",
-        "Telangana Context: Connect with recent state developments such as 'Bhaskar Engineering College organises six-day FDP on AI and quantum communication'.",
+        "Telangana Context: Connect with recent state developments such as 'Telangana HC grants bail to Konatham Dileep'.",
         "Global / Comparative Best Practice & Implementation Bottlenecks."
       ],
-      "telanganaOrDataLink": "Cite Telangana Socio-Economic Outlook indicators alongside today's state update: 'Bhaskar Engineering College organises six-day FDP on AI and quantum communication'.",
+      "telanganaOrDataLink": "Cite Telangana Socio-Economic Outlook indicators alongside today's state update: 'Telangana HC grants bail to Konatham Dileep'.",
       "conclusion": "Conclude with a forward-looking roadmap combining evidence-based policy, digital public infrastructure, and decentralized governance."
     }
   }
