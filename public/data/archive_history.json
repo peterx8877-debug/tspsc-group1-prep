@@ -3707,7 +3707,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-17"
+    "date": "2026-12-18"
   },
   "e9491f8995f4": {
     "id": "e9491f8995f4",
@@ -3717,7 +3717,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-17"
+    "date": "2026-12-18"
   },
   "0785d5b0ecf7": {
     "id": "0785d5b0ecf7",
@@ -3917,7 +3917,7 @@
     "editionType": "editorial",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-17"
+    "date": "2026-12-18"
   },
   "73309020cf85": {
     "id": "73309020cf85",
@@ -3957,7 +3957,7 @@
     "editionType": "editorial",
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
-    "date": "2026-12-17"
+    "date": "2026-12-18"
   },
   "3581ea57ee47": {
     "id": "3581ea57ee47",
@@ -4027,7 +4027,7 @@
     "editionType": "scitech",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-17"
+    "date": "2026-12-18"
   },
   "19805f7e71c2": {
     "id": "19805f7e71c2",
@@ -4187,7 +4187,7 @@
     "editionType": "editorial",
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
-    "date": "2026-12-17"
+    "date": "2026-12-18"
   },
   "6f1d0efe4104": {
     "id": "6f1d0efe4104",
@@ -4197,7 +4197,7 @@
     "editionType": "editorial",
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
-    "date": "2026-12-17"
+    "date": "2026-12-18"
   },
   "500dafb12e22": {
     "id": "500dafb12e22",
@@ -4267,7 +4267,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-17"
+    "date": "2026-12-18"
   },
   "33aef010940e": {
     "id": "33aef010940e",
@@ -4277,7 +4277,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-17"
+    "date": "2026-12-18"
   },
   "7fb05df6ef6b": {
     "id": "7fb05df6ef6b",
@@ -4297,7 +4297,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2026-12-17"
+    "date": "2026-12-18"
   },
   "f615bba58e5a": {
     "id": "f615bba58e5a",
@@ -4308,5 +4308,265 @@
     "subject": "Science & Technology",
     "paper": "Prelims",
     "date": "2026-12-17"
+  },
+  "526c639f2b7a": {
+    "id": "526c639f2b7a",
+    "monthKey": "2026-12",
+    "title": "Telangana High Court sets aside 30 Jangaon revenue orders over allegations of AI use",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-18"
+  },
+  "891b9b4c4fb9": {
+    "id": "891b9b4c4fb9",
+    "monthKey": "2026-12",
+    "title": "Hyderabad accounts for 30% of India’s office space absorption, 47% of GCC leasing in Q3 of 2026",
+    "source": "The Hindu (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2026-12-18"
+  },
+  "6634db99f0cb": {
+    "id": "6634db99f0cb",
+    "monthKey": "2026-12",
+    "title": "Sandbag barrier across Tungabhadra river threatens Jogulamba Lift Irrigation Scheme",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Environment & Ecology",
+    "paper": "Prelims",
+    "date": "2026-12-18"
+  },
+  "332a47948eaa": {
+    "id": "332a47948eaa",
+    "monthKey": "2026-12",
+    "title": "IEI to host 41st Indian Engineering Congress in Hyderabad from December 18",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-18"
+  },
+  "cdbdd977d442": {
+    "id": "cdbdd977d442",
+    "monthKey": "2026-12",
+    "title": "Telangana, Maryland explore strategic partnership in key sectors",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-18"
+  },
+  "0ec86c568a08": {
+    "id": "0ec86c568a08",
+    "monthKey": "2026-12",
+    "title": "Government school students shine at Telangana Future Innovators Challenge at T-Hub",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-18"
+  },
+  "556b36a35767": {
+    "id": "556b36a35767",
+    "monthKey": "2026-12",
+    "title": "Hyderabad online shopper tipped ₹72,053 in 2026, another spent over ₹1 lakh on energy drinks on Instamart",
+    "source": "The Hindu (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-18"
+  },
+  "a5677ebdd1a1": {
+    "id": "a5677ebdd1a1",
+    "monthKey": "2026-12",
+    "title": "Apollo Dental launches 300th clinic in Hyderabad’s Madhapur",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-18"
+  },
+  "982ab112bdff": {
+    "id": "982ab112bdff",
+    "monthKey": "2026-12",
+    "title": "TCEI installs new executive committee at sixth investiture ceremony",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-18"
+  },
+  "8c0f0e45cabf": {
+    "id": "8c0f0e45cabf",
+    "monthKey": "2026-12",
+    "title": "No fresh Nipah cases in Telangana for four to five days, says Health Minister",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-18"
+  },
+  "c0bfe904655e": {
+    "id": "c0bfe904655e",
+    "monthKey": "2026-12",
+    "title": "Dead with pollutants: on the Court and Palar river pollution",
+    "source": "The Hindu (Editorial)",
+    "editionType": "editorial",
+    "subject": "Environment & Ecology",
+    "paper": "Prelims",
+    "date": "2026-12-18"
+  },
+  "e0ddd20ae2dc": {
+    "id": "e0ddd20ae2dc",
+    "monthKey": "2026-12",
+    "title": "Different tracks: on India’s EU and U.S. trade deals",
+    "source": "The Hindu (Editorial)",
+    "editionType": "editorial",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-18"
+  },
+  "23a131ec5329": {
+    "id": "23a131ec5329",
+    "monthKey": "2026-12",
+    "title": "Naveen Patnaik demands public of CWC report on Mahanadi water sharing",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Environment & Ecology",
+    "paper": "Prelims",
+    "date": "2026-12-18"
+  },
+  "230efe8f9187": {
+    "id": "230efe8f9187",
+    "monthKey": "2026-12",
+    "title": "Delhi High Court directs removal of encroachments from Zone ‘O’ along Yamuna river",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-18"
+  },
+  "51cccff44b22": {
+    "id": "51cccff44b22",
+    "monthKey": "2026-12",
+    "title": "WOFA 2026: experts role of technology and ethical AI in the conference",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2026-12-18"
+  },
+  "e920809c8e30": {
+    "id": "e920809c8e30",
+    "monthKey": "2026-12",
+    "title": "Kerala High Court seeks explanation from State Police Chief, Transport Commissioner on lapses in issuing challans",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-18"
+  },
+  "5422eb84d1d3": {
+    "id": "5422eb84d1d3",
+    "monthKey": "2026-12",
+    "title": "Nagaland police chief’s WhatsApp account hacked, scammer seeks money from his contacts",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-18"
+  },
+  "d81220bd5480": {
+    "id": "d81220bd5480",
+    "monthKey": "2026-12",
+    "title": "Bengal mine explosion HIGHLIGHTS: Officials say 18 more bodies recovered, death toll rises to 36",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-18"
+  },
+  "09bf5655174a": {
+    "id": "09bf5655174a",
+    "monthKey": "2026-12",
+    "title": "India has protected itself from future policy & tariff changes in both EU and U.S. deals",
+    "source": "The Hindu (Economy)",
+    "editionType": "economy",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-18"
+  },
+  "b62bf437fa51": {
+    "id": "b62bf437fa51",
+    "monthKey": "2026-12",
+    "title": "The new math behind RBI panel’s 2029 post-quantum deadline",
+    "source": "The Hindu (Sci-Tech)",
+    "editionType": "scitech",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2026-12-18"
+  },
+  "5aae1f1cf1db": {
+    "id": "5aae1f1cf1db",
+    "monthKey": "2026-12",
+    "title": "Google says it will let schools turn off its AI features following a $1 billion settlement",
+    "source": "The Hindu (Tech)",
+    "editionType": "scitech",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2026-12-18"
+  },
+  "c63d0656eade": {
+    "id": "c63d0656eade",
+    "monthKey": "2026-12",
+    "title": "Supreme Court bans construction in entire 100-year floodplain zone of Ganga, directs satellite surveillance",
+    "source": "The Hindu (Environment)",
+    "editionType": "scitech",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-18"
+  },
+  "7e54b7c0f273": {
+    "id": "7e54b7c0f273",
+    "monthKey": "2026-12",
+    "title": "इंजीननयररंग सेवा परीक्षा, 2026",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-18"
+  },
+  "e50899f9f4a6": {
+    "id": "e50899f9f4a6",
+    "monthKey": "2026-12",
+    "title": "श्री शिवराज सिंह चौहान ने 'नक्शा' के कार्यान्वयन को मजबूत करने के लिए केंद्र और राज्यों के बीच बेहतर समन्वय पर जोर दिया",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-18"
+  },
+  "58fd185de484": {
+    "id": "58fd185de484",
+    "monthKey": "2026-12",
+    "title": "केंद्रीय जल शक्ति मंत्री श्री सी. आर. पाटिल ने जल संबंधी विभागीय शिखर सम्मेलन की प्रगति की समीक्षा के लिए राज्यों और केंद्र शासित प्रदेशों के साथ आभासीय सम्मेलन की अध्यक्षता की",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-18"
+  },
+  "e538ffef5819": {
+    "id": "e538ffef5819",
+    "monthKey": "2026-12",
+    "title": "केंद्रीय वस्त्र मंत्री श्री गिरिराज सिंह ने नई दिल्ली में निर्यात संवर्धन परिषदों की समन्वय समिति की पहली बैठक का उद्घाटन किया",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-18"
   }
 }
