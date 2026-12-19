@@ -3917,7 +3917,7 @@
     "editionType": "editorial",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   "73309020cf85": {
     "id": "73309020cf85",
@@ -4027,7 +4027,7 @@
     "editionType": "scitech",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   "19805f7e71c2": {
     "id": "19805f7e71c2",
@@ -4187,7 +4187,7 @@
     "editionType": "editorial",
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   "6f1d0efe4104": {
     "id": "6f1d0efe4104",
@@ -4267,7 +4267,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   "33aef010940e": {
     "id": "33aef010940e",
@@ -4277,7 +4277,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   "7fb05df6ef6b": {
     "id": "7fb05df6ef6b",
@@ -4297,7 +4297,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   "f615bba58e5a": {
     "id": "f615bba58e5a",
@@ -4417,7 +4417,7 @@
     "editionType": "editorial",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   "e0ddd20ae2dc": {
     "id": "e0ddd20ae2dc",
@@ -4427,7 +4427,7 @@
     "editionType": "editorial",
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   "23a131ec5329": {
     "id": "23a131ec5329",
@@ -4507,7 +4507,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   "5aae1f1cf1db": {
     "id": "5aae1f1cf1db",
@@ -4527,7 +4527,7 @@
     "editionType": "scitech",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   "7e54b7c0f273": {
     "id": "7e54b7c0f273",
@@ -4568,5 +4568,265 @@
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
     "date": "2026-12-18"
+  },
+  "42787ed3e945": {
+    "id": "42787ed3e945",
+    "monthKey": "2026-12",
+    "title": "Telangana food summit explores shift to value-added processing and exports",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-19"
+  },
+  "3b1c90f8b6f6": {
+    "id": "3b1c90f8b6f6",
+    "monthKey": "2026-12",
+    "title": "Political tensions rise across Telangana as Congress, BRS stage protests",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-19"
+  },
+  "bb08af1c4d2f": {
+    "id": "bb08af1c4d2f",
+    "monthKey": "2026-12",
+    "title": "Money is not permanent, knowledge is: Telangana Culture Minister at book fair inauguration",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-19"
+  },
+  "d3f316c3ca07": {
+    "id": "d3f316c3ca07",
+    "monthKey": "2026-12",
+    "title": "World-class electronic manufacturing ecosystem evolving in Telangana: IT Minister Sridhar Babu",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-19"
+  },
+  "77ee258e9675": {
+    "id": "77ee258e9675",
+    "monthKey": "2026-12",
+    "title": "Telangana reports no fresh Nipah cases as 20 samples test negative",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-19"
+  },
+  "fbfb61607e50": {
+    "id": "fbfb61607e50",
+    "monthKey": "2026-12",
+    "title": "BRS, TBGKS launch ‘Singareni parirakshana yatra’ against alleged privatisation push",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-19"
+  },
+  "d22f4980c42c": {
+    "id": "d22f4980c42c",
+    "monthKey": "2026-12",
+    "title": "Revanth Reddy directs officials to expedite Young India Integrated Schools works",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-19"
+  },
+  "b195c6a5d43f": {
+    "id": "b195c6a5d43f",
+    "monthKey": "2026-12",
+    "title": "Telangana tenant farmers’ committee seeks overhaul of Agri-Stack registration process",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-19"
+  },
+  "cc3643b76ba4": {
+    "id": "cc3643b76ba4",
+    "monthKey": "2026-12",
+    "title": "President Murmu arrives in Hyderabad for winter Southern Sojourn",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-19"
+  },
+  "366dd387372a": {
+    "id": "366dd387372a",
+    "monthKey": "2026-12",
+    "title": "Seven arrested in Odisha-to-Hyderabad marijuana supply network",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-19"
+  },
+  "1fbc1476ac1d": {
+    "id": "1fbc1476ac1d",
+    "monthKey": "2026-12",
+    "title": "Sealed cover-up: on the Court and the 2025 Air India crash investigation",
+    "source": "The Hindu (Editorial)",
+    "editionType": "editorial",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-19"
+  },
+  "0ca3899029c3": {
+    "id": "0ca3899029c3",
+    "monthKey": "2026-12",
+    "title": "Safety undermined: on the Chinakuri mine disaster",
+    "source": "The Hindu (Editorial)",
+    "editionType": "editorial",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-19"
+  },
+  "40358c6b3b4a": {
+    "id": "40358c6b3b4a",
+    "monthKey": "2026-12",
+    "title": "SpaceX’s Starmind exposes hidden costs of renting orbital resilience",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2026-12-19"
+  },
+  "1247632320e7": {
+    "id": "1247632320e7",
+    "monthKey": "2026-12",
+    "title": "Clinical Establishments Bill passed in Maharashtra Assembly",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-19"
+  },
+  "bb5748fb61ff": {
+    "id": "bb5748fb61ff",
+    "monthKey": "2026-12",
+    "title": "Two Indian companies, their three officials target of U.S. Iran-related sanctions",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-19"
+  },
+  "2a453a2d6f33": {
+    "id": "2a453a2d6f33",
+    "monthKey": "2026-12",
+    "title": "Salar Jung Museum: A past of riches, a future of ideas",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-19"
+  },
+  "c17fe8d1e1d1": {
+    "id": "c17fe8d1e1d1",
+    "monthKey": "2026-12",
+    "title": "Asansol coal mine blast and rescue: Day-by-day update",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-19"
+  },
+  "51ccdf4d9a2f": {
+    "id": "51ccdf4d9a2f",
+    "monthKey": "2026-12",
+    "title": "Indian Air Force set to accept LCA Tejas Mk1A jets with concessions; HAL has 25 airframes ready",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-19"
+  },
+  "7d5d1faa470b": {
+    "id": "7d5d1faa470b",
+    "monthKey": "2026-12",
+    "title": "Govt. to bring Bill to raise FDI limit in public sector banks",
+    "source": "The Hindu (Economy)",
+    "editionType": "economy",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-19"
+  },
+  "410c95dc3d2c": {
+    "id": "410c95dc3d2c",
+    "monthKey": "2026-12",
+    "title": "Infrastructure push for dredgers, but who gains the most?",
+    "source": "The Hindu (Economy)",
+    "editionType": "economy",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-19"
+  },
+  "542211de793a": {
+    "id": "542211de793a",
+    "monthKey": "2026-12",
+    "title": "PSU bank stocks rally up to 3.5% on reports of proposed FDI limit hike to 49%",
+    "source": "The Hindu (Economy)",
+    "editionType": "economy",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-19"
+  },
+  "9c26eadb77ef": {
+    "id": "9c26eadb77ef",
+    "monthKey": "2026-12",
+    "title": "Artificial Intelligence data centres are getting digital twins before they are built",
+    "source": "The Hindu (Tech)",
+    "editionType": "scitech",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2026-12-19"
+  },
+  "961340356087": {
+    "id": "961340356087",
+    "monthKey": "2026-12",
+    "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज महाराष्ट्र के मुंबई में ‘वर्ल्ड हिंदू कांग्रेस – 2026’ को संबोधित किया",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-19"
+  },
+  "45af19dbb1df": {
+    "id": "45af19dbb1df",
+    "monthKey": "2026-12",
+    "title": "भारत वर्ष 2047 तक गुणवत्ता से कोई समझौता किए बिना ‘विश्व की फार्मेसी’ से वैश्विक औषधि महाशक्ति बनने की दिशा में आगे बढ़े: 75वीं भारतीय फार्मास्युटिकल कांग्रेस में लोक सभा अध्यक्ष",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-19"
+  },
+  "a56771880915": {
+    "id": "a56771880915",
+    "monthKey": "2026-12",
+    "title": "गृह मंत्रालय के राजभाषा विभाग ने आज नई दिल्ली में सभी राज्यों/संघ राज्य क्षेत्रों के साथ राजभाषा संगोष्ठी का आयोजन किया",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-19"
+  },
+  "8f19e533a782": {
+    "id": "8f19e533a782",
+    "monthKey": "2026-12",
+    "title": "उपराष्ट्रपति ने उपराष्ट्रपति भवन में आईआईटी मद्रास के छात्रों से बातचीत की",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-19"
   }
 }
