@@ -3917,7 +3917,7 @@
     "editionType": "editorial",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-19"
+    "date": "2026-12-20"
   },
   "73309020cf85": {
     "id": "73309020cf85",
@@ -4027,7 +4027,7 @@
     "editionType": "scitech",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-19"
+    "date": "2026-12-20"
   },
   "19805f7e71c2": {
     "id": "19805f7e71c2",
@@ -4417,7 +4417,7 @@
     "editionType": "editorial",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-19"
+    "date": "2026-12-20"
   },
   "e0ddd20ae2dc": {
     "id": "e0ddd20ae2dc",
@@ -4427,7 +4427,7 @@
     "editionType": "editorial",
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
-    "date": "2026-12-19"
+    "date": "2026-12-20"
   },
   "23a131ec5329": {
     "id": "23a131ec5329",
@@ -4507,7 +4507,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2026-12-19"
+    "date": "2026-12-20"
   },
   "5aae1f1cf1db": {
     "id": "5aae1f1cf1db",
@@ -4677,7 +4677,7 @@
     "editionType": "editorial",
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
-    "date": "2026-12-19"
+    "date": "2026-12-20"
   },
   "0ca3899029c3": {
     "id": "0ca3899029c3",
@@ -4687,7 +4687,7 @@
     "editionType": "editorial",
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
-    "date": "2026-12-19"
+    "date": "2026-12-20"
   },
   "40358c6b3b4a": {
     "id": "40358c6b3b4a",
@@ -4757,7 +4757,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-19"
+    "date": "2026-12-20"
   },
   "410c95dc3d2c": {
     "id": "410c95dc3d2c",
@@ -4767,7 +4767,7 @@
     "editionType": "economy",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-19"
+    "date": "2026-12-20"
   },
   "542211de793a": {
     "id": "542211de793a",
@@ -4777,7 +4777,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-19"
+    "date": "2026-12-20"
   },
   "9c26eadb77ef": {
     "id": "9c26eadb77ef",
@@ -4828,5 +4828,265 @@
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
     "date": "2026-12-19"
+  },
+  "1345aa79aa2d": {
+    "id": "1345aa79aa2d",
+    "monthKey": "2026-12",
+    "title": "Telangana HC order rejects Vijaya Reddy’s contention, clears path for Khairatabad by-poll",
+    "source": "The Hindu (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-20"
+  },
+  "c734aaf9e453": {
+    "id": "c734aaf9e453",
+    "monthKey": "2026-12",
+    "title": "Telangana HC grants conditional bail to accused in fertility centre racket",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-20"
+  },
+  "bcdfb15c8904": {
+    "id": "bcdfb15c8904",
+    "monthKey": "2026-12",
+    "title": "HC grants interim protection to Tadbund, New Bowenpally graveyards",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-20"
+  },
+  "b2a9d962b93f": {
+    "id": "b2a9d962b93f",
+    "monthKey": "2026-12",
+    "title": "Telangana HC clears way for Khairatabad by-election",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-20"
+  },
+  "44e338f1f14a": {
+    "id": "44e338f1f14a",
+    "monthKey": "2026-12",
+    "title": "Hyderabad Police issue traffic advisory for Vaikuntha Ekadashi",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-20"
+  },
+  "047b948c84f3": {
+    "id": "047b948c84f3",
+    "monthKey": "2026-12",
+    "title": "Telangana CM Revanth challenges KTR to seek CBI or ED probe into oocyte procurement racket",
+    "source": "The Hindu (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-20"
+  },
+  "d9f5312a94fd": {
+    "id": "d9f5312a94fd",
+    "monthKey": "2026-12",
+    "title": "Hyderabad Book Fair open till December 28",
+    "source": "The Hindu (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-20"
+  },
+  "19f7c40f7502": {
+    "id": "19f7c40f7502",
+    "monthKey": "2026-12",
+    "title": "BRS demands Assembly resolution against proposed increase in Almatti Dam height",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-20"
+  },
+  "c8ee825c8db2": {
+    "id": "c8ee825c8db2",
+    "monthKey": "2026-12",
+    "title": "WHO flags Telangana Nipah cluster, points to suspected toddy link",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-20"
+  },
+  "887f10f66c11": {
+    "id": "887f10f66c11",
+    "monthKey": "2026-12",
+    "title": "KTR challenges Revanth Reddy to order probe into oocyte controversy",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-20"
+  },
+  "508b998a61b7": {
+    "id": "508b998a61b7",
+    "monthKey": "2026-12",
+    "title": "Safety undermined: on the Chinakuri mine disaster | The Hindu Editorial",
+    "source": "The Hindu (Editorial)",
+    "editionType": "editorial",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-20"
+  },
+  "ebfde1b87a10": {
+    "id": "ebfde1b87a10",
+    "monthKey": "2026-12",
+    "title": "BSF rejects Pakistan's claim of killing civilian, says intruder was armed with weapon, drugs",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-20"
+  },
+  "4dad8c70d89f": {
+    "id": "4dad8c70d89f",
+    "monthKey": "2026-12",
+    "title": "West Bengal's draft voter list puts electorate at 6.85 crore; South 24 Parganas has most electors",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-20"
+  },
+  "17b92622368f": {
+    "id": "17b92622368f",
+    "monthKey": "2026-12",
+    "title": "West Bengal mine explosion updates: CM Adhikari chairs review meeting; death toll remains at 42",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-20"
+  },
+  "d0bf23accbe6": {
+    "id": "d0bf23accbe6",
+    "monthKey": "2026-12",
+    "title": "INLD leader alleges regional bias in Haryana’s medical faculty pay policy",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-20"
+  },
+  "695d8593d6be": {
+    "id": "695d8593d6be",
+    "monthKey": "2026-12",
+    "title": "Degree, with a side of dowry",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-20"
+  },
+  "cd95b7b469db": {
+    "id": "cd95b7b469db",
+    "monthKey": "2026-12",
+    "title": "Karnataka Lokayukta probes alleged irregularities in khata transfer of 34 acres",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-20"
+  },
+  "cb93ff91dec2": {
+    "id": "cb93ff91dec2",
+    "monthKey": "2026-12",
+    "title": "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps Hike",
+    "source": "The Hindu (Economy)",
+    "editionType": "economy",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-20"
+  },
+  "f32e13965345": {
+    "id": "f32e13965345",
+    "monthKey": "2026-12",
+    "title": "Bank union opposes Bill to raise limit of FDI in PSU banks, threatens strike",
+    "source": "The Hindu (Economy)",
+    "editionType": "economy",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-20"
+  },
+  "fdb28271488f": {
+    "id": "fdb28271488f",
+    "monthKey": "2026-12",
+    "title": "Second Google engineer resigns publicly amid AI concerns",
+    "source": "The Hindu (Tech)",
+    "editionType": "scitech",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2026-12-20"
+  },
+  "06215251e9c5": {
+    "id": "06215251e9c5",
+    "monthKey": "2026-12",
+    "title": "Why monsoon deficit in parts of northwestern India is driving more migratory birds to Keralam this season",
+    "source": "The Hindu (Environment)",
+    "editionType": "scitech",
+    "subject": "Environment & Ecology",
+    "paper": "Prelims",
+    "date": "2026-12-20"
+  },
+  "b638e4e4c409": {
+    "id": "b638e4e4c409",
+    "monthKey": "2026-12",
+    "title": "Supreme Court bars construction on Ganga floodplains, orders satellite surveillance to detect encroachments",
+    "source": "The Hindu (Environment)",
+    "editionType": "scitech",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-20"
+  },
+  "da414b3337d6": {
+    "id": "da414b3337d6",
+    "monthKey": "2026-12",
+    "title": "वैज्ञानिक प्रगति और नैतिक उत्तरदायित्व को साथ-साथ आगे बढ़ना चाहिए: लोक सभा अध्यक्ष",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-20"
+  },
+  "bad41587b2a9": {
+    "id": "bad41587b2a9",
+    "monthKey": "2026-12",
+    "title": "सोशल मीडिया और गेमिंग प्लेटफॉर्म के लिए बच्चों की सुरक्षा से जुड़े दिशा-निर्देशों के मसौदे पर आम लोगों से सुझाव आमंत्रित",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-20"
+  },
+  "c2672fa58563": {
+    "id": "c2672fa58563",
+    "monthKey": "2026-12",
+    "title": "नवनियुक्त वैज्ञानिकों के लिए अभिमुखीकरण कार्यक्रम, 14-19 दिसंबर, 2026 सीएसआईआर-एचआरडीसी परिसर, गाजियाबाद",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-20"
+  },
+  "a4a4a31bcd70": {
+    "id": "a4a4a31bcd70",
+    "monthKey": "2026-12",
+    "title": "राष्ट्रीय औषधीय शिक्षा एवं अनुसंधान संस्थान (नाइपर) हाजीपुर में 8वां वार्षिक दीक्षांत समारोह आयोजित किया गया 70 छात्रों को डिग्रियां प्रदान की गईं, चार को स्वर्ण पदक मिले",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-20"
   }
 }
