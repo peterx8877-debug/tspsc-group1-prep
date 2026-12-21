@@ -3917,7 +3917,7 @@
     "editionType": "editorial",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-20"
+    "date": "2026-12-21"
   },
   "73309020cf85": {
     "id": "73309020cf85",
@@ -4027,7 +4027,7 @@
     "editionType": "scitech",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-20"
+    "date": "2026-12-21"
   },
   "19805f7e71c2": {
     "id": "19805f7e71c2",
@@ -4417,7 +4417,7 @@
     "editionType": "editorial",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-20"
+    "date": "2026-12-21"
   },
   "e0ddd20ae2dc": {
     "id": "e0ddd20ae2dc",
@@ -4677,7 +4677,7 @@
     "editionType": "editorial",
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
-    "date": "2026-12-20"
+    "date": "2026-12-21"
   },
   "0ca3899029c3": {
     "id": "0ca3899029c3",
@@ -4687,7 +4687,7 @@
     "editionType": "editorial",
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
-    "date": "2026-12-20"
+    "date": "2026-12-21"
   },
   "40358c6b3b4a": {
     "id": "40358c6b3b4a",
@@ -4757,7 +4757,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-20"
+    "date": "2026-12-21"
   },
   "410c95dc3d2c": {
     "id": "410c95dc3d2c",
@@ -4767,7 +4767,7 @@
     "editionType": "economy",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-20"
+    "date": "2026-12-21"
   },
   "542211de793a": {
     "id": "542211de793a",
@@ -4777,7 +4777,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-20"
+    "date": "2026-12-21"
   },
   "9c26eadb77ef": {
     "id": "9c26eadb77ef",
@@ -5007,7 +5007,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-20"
+    "date": "2026-12-21"
   },
   "f32e13965345": {
     "id": "f32e13965345",
@@ -5017,7 +5017,7 @@
     "editionType": "economy",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-20"
+    "date": "2026-12-21"
   },
   "fdb28271488f": {
     "id": "fdb28271488f",
@@ -5027,7 +5027,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2026-12-20"
+    "date": "2026-12-21"
   },
   "06215251e9c5": {
     "id": "06215251e9c5",
@@ -5037,7 +5037,7 @@
     "editionType": "scitech",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-20"
+    "date": "2026-12-21"
   },
   "b638e4e4c409": {
     "id": "b638e4e4c409",
@@ -5047,7 +5047,7 @@
     "editionType": "scitech",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-20"
+    "date": "2026-12-21"
   },
   "da414b3337d6": {
     "id": "da414b3337d6",
@@ -5088,5 +5088,235 @@
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
     "date": "2026-12-20"
+  },
+  "914c3f221474": {
+    "id": "914c3f221474",
+    "monthKey": "2026-12",
+    "title": "Rock walk at Golconda Fort highlights Hyderabad’s geological heritage",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana History & Culture",
+    "paper": "Prelims",
+    "date": "2026-12-21"
+  },
+  "4dc62c930a65": {
+    "id": "4dc62c930a65",
+    "monthKey": "2026-12",
+    "title": "Hyderabad Metro takeover: Challenges lie ahead for State government",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-21"
+  },
+  "54c7e4b60308": {
+    "id": "54c7e4b60308",
+    "monthKey": "2026-12",
+    "title": "728 motorists caught driving under influence in Hyderabad, Cyberabad weekend checks",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-21"
+  },
+  "1d9df8b250b0": {
+    "id": "1d9df8b250b0",
+    "monthKey": "2026-12",
+    "title": "2026 marks collapse of Maoist movement in former stronghold Telangana",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-21"
+  },
+  "f6845962491c": {
+    "id": "f6845962491c",
+    "monthKey": "2026-12",
+    "title": "DYFI seeks white paper on Congress govt’s employment promises in Telangana",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-21"
+  },
+  "813400dde896": {
+    "id": "813400dde896",
+    "monthKey": "2026-12",
+    "title": "BRS leader accuses Revanth Reddy of targeting KTR to divert attention",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-21"
+  },
+  "cf0612254dce": {
+    "id": "cf0612254dce",
+    "monthKey": "2026-12",
+    "title": "Hyderabad to get additional 40 MGD of Godavari water by December 25",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-21"
+  },
+  "bddfbb414614": {
+    "id": "bddfbb414614",
+    "monthKey": "2026-12",
+    "title": "Telangana girl Joshitha sets her sights high after Khelo India gold",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-21"
+  },
+  "0ae147b2eb06": {
+    "id": "0ae147b2eb06",
+    "monthKey": "2026-12",
+    "title": "KCR asks party legislators to raise drought, river water issues in Assembly",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Environment & Ecology",
+    "paper": "Prelims",
+    "date": "2026-12-21"
+  },
+  "a273ad9c12de": {
+    "id": "a273ad9c12de",
+    "monthKey": "2026-12",
+    "title": "Owaisi encourages women to join party ranks",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-21"
+  },
+  "7363eb74795a": {
+    "id": "7363eb74795a",
+    "monthKey": "2026-12",
+    "title": "Danger sign: on the law and order downslide in Punjab",
+    "source": "The Hindu (Editorial)",
+    "editionType": "editorial",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-21"
+  },
+  "c79d3f2942b2": {
+    "id": "c79d3f2942b2",
+    "monthKey": "2026-12",
+    "title": "Talent hunt: on the IPL mini-auction in Goa",
+    "source": "The Hindu (Editorial)",
+    "editionType": "editorial",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-21"
+  },
+  "30a35e97473b": {
+    "id": "30a35e97473b",
+    "monthKey": "2026-12",
+    "title": "Mekedatu project will create another Hassan in terms of human-elephant conflict, warns wildlife scientist Sanjay Gubbi",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Environment & Ecology",
+    "paper": "Prelims",
+    "date": "2026-12-21"
+  },
+  "6da10a4aae93": {
+    "id": "6da10a4aae93",
+    "monthKey": "2026-12",
+    "title": "PM Modi targets Congress for not appointing a woman Minister in Karnataka Cabinet",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-21"
+  },
+  "0a617f03e8e2": {
+    "id": "0a617f03e8e2",
+    "monthKey": "2026-12",
+    "title": "Mathematics sits between the sciences and humanities, says Fields Medal winner Akshay Venkatesh",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2026-12-21"
+  },
+  "a994414f68f9": {
+    "id": "a994414f68f9",
+    "monthKey": "2026-12",
+    "title": "India at historic juncture with women’s reservation and trade deals: PM Modi",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-21"
+  },
+  "76f19f566fb4": {
+    "id": "76f19f566fb4",
+    "monthKey": "2026-12",
+    "title": "Trial and error",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-21"
+  },
+  "97ecc136f39a": {
+    "id": "97ecc136f39a",
+    "monthKey": "2026-12",
+    "title": "Efforts initiated to strengthen air cargo infrastructure in Coimbatore",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-21"
+  },
+  "ce5842c52db5": {
+    "id": "ce5842c52db5",
+    "monthKey": "2026-12",
+    "title": "First usable electricity from nuclear energy",
+    "source": "The Hindu (Sci-Tech)",
+    "editionType": "scitech",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2026-12-21"
+  },
+  "97bd248f1c41": {
+    "id": "97bd248f1c41",
+    "monthKey": "2026-12",
+    "title": "शिक्षा प्रत्येक बच्चे तक पहुंचनी चाहिए; भौगोलिक परिस्थितियां अथवा आर्थिक सीमाएं शिक्षा प्राप्ति में बाधक नहीं बननी चाहिए: लोक सभा अध्यक्ष",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-21"
+  },
+  "8a5901cf6fc3": {
+    "id": "8a5901cf6fc3",
+    "monthKey": "2026-12",
+    "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने गुजरात के सूरत में हुई एक दुर्घटना में लोगों की जान जाने पर शोक व्यक्त किया",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-21"
+  },
+  "174bbebfc86f": {
+    "id": "174bbebfc86f",
+    "monthKey": "2026-12",
+    "title": "वन्यजीव संरक्षण जागरूकता और प्रकृति शिक्षा को बढ़ावा देने के लिए राष्ट्रीय प्राणी उद्यान ने 26वीं ‘संडे बर्ड वॉक’ का आयोजन किया",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-21"
+  },
+  "b3ed5a7e4249": {
+    "id": "b3ed5a7e4249",
+    "monthKey": "2026-12",
+    "title": "प्रधानमंत्री ने सशस्त्र सीमा बल के स्थापना दिवस पर जवानों को शुभकामनाएँ दीं",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-21"
   }
 }
