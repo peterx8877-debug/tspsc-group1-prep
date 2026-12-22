@@ -3917,7 +3917,7 @@
     "editionType": "editorial",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-21"
+    "date": "2026-12-22"
   },
   "73309020cf85": {
     "id": "73309020cf85",
@@ -4417,7 +4417,7 @@
     "editionType": "editorial",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-21"
+    "date": "2026-12-22"
   },
   "e0ddd20ae2dc": {
     "id": "e0ddd20ae2dc",
@@ -5007,7 +5007,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-21"
+    "date": "2026-12-22"
   },
   "f32e13965345": {
     "id": "f32e13965345",
@@ -5017,7 +5017,7 @@
     "editionType": "economy",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-21"
+    "date": "2026-12-22"
   },
   "fdb28271488f": {
     "id": "fdb28271488f",
@@ -5037,7 +5037,7 @@
     "editionType": "scitech",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-21"
+    "date": "2026-12-22"
   },
   "b638e4e4c409": {
     "id": "b638e4e4c409",
@@ -5047,7 +5047,7 @@
     "editionType": "scitech",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-21"
+    "date": "2026-12-22"
   },
   "da414b3337d6": {
     "id": "da414b3337d6",
@@ -5197,7 +5197,7 @@
     "editionType": "editorial",
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
-    "date": "2026-12-21"
+    "date": "2026-12-22"
   },
   "c79d3f2942b2": {
     "id": "c79d3f2942b2",
@@ -5207,7 +5207,7 @@
     "editionType": "editorial",
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
-    "date": "2026-12-21"
+    "date": "2026-12-22"
   },
   "30a35e97473b": {
     "id": "30a35e97473b",
@@ -5277,7 +5277,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2026-12-21"
+    "date": "2026-12-22"
   },
   "97bd248f1c41": {
     "id": "97bd248f1c41",
@@ -5318,5 +5318,275 @@
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
     "date": "2026-12-21"
+  },
+  "48037dc49831": {
+    "id": "48037dc49831",
+    "monthKey": "2026-12",
+    "title": "Telangana High Court asks Sadhguru Healthcare to approach single judge over police probe",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-22"
+  },
+  "d09529744b78": {
+    "id": "d09529744b78",
+    "monthKey": "2026-12",
+    "title": "Telangana High Court questions relevance of PIL seeking speedy trial in Jagan cases",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-22"
+  },
+  "f79d218b8cf0": {
+    "id": "f79d218b8cf0",
+    "monthKey": "2026-12",
+    "title": "Telangana High Court seeks affidavit on action taken after stone crushing unit demolition",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-22"
+  },
+  "f79a89daa4b9": {
+    "id": "f79a89daa4b9",
+    "monthKey": "2026-12",
+    "title": "Cabinet expansion buzz grows in Telangana Congress",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-22"
+  },
+  "f6bec136f807": {
+    "id": "f6bec136f807",
+    "monthKey": "2026-12",
+    "title": "High Court asks Health Department to detail Cath Lab downtime at Osmania Hospital",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-22"
+  },
+  "571afaf8bf83": {
+    "id": "571afaf8bf83",
+    "monthKey": "2026-12",
+    "title": "Telangana RWAs push for tax relief, greener tariffs and faster registration",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-22"
+  },
+  "596509d7b13c": {
+    "id": "596509d7b13c",
+    "monthKey": "2026-12",
+    "title": "Revanth directs officials to identify land for Christian burial grounds in Telangana",
+    "source": "The Hindu (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-22"
+  },
+  "b77fe249e778": {
+    "id": "b77fe249e778",
+    "monthKey": "2026-12",
+    "title": "Opinion: Godavari–Cauvery Link — choosing Ichampalli will be a costly mistake",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-22"
+  },
+  "5adc01192f18": {
+    "id": "5adc01192f18",
+    "monthKey": "2026-12",
+    "title": "BRS, Congress spar over drug menace",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-22"
+  },
+  "1de751763bb1": {
+    "id": "1de751763bb1",
+    "monthKey": "2026-12",
+    "title": "BRS backs drug-free Telangana drive, questions rise in belt shops and ganja use",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-22"
+  },
+  "72623b0a29a6": {
+    "id": "72623b0a29a6",
+    "monthKey": "2026-12",
+    "title": "Selection bias: J&K Assembly and Lieutenant Governor’s nominations",
+    "source": "The Hindu (Editorial)",
+    "editionType": "editorial",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-22"
+  },
+  "5b8f3bdbbc9e": {
+    "id": "5b8f3bdbbc9e",
+    "monthKey": "2026-12",
+    "title": "Not a molehill: on what constitutes the Aravalli",
+    "source": "The Hindu (Editorial)",
+    "editionType": "editorial",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-22"
+  },
+  "d8a879212566": {
+    "id": "d8a879212566",
+    "monthKey": "2026-12",
+    "title": "New Parliament building cost overshoots original estimate by ₹304 crore, informs govt",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-22"
+  },
+  "32fe712be4e3": {
+    "id": "32fe712be4e3",
+    "monthKey": "2026-12",
+    "title": "Only 1% of ‘degraded’ forest land taken up for restoration under Centre’s Green Credit Programme",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-22"
+  },
+  "62d44ef51b16": {
+    "id": "62d44ef51b16",
+    "monthKey": "2026-12",
+    "title": "Union Home Secretary to take meeting of five States on Mahanadi River water dispute",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Environment & Ecology",
+    "paper": "Prelims",
+    "date": "2026-12-22"
+  },
+  "efedf00ee1ea": {
+    "id": "efedf00ee1ea",
+    "monthKey": "2026-12",
+    "title": "Congress flays attempts to diminish Mahatma Gandhi’s stature in Rajasthan school textbooks",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-22"
+  },
+  "ff6caad7f0e2": {
+    "id": "ff6caad7f0e2",
+    "monthKey": "2026-12",
+    "title": "NIA recovers ammunition in 2021 Lanjhi IED blast case of Jharkhand",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-22"
+  },
+  "61d44c925d46": {
+    "id": "61d44c925d46",
+    "monthKey": "2026-12",
+    "title": "Mumbai Police freeze assets worth ₹4.51 crore in drug trafficking case",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-22"
+  },
+  "3a3c523b2e2c": {
+    "id": "3a3c523b2e2c",
+    "monthKey": "2026-12",
+    "title": "Winter Session of Parliament: Govt introduces three GST Bills to put into effect compliance, regulatory reforms",
+    "source": "The Hindu (Economy)",
+    "editionType": "economy",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-22"
+  },
+  "3d7f865e28c1": {
+    "id": "3d7f865e28c1",
+    "monthKey": "2026-12",
+    "title": "Four projects approved under ₹37,500-crore coal gasification scheme",
+    "source": "The Hindu (Economy)",
+    "editionType": "economy",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-22"
+  },
+  "76101b4402ce": {
+    "id": "76101b4402ce",
+    "monthKey": "2026-12",
+    "title": "PMUY LPG refills rise 6.5% to 49.21 crore in FY26",
+    "source": "The Hindu (Economy)",
+    "editionType": "economy",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-22"
+  },
+  "439a349b67f7": {
+    "id": "439a349b67f7",
+    "monthKey": "2026-12",
+    "title": "Gaganyaan mission: ISRO completes important milestone ensuring safety of Crew Module after its splashdown in sea waters",
+    "source": "The Hindu (Sci-Tech)",
+    "editionType": "scitech",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2026-12-22"
+  },
+  "ca259b176f1b": {
+    "id": "ca259b176f1b",
+    "monthKey": "2026-12",
+    "title": "AI spots flaws peer-reviewers miss, yet only humans can size up studies",
+    "source": "The Hindu (Sci-Tech)",
+    "editionType": "scitech",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2026-12-22"
+  },
+  "a15fdfcec9dc": {
+    "id": "a15fdfcec9dc",
+    "monthKey": "2026-12",
+    "title": "नशा मुक्त भारत के लक्ष्य की दिशा में सामाजिक न्याय एवं अधिकारिता मंत्रालय ने मादक पदार्थों की मांग में कमी लाने संबंधी राष्ट्रीय कार्य योजना के माध्यम से देशव्यापी प्रयासों को मजबूती दी",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-22"
+  },
+  "e08ac0ac1bd7": {
+    "id": "e08ac0ac1bd7",
+    "monthKey": "2026-12",
+    "title": "भारत की राष्ट्रपति ने राष्ट्रपति निलयम में उद्यान उत्सव-2027 के तृतीय संस्करण का उद्घाटन किया",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-22"
+  },
+  "20f784878fb9": {
+    "id": "20f784878fb9",
+    "monthKey": "2026-12",
+    "title": "वित्तीय अनिश्चितता से एक सुरक्षित भविष्य तक",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-22"
+  },
+  "079885e56491": {
+    "id": "079885e56491",
+    "monthKey": "2026-12",
+    "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज वीडियो कॉन्फ्रेंसिंग के माध्यम से श्री स्वामीनारायण गुरुकुल, मेमनगर के स्वर्ण जयंती महोत्सव को संबोधित किया",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-22"
   }
 }
