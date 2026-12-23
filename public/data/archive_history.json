@@ -4417,7 +4417,7 @@
     "editionType": "editorial",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-22"
+    "date": "2026-12-23"
   },
   "e0ddd20ae2dc": {
     "id": "e0ddd20ae2dc",
@@ -5007,7 +5007,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-22"
+    "date": "2026-12-23"
   },
   "f32e13965345": {
     "id": "f32e13965345",
@@ -5017,7 +5017,7 @@
     "editionType": "economy",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-22"
+    "date": "2026-12-23"
   },
   "fdb28271488f": {
     "id": "fdb28271488f",
@@ -5037,7 +5037,7 @@
     "editionType": "scitech",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-22"
+    "date": "2026-12-23"
   },
   "b638e4e4c409": {
     "id": "b638e4e4c409",
@@ -5047,7 +5047,7 @@
     "editionType": "scitech",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-22"
+    "date": "2026-12-23"
   },
   "da414b3337d6": {
     "id": "da414b3337d6",
@@ -5207,7 +5207,7 @@
     "editionType": "editorial",
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
-    "date": "2026-12-22"
+    "date": "2026-12-23"
   },
   "30a35e97473b": {
     "id": "30a35e97473b",
@@ -5427,7 +5427,7 @@
     "editionType": "editorial",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-22"
+    "date": "2026-12-23"
   },
   "5b8f3bdbbc9e": {
     "id": "5b8f3bdbbc9e",
@@ -5437,7 +5437,7 @@
     "editionType": "editorial",
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
-    "date": "2026-12-22"
+    "date": "2026-12-23"
   },
   "d8a879212566": {
     "id": "d8a879212566",
@@ -5507,7 +5507,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-22"
+    "date": "2026-12-23"
   },
   "3d7f865e28c1": {
     "id": "3d7f865e28c1",
@@ -5537,7 +5537,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2026-12-22"
+    "date": "2026-12-23"
   },
   "ca259b176f1b": {
     "id": "ca259b176f1b",
@@ -5547,7 +5547,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2026-12-22"
+    "date": "2026-12-23"
   },
   "a15fdfcec9dc": {
     "id": "a15fdfcec9dc",
@@ -5588,5 +5588,255 @@
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
     "date": "2026-12-22"
+  },
+  "f9e5b312ae4d": {
+    "id": "f9e5b312ae4d",
+    "monthKey": "2026-12",
+    "title": "No need to discuss delimitation in Telangana Assembly, says Revanth Reddy",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-23"
+  },
+  "cfdc7a79cd82": {
+    "id": "cfdc7a79cd82",
+    "monthKey": "2026-12",
+    "title": "Telangana High Court directs government to make RTI portal fully functional",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-23"
+  },
+  "5ab9bfe8be8c": {
+    "id": "5ab9bfe8be8c",
+    "monthKey": "2026-12",
+    "title": "Organo Et School joins UNESCO’s Greening Education Partnership",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana History & Culture",
+    "paper": "Prelims",
+    "date": "2026-12-23"
+  },
+  "5a829aff18e3": {
+    "id": "5a829aff18e3",
+    "monthKey": "2026-12",
+    "title": "ICRISAT, BUAT launch Centre of Excellence for resilient agriculture in Bundelkhand",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-23"
+  },
+  "33fa202e7210": {
+    "id": "33fa202e7210",
+    "monthKey": "2026-12",
+    "title": "Here’s how you can check the final electoral rolls in Telangana",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-23"
+  },
+  "ebe1641b3f67": {
+    "id": "ebe1641b3f67",
+    "monthKey": "2026-12",
+    "title": "Harish Rao demands apology from Revanth Reddy over KCR farm land allegations",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-23"
+  },
+  "1390b532788b": {
+    "id": "1390b532788b",
+    "monthKey": "2026-12",
+    "title": "Telangana HC denies interim relief to HYDRAA chief in Lothukunta land case",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-23"
+  },
+  "ff02aa0da1e1": {
+    "id": "ff02aa0da1e1",
+    "monthKey": "2026-12",
+    "title": "Telangana to aim for hosting bigger sporting events: Revanth Reddy",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-23"
+  },
+  "2f8311d24058": {
+    "id": "2f8311d24058",
+    "monthKey": "2026-12",
+    "title": "Hyderabad’s Old City metro road widening completion by March",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-23"
+  },
+  "20a7af170016": {
+    "id": "20a7af170016",
+    "monthKey": "2026-12",
+    "title": "Telangana records its best-ever medal haul at Khelo India Youth Games 2026",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-23"
+  },
+  "5165db79690d": {
+    "id": "5165db79690d",
+    "monthKey": "2026-12",
+    "title": "Weakest link: on banks and the December cyber attacks",
+    "source": "The Hindu (Editorial)",
+    "editionType": "editorial",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-23"
+  },
+  "7a359e6ca46f": {
+    "id": "7a359e6ca46f",
+    "monthKey": "2026-12",
+    "title": "All in a name: on the CBFC and the film Makkal Kavalan",
+    "source": "The Hindu (Editorial)",
+    "editionType": "editorial",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-23"
+  },
+  "381a6acd6619": {
+    "id": "381a6acd6619",
+    "monthKey": "2026-12",
+    "title": "Delimitation Bill passed to rule India for 100 years: Dr. Farooq Abdullah",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-23"
+  },
+  "278a266acfc1": {
+    "id": "278a266acfc1",
+    "monthKey": "2026-12",
+    "title": "Jharkhand Assembly rejects Constitution (132nd Amendment) Bill",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-23"
+  },
+  "eaee7ba87558": {
+    "id": "eaee7ba87558",
+    "monthKey": "2026-12",
+    "title": "Drought casts a long shadow on Karnataka’s energy sector in 2026",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Environment & Ecology",
+    "paper": "Prelims",
+    "date": "2026-12-23"
+  },
+  "1cd0b02ef9ff": {
+    "id": "1cd0b02ef9ff",
+    "monthKey": "2026-12",
+    "title": "Calcutta High Court seeks affidavit from West Bengal government on Samserganj encounter",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-23"
+  },
+  "04115a98ca1a": {
+    "id": "04115a98ca1a",
+    "monthKey": "2026-12",
+    "title": "Bombay High Court sets aside Maharashtra’s 2014 law for homeopaths",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-23"
+  },
+  "c99efcb8c76b": {
+    "id": "c99efcb8c76b",
+    "monthKey": "2026-12",
+    "title": "The Madras in Baroda",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-23"
+  },
+  "274c9f9703b5": {
+    "id": "274c9f9703b5",
+    "monthKey": "2026-12",
+    "title": "Crude oil imports fall 6.2%, but import bill surges 54%",
+    "source": "The Hindu (Economy)",
+    "editionType": "economy",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-23"
+  },
+  "f5b0802ae205": {
+    "id": "f5b0802ae205",
+    "monthKey": "2026-12",
+    "title": "Bank loan write-offs fell to five-year low of ₹1.36 lakh crore in 2025-26 even as recoveries rose",
+    "source": "The Hindu (Economy)",
+    "editionType": "economy",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-23"
+  },
+  "78ae3c6414ba": {
+    "id": "78ae3c6414ba",
+    "monthKey": "2026-12",
+    "title": "Fields Medalist Akshay Venkatesh on the history and future of mathematics and AI",
+    "source": "The Hindu (Sci-Tech)",
+    "editionType": "scitech",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2026-12-23"
+  },
+  "f4441a514bed": {
+    "id": "f4441a514bed",
+    "monthKey": "2026-12",
+    "title": "भारत की राष्ट्रपति खेलो इंडिया यूथ गेम्स के समापन समारोह में शामिल हुईं",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-23"
+  },
+  "fb16e6aa195c": {
+    "id": "fb16e6aa195c",
+    "monthKey": "2026-12",
+    "title": "सेल के स्कूलों को बंद किया जाना",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-23"
+  },
+  "fe4d15c2d92e": {
+    "id": "fe4d15c2d92e",
+    "monthKey": "2026-12",
+    "title": "इस्पात उद्योगों को प्रोत्साहित करने की योजना",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-23"
+  },
+  "329c912e18fa": {
+    "id": "329c912e18fa",
+    "monthKey": "2026-12",
+    "title": "भिलाई इस्पात संयंत्र से भूमि हस्तांतरण",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-23"
   }
 }
