@@ -1,104 +1,4 @@
 {
-  "342a4c659089": {
-    "id": "342a4c659089",
-    "monthKey": "2026-12",
-    "title": "Telangana oil palm farmers seek Rs 25,000 MSP amid decline in FFB prices",
-    "source": "Telangana Today (State)",
-    "editionType": "telangana",
-    "subject": "Indian Economy",
-    "paper": "Prelims",
-    "date": "2026-12-02"
-  },
-  "10f9b5b0f674": {
-    "id": "10f9b5b0f674",
-    "monthKey": "2026-12",
-    "title": "Delimitation, women’s quota Bills to boost Telangana’s representation",
-    "source": "Telangana Today (State)",
-    "editionType": "telangana",
-    "subject": "Telangana Economy & Policies",
-    "paper": "Prelims",
-    "date": "2026-12-02"
-  },
-  "a0b092cb08a9": {
-    "id": "a0b092cb08a9",
-    "monthKey": "2026-12",
-    "title": "Telangana SIR: ECI extends enumeration form deadline to December 5",
-    "source": "Telangana Today (State)",
-    "editionType": "telangana",
-    "subject": "Telangana Economy & Policies",
-    "paper": "Prelims",
-    "date": "2026-12-02"
-  },
-  "a543487ea7df": {
-    "id": "a543487ea7df",
-    "monthKey": "2026-12",
-    "title": "Telangana likely to end up as loser after passage of Delimitation Bill?",
-    "source": "The Hindu (Telangana)",
-    "editionType": "telangana",
-    "subject": "Telangana Economy & Policies",
-    "paper": "Prelims",
-    "date": "2026-12-02"
-  },
-  "c11c3dd72bd3": {
-    "id": "c11c3dd72bd3",
-    "monthKey": "2026-12",
-    "title": "Telangana set to unveil new five-year GCC policy",
-    "source": "The Hindu (Telangana)",
-    "editionType": "telangana",
-    "subject": "Telangana Economy & Policies",
-    "paper": "Prelims",
-    "date": "2026-12-02"
-  },
-  "e01e7fe882b0": {
-    "id": "e01e7fe882b0",
-    "monthKey": "2026-12",
-    "title": "Telangana Pollution Control Board recommends closure of five industries over eco violations",
-    "source": "The Hindu (Hyderabad)",
-    "editionType": "telangana",
-    "subject": "Telangana Economy & Policies",
-    "paper": "Prelims",
-    "date": "2026-12-02"
-  },
-  "9bfdf79c41a4": {
-    "id": "9bfdf79c41a4",
-    "monthKey": "2026-12",
-    "title": "Sridhar Babu calls for political unity to make Invest Telangana Summit 2026 a success",
-    "source": "Telangana Today (State)",
-    "editionType": "telangana",
-    "subject": "Telangana Economy & Policies",
-    "paper": "Prelims",
-    "date": "2026-12-02"
-  },
-  "e809dc1f2f93": {
-    "id": "e809dc1f2f93",
-    "monthKey": "2026-12",
-    "title": "BRS MP Ravichandra slams TDP MP over remarks on Telangana formation",
-    "source": "Telangana Today (State)",
-    "editionType": "telangana",
-    "subject": "Telangana Economy & Policies",
-    "paper": "Prelims",
-    "date": "2026-12-02"
-  },
-  "eef4c792a518": {
-    "id": "eef4c792a518",
-    "monthKey": "2026-12",
-    "title": "Congress draws BRS ire for showing Telangana as part of undivided AP",
-    "source": "Telangana Today (State)",
-    "editionType": "telangana",
-    "subject": "Telangana Economy & Policies",
-    "paper": "Prelims",
-    "date": "2026-12-02"
-  },
-  "4f02479ada9c": {
-    "id": "4f02479ada9c",
-    "monthKey": "2026-12",
-    "title": "BRS seeks action against Agriculture varsity VC",
-    "source": "Telangana Today (State)",
-    "editionType": "telangana",
-    "subject": "Telangana Economy & Policies",
-    "paper": "Prelims",
-    "date": "2026-12-02"
-  },
   "9ccabac8f6e3": {
     "id": "9ccabac8f6e3",
     "monthKey": "2026-12",
@@ -4417,7 +4317,7 @@
     "editionType": "editorial",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
   },
   "e0ddd20ae2dc": {
     "id": "e0ddd20ae2dc",
@@ -5027,7 +4927,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2026-12-21"
+    "date": "2026-12-24"
   },
   "06215251e9c5": {
     "id": "06215251e9c5",
@@ -5427,7 +5327,7 @@
     "editionType": "editorial",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
   },
   "5b8f3bdbbc9e": {
     "id": "5b8f3bdbbc9e",
@@ -5507,7 +5407,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
   },
   "3d7f865e28c1": {
     "id": "3d7f865e28c1",
@@ -5547,7 +5447,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
   },
   "a15fdfcec9dc": {
     "id": "a15fdfcec9dc",
@@ -5697,7 +5597,7 @@
     "editionType": "editorial",
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
   },
   "7a359e6ca46f": {
     "id": "7a359e6ca46f",
@@ -5707,7 +5607,7 @@
     "editionType": "editorial",
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
   },
   "381a6acd6619": {
     "id": "381a6acd6619",
@@ -5777,7 +5677,7 @@
     "editionType": "economy",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
   },
   "f5b0802ae205": {
     "id": "f5b0802ae205",
@@ -5787,7 +5687,7 @@
     "editionType": "economy",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
   },
   "78ae3c6414ba": {
     "id": "78ae3c6414ba",
@@ -5797,7 +5697,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
   },
   "f4441a514bed": {
     "id": "f4441a514bed",
@@ -5838,5 +5738,265 @@
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
     "date": "2026-12-23"
+  },
+  "af6f4df93b9b": {
+    "id": "af6f4df93b9b",
+    "monthKey": "2026-12",
+    "title": "Revanth Reddy urges Centre to approve Hyderabad Metro Phase-II",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-24"
+  },
+  "9ab48020a0cd": {
+    "id": "9ab48020a0cd",
+    "monthKey": "2026-12",
+    "title": "BRS backs Anti-Doping bill in Rajya Sabha, seeks action against entire doping network",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-24"
+  },
+  "745823148625": {
+    "id": "745823148625",
+    "monthKey": "2026-12",
+    "title": "Telangana govt., ElevenLabs ink pact for Voice AI Telugu services",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-24"
+  },
+  "2b02568c72da": {
+    "id": "2b02568c72da",
+    "monthKey": "2026-12",
+    "title": "Telangana ranks fourth in use of AI tool to document gram panchayat meetings",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-24"
+  },
+  "03d55d50b62d": {
+    "id": "03d55d50b62d",
+    "monthKey": "2026-12",
+    "title": "Revanth meets Khattar seeking immediate nod for Hyderabad Metro Phase-II",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-24"
+  },
+  "25e8f9a1e673": {
+    "id": "25e8f9a1e673",
+    "monthKey": "2026-12",
+    "title": "Telangana HC adjourns ED appeal in cash-for-vote case to January 6",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-24"
+  },
+  "271bf9a856f3": {
+    "id": "271bf9a856f3",
+    "monthKey": "2026-12",
+    "title": "Revanth directs officials to complete SLBC tunnel by mid-2028",
+    "source": "The Hindu (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-24"
+  },
+  "57ac8bfb4df7": {
+    "id": "57ac8bfb4df7",
+    "monthKey": "2026-12",
+    "title": "Opinion: When spectacle replaces governance — the politics of distraction in Telangana",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-24"
+  },
+  "5cdc95e36bee": {
+    "id": "5cdc95e36bee",
+    "monthKey": "2026-12",
+    "title": "Revanth Reddy’s claims on KCR’s Erravalli lands contradict earlier allegations",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-24"
+  },
+  "0031763f99c9": {
+    "id": "0031763f99c9",
+    "monthKey": "2026-12",
+    "title": "138th Foundation Day held across Singareni mines, offices",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-24"
+  },
+  "a87a37111318": {
+    "id": "a87a37111318",
+    "monthKey": "2026-12",
+    "title": "Address supplies: On November data from the core sectors",
+    "source": "The Hindu (Editorial)",
+    "editionType": "editorial",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-24"
+  },
+  "b93da41934a6": {
+    "id": "b93da41934a6",
+    "monthKey": "2026-12",
+    "title": "Competent care: on the High Court and the Maharashtra homoeopathic (Amendment) Act",
+    "source": "The Hindu (Editorial)",
+    "editionType": "editorial",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-24"
+  },
+  "7063f1c9c811": {
+    "id": "7063f1c9c811",
+    "monthKey": "2026-12",
+    "title": "Could the Bank of Maharashtra have thwarted the cyber-attack?",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-24"
+  },
+  "e5189afca216": {
+    "id": "e5189afca216",
+    "monthKey": "2026-12",
+    "title": "Ladakh’s Nubra Valley, flanked by Pakistan & China, gets 1.5-acre defence land for civilian airport",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Environment & Ecology",
+    "paper": "Prelims",
+    "date": "2026-12-24"
+  },
+  "6c0e5aa9039c": {
+    "id": "6c0e5aa9039c",
+    "monthKey": "2026-12",
+    "title": "Coal mine tragedy: NHRC issues notices to Coal Ministry, West Bengal government, ECL CMD, DG Mines Safety",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-24"
+  },
+  "03ea8c228e65": {
+    "id": "03ea8c228e65",
+    "monthKey": "2026-12",
+    "title": "Flydubai Captain 'HERO' Smit Machchhar meets PM Modi along with family",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-24"
+  },
+  "558e26185547": {
+    "id": "558e26185547",
+    "monthKey": "2026-12",
+    "title": "Rahul Gandhi stopped from visiting Chinakuri mine site, meets family members of victims",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-24"
+  },
+  "81993ff840b2": {
+    "id": "81993ff840b2",
+    "monthKey": "2026-12",
+    "title": "Noida workers’ protest cases: Allahabad HC grants bail to activists incarcerated for eight months",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-24"
+  },
+  "70a313e387a3": {
+    "id": "70a313e387a3",
+    "monthKey": "2026-12",
+    "title": "GST Bills will reduce compliance costs, further ease of doing business: Sitharaman",
+    "source": "The Hindu (Economy)",
+    "editionType": "economy",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-24"
+  },
+  "238e70051f7c": {
+    "id": "238e70051f7c",
+    "monthKey": "2026-12",
+    "title": "PM Surya Ghar covers 75 lakh households; subsidy payout tops ₹39,522 crore",
+    "source": "The Hindu (Economy)",
+    "editionType": "economy",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-24"
+  },
+  "0b711473bfe2": {
+    "id": "0b711473bfe2",
+    "monthKey": "2026-12",
+    "title": "Gauhati High Court seeks Assam’s response on wildlife justice, pangolin conservation",
+    "source": "The Hindu (Environment)",
+    "editionType": "scitech",
+    "subject": "Environment & Ecology",
+    "paper": "Prelims",
+    "date": "2026-12-24"
+  },
+  "4a8ef0ff37e2": {
+    "id": "4a8ef0ff37e2",
+    "monthKey": "2026-12",
+    "title": "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
+    "source": "The Hindu (Tech)",
+    "editionType": "scitech",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2026-12-24"
+  },
+  "95e0247a72b9": {
+    "id": "95e0247a72b9",
+    "monthKey": "2026-12",
+    "title": "प्रधानमंत्री श्री नरेन्द्र मोदी से आज कैप्टन स्मित मच्छार ने भेंट की, श्री मोदी ने कैप्टन स्मित के साहस की प्रशंसा की",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-24"
+  },
+  "ec6499385186": {
+    "id": "ec6499385186",
+    "monthKey": "2026-12",
+    "title": "राष्ट्रीय मानवाधिकार आयोग-एनएचआरसी, ने पश्चिम बंगाल के बर्धमान जिले में एक खदान में 42 कोयला खदान श्रमिकों की मौत के परिणामस्वरूप ईसीएल और डीजीएमएस द्वारा लापरवाही के आरोपों की शिकायत पर संज्ञान लिया है",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-24"
+  },
+  "fad3aefd7215": {
+    "id": "fad3aefd7215",
+    "monthKey": "2026-12",
+    "title": "एमओएसजेई वेंचर कैपिटल फंड के माध्यम से अनुसूचित जातियों में उद्यमिता व आर्थिक सशक्तिकरण को कर रहा मजबूत",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-24"
+  },
+  "0a610689fcf6": {
+    "id": "0a610689fcf6",
+    "monthKey": "2026-12",
+    "title": "सामाजिक न्याय और अधिकारिता मंत्रालय(एमओएसजेई) ने अन्य पिछड़ा वर्ग के कल्याण और सामाजिक-आर्थिक सशक्तीकरण के प्रति अपनी प्रतिबद्धता दोहराई",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-24"
   }
 }
