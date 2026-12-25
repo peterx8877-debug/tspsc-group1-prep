@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-24T07:10:29.128099+05:30",
+  "updatedAt": "2026-12-25T07:09:45.034398+05:30",
   "months": [
     {
       "monthKey": "2026-12",
       "label": "December 2026",
-      "nationalCount": 379,
-      "telanganaCount": 221,
+      "nationalCount": 369,
+      "telanganaCount": 231,
       "topThemes": [
         {
           "theme": "Telangana Economy & Policies",
           "paper": "Prelims",
-          "count": 215,
+          "count": 223,
           "highlights": [
             "Hyderabad: Woman sexually harassed by scooter-borne man near Indira Park",
             "Bengaluru metro’s Pink, Yellow Line trains to go fully driverless by 2028",
@@ -21,66 +21,66 @@
         {
           "theme": "Current Affairs & Essay",
           "paper": "Prelims",
-          "count": 187,
+          "count": 190,
           "highlights": [
-            "How the row over the Simon Commission in 1928 provoked a political turmoil in Tamil Nadu",
-            "Devotees question religious identity of police after being told to stop bursting of crackers in Mangaluru",
-            "Passage of women’s quota Bills a victory for dignity, rights of millions of mothers and daughters: PM Modi",
-            "प्रधानमंत्री ने लोकसभा में ऐतिहासिक विधेयकों के पारित होने का स्वागत किया; कहा- 30-40 वर्षों से लंबित आकांक्षाओं की पूर्ति हुई"
+            "सीएक्यूएम की 144वीं प्रवर्तन कार्य बल बैठक में एनसीआर में अनुपालन स्थिति एवं प्रवर्तन कार्रवाइयों की समीक्षा हुई",
+            "Behind the wheel: on Satna accident, road safety",
+            "Justice on the line: on cyberstalking, technology-driven crimes of revenge",
+            "Rightward shift: on Spain’s election results"
           ]
         },
         {
           "theme": "Polity & Governance",
           "paper": "Prelims",
-          "count": 71,
+          "count": 63,
           "highlights": [
-            "Saying it as it is: on the Supreme Court’s directions to the FSSAI",
-            "Intended consequences: on States, welfare and the SIR",
-            "Fair play: on a hurried delimitation of Lok Sabha constituencies",
-            "Delimitation Bills likely to clear Rajya Sabha, but why Upper House stands to lose"
+            "AAP seeks party MP Malvinder Singh Kang’s removal from Lok Sabha for alleged cross-voting on Delimitation Bills",
+            "BRS supports delimitation, seeks expansion of Rajya Sabha",
+            "Ram Charan moves High Court for Emaar plot release",
+            "Time and change: on the delimitation Bill"
           ]
         },
         {
           "theme": "Indian Economy",
           "paper": "Prelims",
-          "count": 51,
+          "count": 50,
           "highlights": [
-            "‘Sizzling’ exports gave GDP growth a lift in Sept quarter. Will it hold?",
-            "GDP growth quickens to 7.9% in Q2 on the back of manufacturing, construction and utilities",
-            "Retail inflation crosses RBI’s 6% limit, food inflation at 9%; interest hikes likely",
-            "Centre’s GST collections jump 27% to ₹2.16 lakh crore in November, reflecting festive season activity"
+            "An uneven expansion: on GDP numbers",
+            "Headed for ‘failure’? Markets brace for 50 bps RBI rate hike after jump in Q2 GDP deflator",
+            "Q2 GDP growth 7.9%, CEA Nageswaran says ‘number to celebrate’",
+            "India’s Russian oil imports rose again in October, coinciding with Trump pausing 100% tariff plan"
           ]
         },
         {
           "theme": "Science & Technology",
           "paper": "Prelims",
-          "count": 43,
+          "count": 41,
           "highlights": [
-            "India’s 5G subscriptions to hit 1.2 billion and data usage to reach 77 GB by 2032",
-            "All eyes on new chairman Jagannath Nayak as Centre splits DRDO leadership",
-            "China tested new space weapon in orbit in October: report",
-            "Has AI cracked the foundations of cryptographic systems?"
+            "Google to assemble the hardware behind its AI in Visakhapatnam, train Andhra teachers on Gemini",
+            "EU ban on sexualised AI deepfakes kicks in",
+            "Amaravati Quantum Valley’s year: from a foundation stone to IBM’s quantum hardware",
+            "India’s NVS-03 satellite operationalised; Position, Navigation and Timing services resorted"
           ]
         },
         {
           "theme": "Environment & Ecology",
           "paper": "Prelims",
-          "count": 30,
+          "count": 29,
           "highlights": [
-            "COP31: India welcomes $50 million climate fund pledge, says adaptation needs far greater",
-            "Scientists urge end to impasse over IPCC climate reports",
             "Taj Falaknuma Palace commissions 550 kWp solar power plant",
-            "Tiger crosses Krishna River, returns to Andhra Pradesh’s Palnadu district"
+            "Tiger crosses Krishna River, returns to Andhra Pradesh’s Palnadu district",
+            "UN climate body sets out reforms after collapse of COP31 talks",
+            "COP31 and the unmet promises of climate action"
           ]
         }
       ],
       "visionIasTopics": [
-        "[Polity & Governance] Saying it as it is: on the Supreme Court’s directions to the FSSAI",
-        "[Polity & Governance] Intended consequences: on States, welfare and the SIR",
-        "[Polity & Governance] Fair play: on a hurried delimitation of Lok Sabha constituencies",
-        "[Polity & Governance] Delimitation Bills likely to clear Rajya Sabha, but why Upper House stands to lose",
-        "[Polity & Governance] How ‘Abdul’ became a trope in India’s political lexicon, from a slur to Parliament",
-        "[Indian Economy] ‘Sizzling’ exports gave GDP growth a lift in Sept quarter. Will it hold?"
+        "[Current Affairs & Essay] सीएक्यूएम की 144वीं प्रवर्तन कार्य बल बैठक में एनसीआर में अनुपालन स्थिति एवं प्रवर्तन कार्रवाइयों की समीक्षा हुई",
+        "[Current Affairs & Essay] Behind the wheel: on Satna accident, road safety",
+        "[Current Affairs & Essay] Justice on the line: on cyberstalking, technology-driven crimes of revenge",
+        "[Current Affairs & Essay] Rightward shift: on Spain’s election results",
+        "[Polity & Governance] AAP seeks party MP Malvinder Singh Kang’s removal from Lok Sabha for alleged cross-voting on Delimitation Bills",
+        "[Telangana Economy & Policies] Bengaluru metro’s Pink, Yellow Line trains to go fully driverless by 2028"
       ],
       "shineIndiaTopics": [
         "[Telangana Economy & Policies] Hyderabad: Woman sexually harassed by scooter-borne man near Indira Park",

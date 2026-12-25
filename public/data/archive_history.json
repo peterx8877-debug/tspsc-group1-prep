@@ -1,284 +1,4 @@
 {
-  "9ccabac8f6e3": {
-    "id": "9ccabac8f6e3",
-    "monthKey": "2026-12",
-    "title": "Saying it as it is: on the Supreme Court’s directions to the FSSAI",
-    "source": "The Hindu (Editorial)",
-    "editionType": "editorial",
-    "subject": "Polity & Governance",
-    "paper": "Prelims",
-    "date": "2026-12-06"
-  },
-  "cb475fb3fe44": {
-    "id": "cb475fb3fe44",
-    "monthKey": "2026-12",
-    "title": "Intended consequences: on States, welfare and the SIR",
-    "source": "The Hindu (Editorial)",
-    "editionType": "editorial",
-    "subject": "Polity & Governance",
-    "paper": "Prelims",
-    "date": "2026-12-08"
-  },
-  "c19712d9f77d": {
-    "id": "c19712d9f77d",
-    "monthKey": "2026-12",
-    "title": "Fair play: on a hurried delimitation of Lok Sabha constituencies",
-    "source": "The Hindu (Editorial)",
-    "editionType": "editorial",
-    "subject": "Polity & Governance",
-    "paper": "Prelims",
-    "date": "2026-12-04"
-  },
-  "2d4938836be0": {
-    "id": "2d4938836be0",
-    "monthKey": "2026-12",
-    "title": "Delimitation Bills likely to clear Rajya Sabha, but why Upper House stands to lose",
-    "source": "Indian Express (Explained)",
-    "editionType": "editorial",
-    "subject": "Polity & Governance",
-    "paper": "Prelims",
-    "date": "2026-12-02"
-  },
-  "858cb409abcc": {
-    "id": "858cb409abcc",
-    "monthKey": "2026-12",
-    "title": "How ‘Abdul’ became a trope in India’s political lexicon, from a slur to Parliament",
-    "source": "Indian Express (Explained)",
-    "editionType": "editorial",
-    "subject": "Polity & Governance",
-    "paper": "Prelims",
-    "date": "2026-12-02"
-  },
-  "f613c4491257": {
-    "id": "f613c4491257",
-    "monthKey": "2026-12",
-    "title": "‘Sizzling’ exports gave GDP growth a lift in Sept quarter. Will it hold?",
-    "source": "Indian Express (Explained)",
-    "editionType": "editorial",
-    "subject": "Indian Economy",
-    "paper": "Prelims",
-    "date": "2026-12-02"
-  },
-  "2b28d3dad19d": {
-    "id": "2b28d3dad19d",
-    "monthKey": "2026-12",
-    "title": "Special Parliament session on delimitation LIVE: Lok Sabha clears Bills with 363 votes in favour; Rajya Sabha debate today",
-    "source": "The Hindu (National)",
-    "editionType": "national",
-    "subject": "Polity & Governance",
-    "paper": "Prelims",
-    "date": "2026-12-02"
-  },
-  "c7d18e1a7feb": {
-    "id": "c7d18e1a7feb",
-    "monthKey": "2026-12",
-    "title": "Delimitation Bill Parliament session: Key developments on Day 2",
-    "source": "The Hindu (National)",
-    "editionType": "national",
-    "subject": "Polity & Governance",
-    "paper": "Prelims",
-    "date": "2026-12-02"
-  },
-  "d5ba8ea82d9b": {
-    "id": "d5ba8ea82d9b",
-    "monthKey": "2026-12",
-    "title": "Delimitation Bill passes the Lok Sabha test with a 363-166 vote margin",
-    "source": "The Hindu (National)",
-    "editionType": "national",
-    "subject": "Polity & Governance",
-    "paper": "Prelims",
-    "date": "2026-12-02"
-  },
-  "28b04be1774a": {
-    "id": "28b04be1774a",
-    "monthKey": "2026-12",
-    "title": "Vote for the Delimitation Bill is not to settle scores with the Congress, says Stalin",
-    "source": "The Hindu (National)",
-    "editionType": "national",
-    "subject": "Polity & Governance",
-    "paper": "Prelims",
-    "date": "2026-12-02"
-  },
-  "b264382cc6b7": {
-    "id": "b264382cc6b7",
-    "monthKey": "2026-12",
-    "title": "A Hindu may pray in a church, read the Bible, keep an image of Christ and still remain a Hindu: Madras High Court",
-    "source": "The Hindu (National)",
-    "editionType": "national",
-    "subject": "Polity & Governance",
-    "paper": "Prelims",
-    "date": "2026-12-02"
-  },
-  "15436cddf0ac": {
-    "id": "15436cddf0ac",
-    "monthKey": "2026-12",
-    "title": "How the row over the Simon Commission in 1928 provoked a political turmoil in Tamil Nadu",
-    "source": "The Hindu (National)",
-    "editionType": "national",
-    "subject": "Current Affairs & Essay",
-    "paper": "Prelims",
-    "date": "2026-12-02"
-  },
-  "bb19c8f01cb2": {
-    "id": "bb19c8f01cb2",
-    "monthKey": "2026-12",
-    "title": "GDP growth quickens to 7.9% in Q2 on the back of manufacturing, construction and utilities",
-    "source": "The Hindu (Economy)",
-    "editionType": "economy",
-    "subject": "Indian Economy",
-    "paper": "Prelims",
-    "date": "2026-12-03"
-  },
-  "98c273291b6f": {
-    "id": "98c273291b6f",
-    "monthKey": "2026-12",
-    "title": "Retail inflation crosses RBI’s 6% limit, food inflation at 9%; interest hikes likely",
-    "source": "Indian Express (Economy)",
-    "editionType": "economy",
-    "subject": "Indian Economy",
-    "paper": "Prelims",
-    "date": "2026-12-16"
-  },
-  "a747aab9dd0a": {
-    "id": "a747aab9dd0a",
-    "monthKey": "2026-12",
-    "title": "Centre’s GST collections jump 27% to ₹2.16 lakh crore in November, reflecting festive season activity",
-    "source": "The Hindu (Economy)",
-    "editionType": "economy",
-    "subject": "Indian Economy",
-    "paper": "Prelims",
-    "date": "2026-12-04"
-  },
-  "0c3a56e6e6d7": {
-    "id": "0c3a56e6e6d7",
-    "monthKey": "2026-12",
-    "title": "GDP growth beats RBI forecast again but interest rate hike looms on Friday",
-    "source": "Indian Express (Economy)",
-    "editionType": "economy",
-    "subject": "Indian Economy",
-    "paper": "Prelims",
-    "date": "2026-12-03"
-  },
-  "7ed40c7d8fdd": {
-    "id": "7ed40c7d8fdd",
-    "monthKey": "2026-12",
-    "title": "Who foots the bill for money lost to phishers",
-    "source": "The Hindu (Economy)",
-    "editionType": "economy",
-    "subject": "Polity & Governance",
-    "paper": "Prelims",
-    "date": "2026-12-02"
-  },
-  "9798089ab049": {
-    "id": "9798089ab049",
-    "monthKey": "2026-12",
-    "title": "India’s 5G subscriptions to hit 1.2 billion and data usage to reach 77 GB by 2032",
-    "source": "The Hindu (Tech)",
-    "editionType": "scitech",
-    "subject": "Science & Technology",
-    "paper": "Prelims",
-    "date": "2026-12-02"
-  },
-  "c75290a0e88d": {
-    "id": "c75290a0e88d",
-    "monthKey": "2026-12",
-    "title": "COP31: India welcomes $50 million climate fund pledge, says adaptation needs far greater",
-    "source": "The Hindu (Environment)",
-    "editionType": "scitech",
-    "subject": "Environment & Ecology",
-    "paper": "Prelims",
-    "date": "2026-12-02"
-  },
-  "d365d9828a3a": {
-    "id": "d365d9828a3a",
-    "monthKey": "2026-12",
-    "title": "All eyes on new chairman Jagannath Nayak as Centre splits DRDO leadership",
-    "source": "The Hindu (Sci-Tech)",
-    "editionType": "scitech",
-    "subject": "Science & Technology",
-    "paper": "Prelims",
-    "date": "2026-12-04"
-  },
-  "0408712a3814": {
-    "id": "0408712a3814",
-    "monthKey": "2026-12",
-    "title": "China tested new space weapon in orbit in October: report",
-    "source": "The Hindu (Sci-Tech)",
-    "editionType": "scitech",
-    "subject": "Science & Technology",
-    "paper": "Prelims",
-    "date": "2026-12-04"
-  },
-  "2220a0b709b5": {
-    "id": "2220a0b709b5",
-    "monthKey": "2026-12",
-    "title": "Scientists urge end to impasse over IPCC climate reports",
-    "source": "The Hindu (Sci-Tech)",
-    "editionType": "scitech",
-    "subject": "Environment & Ecology",
-    "paper": "Prelims",
-    "date": "2026-12-04"
-  },
-  "f15bf5ba1aac": {
-    "id": "f15bf5ba1aac",
-    "monthKey": "2026-12",
-    "title": "Devotees question religious identity of police after being told to stop bursting of crackers in Mangaluru",
-    "source": "The Hindu (National)",
-    "editionType": "national",
-    "subject": "Current Affairs & Essay",
-    "paper": "Prelims",
-    "date": "2026-12-02"
-  },
-  "9f1699d4ff81": {
-    "id": "9f1699d4ff81",
-    "monthKey": "2026-12",
-    "title": "Passage of women’s quota Bills a victory for dignity, rights of millions of mothers and daughters: PM Modi",
-    "source": "The Hindu (National)",
-    "editionType": "national",
-    "subject": "Current Affairs & Essay",
-    "paper": "Prelims",
-    "date": "2026-12-02"
-  },
-  "1007d16b6c09": {
-    "id": "1007d16b6c09",
-    "monthKey": "2026-12",
-    "title": "Has AI cracked the foundations of cryptographic systems?",
-    "source": "The Hindu (Tech)",
-    "editionType": "scitech",
-    "subject": "Science & Technology",
-    "paper": "Prelims",
-    "date": "2026-12-03"
-  },
-  "8a5972976f9f": {
-    "id": "8a5972976f9f",
-    "monthKey": "2026-12",
-    "title": "प्रधानमंत्री ने लोकसभा में ऐतिहासिक विधेयकों के पारित होने का स्वागत किया; कहा- 30-40 वर्षों से लंबित आकांक्षाओं की पूर्ति हुई",
-    "source": "PIB India",
-    "editionType": "official",
-    "subject": "Current Affairs & Essay",
-    "paper": "Prelims",
-    "date": "2026-12-02"
-  },
-  "862856521845": {
-    "id": "862856521845",
-    "monthKey": "2026-12",
-    "title": "भारत की राष्ट्रपति नागालैंड के किसामा में 27वें हॉर्नबिल महोत्सव के उद्घाटन समारोह में शामिल हुईं",
-    "source": "PIB India",
-    "editionType": "official",
-    "subject": "Current Affairs & Essay",
-    "paper": "Prelims",
-    "date": "2026-12-02"
-  },
-  "90b669e9688c": {
-    "id": "90b669e9688c",
-    "monthKey": "2026-12",
-    "title": "सीएआरआई झांसी में रसौषधियों पर राष्ट्रीय सम्मेलन शुरू, साथ ही सीसीआरएएस अभ्युदय दर्शन 2026 का आयोजन",
-    "source": "PIB India",
-    "editionType": "official",
-    "subject": "Current Affairs & Essay",
-    "paper": "Prelims",
-    "date": "2026-12-02"
-  },
   "213d804615d3": {
     "id": "213d804615d3",
     "monthKey": "2026-12",
@@ -5327,7 +5047,7 @@
     "editionType": "editorial",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-24"
+    "date": "2026-12-25"
   },
   "5b8f3bdbbc9e": {
     "id": "5b8f3bdbbc9e",
@@ -5407,7 +5127,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-24"
+    "date": "2026-12-25"
   },
   "3d7f865e28c1": {
     "id": "3d7f865e28c1",
@@ -5447,7 +5167,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2026-12-24"
+    "date": "2026-12-25"
   },
   "a15fdfcec9dc": {
     "id": "a15fdfcec9dc",
@@ -5607,7 +5327,7 @@
     "editionType": "editorial",
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
-    "date": "2026-12-24"
+    "date": "2026-12-25"
   },
   "381a6acd6619": {
     "id": "381a6acd6619",
@@ -5697,7 +5417,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2026-12-24"
+    "date": "2026-12-25"
   },
   "f4441a514bed": {
     "id": "f4441a514bed",
@@ -5847,7 +5567,7 @@
     "editionType": "editorial",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-24"
+    "date": "2026-12-25"
   },
   "b93da41934a6": {
     "id": "b93da41934a6",
@@ -5927,7 +5647,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-24"
+    "date": "2026-12-25"
   },
   "238e70051f7c": {
     "id": "238e70051f7c",
@@ -5947,7 +5667,7 @@
     "editionType": "scitech",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2026-12-24"
+    "date": "2026-12-25"
   },
   "4a8ef0ff37e2": {
     "id": "4a8ef0ff37e2",
@@ -5998,5 +5718,285 @@
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
     "date": "2026-12-24"
+  },
+  "6b52e49a691d": {
+    "id": "6b52e49a691d",
+    "monthKey": "2026-12",
+    "title": "Telangana ready to begin Metro Phase II works in three months: Revanth Reddy",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-25"
+  },
+  "1ce30d79181c": {
+    "id": "1ce30d79181c",
+    "monthKey": "2026-12",
+    "title": "Telangana HC defers hearing on appeal against Khairatabad by-election order",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-25"
+  },
+  "4266d0b1744a": {
+    "id": "4266d0b1744a",
+    "monthKey": "2026-12",
+    "title": "HMWSSB plans sewage works to protect Golconda Fort, Naya Qila ahead of monsoon",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Environment & Ecology",
+    "paper": "Prelims",
+    "date": "2026-12-25"
+  },
+  "d7060399837f": {
+    "id": "d7060399837f",
+    "monthKey": "2026-12",
+    "title": "Telangana HC dismisses writ petition in alleged oocyte trafficking case",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-25"
+  },
+  "dc258026e171": {
+    "id": "dc258026e171",
+    "monthKey": "2026-12",
+    "title": "HC asks State, consumer commission to explain inquiry procedure",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-25"
+  },
+  "aa6750512f70": {
+    "id": "aa6750512f70",
+    "monthKey": "2026-12",
+    "title": "CM confident of Centre’s support to start Metro Phase-II in three months",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-25"
+  },
+  "cc0d80b2aaf5": {
+    "id": "cc0d80b2aaf5",
+    "monthKey": "2026-12",
+    "title": "Centre clears ₹10,287 crore project to widen Hyderabad–Vijayawada highway",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-25"
+  },
+  "895edf5c6a95": {
+    "id": "895edf5c6a95",
+    "monthKey": "2026-12",
+    "title": "MP Kavya seeks heritage status for Medaram jatara",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana History & Culture",
+    "paper": "Prelims",
+    "date": "2026-12-25"
+  },
+  "ab246f4b2959": {
+    "id": "ab246f4b2959",
+    "monthKey": "2026-12",
+    "title": "Farmers block Hyderabad highway in Kamareddy, demand irrigation water from Nizamsagar project",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-25"
+  },
+  "030109b591bd": {
+    "id": "030109b591bd",
+    "monthKey": "2026-12",
+    "title": "EAGLE Force, Hyderabad police forfeit Rs 40 lakh properties in ganja case",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-25"
+  },
+  "0c0fbc6df7b5": {
+    "id": "0c0fbc6df7b5",
+    "monthKey": "2026-12",
+    "title": "Competent care: On the High Court and the Maharashtra homoeopathic (Amendment) Act",
+    "source": "The Hindu (Editorial)",
+    "editionType": "editorial",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-25"
+  },
+  "1f4d42f42d5f": {
+    "id": "1f4d42f42d5f",
+    "monthKey": "2026-12",
+    "title": "Silent killer: On the Odisha asphyxiation deaths",
+    "source": "The Hindu (Editorial)",
+    "editionType": "editorial",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-25"
+  },
+  "e9667427645b": {
+    "id": "e9667427645b",
+    "monthKey": "2026-12",
+    "title": "Lebanon on the brink: On the protests by Hezbollah",
+    "source": "The Hindu (Editorial)",
+    "editionType": "editorial",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-25"
+  },
+  "58e13abd5dc6": {
+    "id": "58e13abd5dc6",
+    "monthKey": "2026-12",
+    "title": "Haryana Congress MPs introduce Bill seeking legal guarantee for MSP",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-25"
+  },
+  "a3b4511238c0": {
+    "id": "a3b4511238c0",
+    "monthKey": "2026-12",
+    "title": "Beed observes bandh as Jarange’s hunger strike enters sixth day; doctors warn of deteriorating health",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-25"
+  },
+  "3e1d3718876c": {
+    "id": "3e1d3718876c",
+    "monthKey": "2026-12",
+    "title": "Kerala High Court allows Kathakali contestant to perform in State school arts fest",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-25"
+  },
+  "1335887d23e5": {
+    "id": "1335887d23e5",
+    "monthKey": "2026-12",
+    "title": "Between temple bells and election drums",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-25"
+  },
+  "85f23c591b0f": {
+    "id": "85f23c591b0f",
+    "monthKey": "2026-12",
+    "title": "Army jawan stabbed to death in clash after road rage incident in Bihar's Bhojpur",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-25"
+  },
+  "4474577d186f": {
+    "id": "4474577d186f",
+    "monthKey": "2026-12",
+    "title": "Muted Christmas celebrations in West Bengal",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-25"
+  },
+  "f10e3fa32c6f": {
+    "id": "f10e3fa32c6f",
+    "monthKey": "2026-12",
+    "title": "Food inflation broadens as price pressures spread across states: RBI",
+    "source": "The Hindu (Economy)",
+    "editionType": "economy",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-25"
+  },
+  "62556cc7095a": {
+    "id": "62556cc7095a",
+    "monthKey": "2026-12",
+    "title": "India’s net FDI rises to $9.6 billion in April-October; FPI inflows gather pace",
+    "source": "The Hindu (Economy)",
+    "editionType": "economy",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-25"
+  },
+  "a34616d727cd": {
+    "id": "a34616d727cd",
+    "monthKey": "2026-12",
+    "title": "Lok Sabha passes GST law amendments to scrap arrest powers of tax officers, raise prosecution threshold",
+    "source": "The Hindu (Economy)",
+    "editionType": "economy",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-25"
+  },
+  "e44299547e11": {
+    "id": "e44299547e11",
+    "monthKey": "2026-12",
+    "title": "Tech Wrapped 2026 — A year of many firsts and failures",
+    "source": "The Hindu (Tech)",
+    "editionType": "scitech",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2026-12-25"
+  },
+  "5ec65e4d4f31": {
+    "id": "5ec65e4d4f31",
+    "monthKey": "2026-12",
+    "title": "SpaceX confirms limiting Starlink, Starshield in Ukraine",
+    "source": "The Hindu (Tech)",
+    "editionType": "scitech",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2026-12-25"
+  },
+  "6d116ba38248": {
+    "id": "6d116ba38248",
+    "monthKey": "2026-12",
+    "title": "मत्स्यपालन, पशुपालन और डेयरी मंत्रालय, भारत सरकार की संयुक्त हिंदी सलाहकार समिति की चतुर्थ बैठक का आयोजन",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-25"
+  },
+  "2216fe0b3583": {
+    "id": "2216fe0b3583",
+    "monthKey": "2026-12",
+    "title": "भारत की राष्ट्रपति की क्रिसमस की पूर्व संध्या पर शुभकामनाएं",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-25"
+  },
+  "25f8bc09febc": {
+    "id": "25f8bc09febc",
+    "monthKey": "2026-12",
+    "title": "पूरे भारत में घरेलू एलपीजी की निर्बाध आपूर्ति सुनिश्चित करने के लिए पेट्रोलियम एवं प्राकृतिक गैस मंत्रालय द्वारा किए गए व्यापक उपाय",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-25"
+  },
+  "6809d57544a6": {
+    "id": "6809d57544a6",
+    "monthKey": "2026-12",
+    "title": "स्मारक डाक टिकट जारी करने और पेसा ऐप के शुभारंभ के साथ पेसा अधिनियम के 30 वर्ष पूरे होने पर समारोह आयोजित",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-25"
   }
 }
