@@ -1,43 +1,43 @@
 {
-  "updatedAt": "2026-12-25T07:09:45.034398+05:30",
+  "updatedAt": "2026-12-26T07:04:52.473231+05:30",
   "months": [
     {
       "monthKey": "2026-12",
       "label": "December 2026",
-      "nationalCount": 369,
-      "telanganaCount": 231,
+      "nationalCount": 370,
+      "telanganaCount": 230,
       "topThemes": [
         {
           "theme": "Telangana Economy & Policies",
           "paper": "Prelims",
-          "count": 223,
+          "count": 222,
           "highlights": [
-            "Hyderabad: Woman sexually harassed by scooter-borne man near Indira Park",
-            "Bengaluru metro’s Pink, Yellow Line trains to go fully driverless by 2028",
-            "Telangana HC summons Jangaon Collector over alleged AI-generated revenue orders",
-            "ED raids Hyderabad, Warangal premises in alleged CPI (Maoist) funding case"
+            "Born into bondage: Telangana rescues expose the human cost of modern slavery",
+            "Hyderabad commuters face uncertainty over metro expansion amid PRTS plans",
+            "Revanth Reddy reviews arrangements for Invest Telangana Global Summit",
+            "Revanth reviews arrangements for Invest Telangana Global Summit"
           ]
         },
         {
           "theme": "Current Affairs & Essay",
           "paper": "Prelims",
-          "count": 190,
+          "count": 195,
           "highlights": [
-            "सीएक्यूएम की 144वीं प्रवर्तन कार्य बल बैठक में एनसीआर में अनुपालन स्थिति एवं प्रवर्तन कार्रवाइयों की समीक्षा हुई",
-            "Behind the wheel: on Satna accident, road safety",
-            "Justice on the line: on cyberstalking, technology-driven crimes of revenge",
-            "Rightward shift: on Spain’s election results"
+            "राज्यसभा में प्रधानमंत्री के संबोधन का मूल पाठ",
+            "वित्त मंत्रालय ने केवाईसी प्रक्रिया के सरलीकरण और डिजिटलीकरण पर एक दिवसीय कार्यशाला का आयोजन किया",
+            "पंचायती राज मंत्रालय 4 दिसंबर को नई दिल्ली में पंचायत उन्नति सूचकांक (पीएआई) 3.0 शुरू करेगा",
+            "माईगव (MyGov) ने इसरो के दौरे के माध्यम से अंतरिक्ष में रुचि रखने वाले युवाओं को भारत की अंतरिक्ष यात्रा से जुड़ने का अवसर दिया"
           ]
         },
         {
           "theme": "Polity & Governance",
           "paper": "Prelims",
-          "count": 63,
+          "count": 57,
           "highlights": [
-            "AAP seeks party MP Malvinder Singh Kang’s removal from Lok Sabha for alleged cross-voting on Delimitation Bills",
-            "BRS supports delimitation, seeks expansion of Rajya Sabha",
-            "Ram Charan moves High Court for Emaar plot release",
-            "Time and change: on the delimitation Bill"
+            "Friction between institutions not a crisis, it shows the Constitution at work: CJI Surya Kant",
+            "Gauhati High Court asks why Assam Waqf Board not constituted since 2017",
+            "Kadapa registers 77.56% turnout in third phase panchayat polls",
+            "Delimitation Bill Parliament session: Key developments on Day 4"
           ]
         },
         {
@@ -45,16 +45,16 @@
           "paper": "Prelims",
           "count": 50,
           "highlights": [
-            "An uneven expansion: on GDP numbers",
-            "Headed for ‘failure’? Markets brace for 50 bps RBI rate hike after jump in Q2 GDP deflator",
             "Q2 GDP growth 7.9%, CEA Nageswaran says ‘number to celebrate’",
-            "India’s Russian oil imports rose again in October, coinciding with Trump pausing 100% tariff plan"
+            "India’s Russian oil imports rose again in October, coinciding with Trump pausing 100% tariff plan",
+            "Formidable summer: on India and El Niño impact",
+            "RBI MPC Meeting highlights: Economy demonstrates resilience amid global uncertainty: RBI Governor"
           ]
         },
         {
           "theme": "Science & Technology",
           "paper": "Prelims",
-          "count": 41,
+          "count": 42,
           "highlights": [
             "Google to assemble the hardware behind its AI in Visakhapatnam, train Andhra teachers on Gemini",
             "EU ban on sexualised AI deepfakes kicks in",
@@ -65,7 +65,7 @@
         {
           "theme": "Environment & Ecology",
           "paper": "Prelims",
-          "count": 29,
+          "count": 30,
           "highlights": [
             "Taj Falaknuma Palace commissions 550 kWp solar power plant",
             "Tiger crosses Krishna River, returns to Andhra Pradesh’s Palnadu district",
@@ -75,20 +75,20 @@
         }
       ],
       "visionIasTopics": [
-        "[Current Affairs & Essay] सीएक्यूएम की 144वीं प्रवर्तन कार्य बल बैठक में एनसीआर में अनुपालन स्थिति एवं प्रवर्तन कार्रवाइयों की समीक्षा हुई",
-        "[Current Affairs & Essay] Behind the wheel: on Satna accident, road safety",
-        "[Current Affairs & Essay] Justice on the line: on cyberstalking, technology-driven crimes of revenge",
-        "[Current Affairs & Essay] Rightward shift: on Spain’s election results",
-        "[Polity & Governance] AAP seeks party MP Malvinder Singh Kang’s removal from Lok Sabha for alleged cross-voting on Delimitation Bills",
-        "[Telangana Economy & Policies] Bengaluru metro’s Pink, Yellow Line trains to go fully driverless by 2028"
+        "[Polity & Governance] Friction between institutions not a crisis, it shows the Constitution at work: CJI Surya Kant",
+        "[Polity & Governance] Gauhati High Court asks why Assam Waqf Board not constituted since 2017",
+        "[Telangana Economy & Policies] Born into bondage: Telangana rescues expose the human cost of modern slavery",
+        "[Polity & Governance] Kadapa registers 77.56% turnout in third phase panchayat polls",
+        "[Indian Economy] Q2 GDP growth 7.9%, CEA Nageswaran says ‘number to celebrate’",
+        "[Science & Technology] Google to assemble the hardware behind its AI in Visakhapatnam, train Andhra teachers on Gemini"
       ],
       "shineIndiaTopics": [
-        "[Telangana Economy & Policies] Hyderabad: Woman sexually harassed by scooter-borne man near Indira Park",
-        "[Telangana Economy & Policies] Telangana HC summons Jangaon Collector over alleged AI-generated revenue orders",
-        "[Polity & Governance] BRS supports delimitation, seeks expansion of Rajya Sabha",
-        "[Telangana Economy & Policies] ED raids Hyderabad, Warangal premises in alleged CPI (Maoist) funding case",
-        "[Telangana Economy & Policies] Telangana: Congress calls Cabinet, CLP meetings on Dec 6",
-        "[Telangana Economy & Policies] AI surveillance, stricter checks drive Hyderabad traffic reforms"
+        "[Telangana Economy & Policies] Hyderabad commuters face uncertainty over metro expansion amid PRTS plans",
+        "[Environment & Ecology] Taj Falaknuma Palace commissions 550 kWp solar power plant",
+        "[Telangana Economy & Policies] Revanth Reddy reviews arrangements for Invest Telangana Global Summit",
+        "[Telangana Economy & Policies] Revanth reviews arrangements for Invest Telangana Global Summit",
+        "[Telangana Economy & Policies] New joint managing director of Hyderabad Metro Rail takes charge",
+        "[Telangana Economy & Policies] Telangana introduces Safe Sport framework for Khelo India Youth Games 2026"
       ]
     }
   ]
