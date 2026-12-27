@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T07:04:52.473231+05:30",
+  "updatedAt": "2026-12-27T07:04:02.634435+05:30",
   "months": [
     {
       "monthKey": "2026-12",
@@ -12,32 +12,32 @@
           "paper": "Prelims",
           "count": 222,
           "highlights": [
-            "Born into bondage: Telangana rescues expose the human cost of modern slavery",
-            "Hyderabad commuters face uncertainty over metro expansion amid PRTS plans",
-            "Revanth Reddy reviews arrangements for Invest Telangana Global Summit",
-            "Revanth reviews arrangements for Invest Telangana Global Summit"
+            "When human eggs become big business",
+            "Hyderabad Delimitation and Gerrymandering: How AIMIM benefited from the 2008 exercise",
+            "TGCHE, GECF hold GEMS Summit 2026 in Hyderabad",
+            "Khelo India 2026 to boost Telangana’s sports ecosystem: Azharuddin"
           ]
         },
         {
           "theme": "Current Affairs & Essay",
           "paper": "Prelims",
-          "count": 195,
+          "count": 198,
           "highlights": [
-            "राज्यसभा में प्रधानमंत्री के संबोधन का मूल पाठ",
-            "वित्त मंत्रालय ने केवाईसी प्रक्रिया के सरलीकरण और डिजिटलीकरण पर एक दिवसीय कार्यशाला का आयोजन किया",
-            "पंचायती राज मंत्रालय 4 दिसंबर को नई दिल्ली में पंचायत उन्नति सूचकांक (पीएआई) 3.0 शुरू करेगा",
-            "माईगव (MyGov) ने इसरो के दौरे के माध्यम से अंतरिक्ष में रुचि रखने वाले युवाओं को भारत की अंतरिक्ष यात्रा से जुड़ने का अवसर दिया"
+            "Unequal progress: On India and the UNDP 2026 Human Development Report",
+            "Andhra SRTC’s outsourced workers battle odds to keep the wheels moving",
+            "Indian ship captain, crew win ‘exceptional bravery’ awards for Red Sea rescue",
+            "Attack on vessel near Hormuz Strait: Deceased sailor hailed from Gujarat, kin plan burial in Oman"
           ]
         },
         {
           "theme": "Polity & Governance",
           "paper": "Prelims",
-          "count": 57,
+          "count": 54,
           "highlights": [
-            "Friction between institutions not a crisis, it shows the Constitution at work: CJI Surya Kant",
-            "Gauhati High Court asks why Assam Waqf Board not constituted since 2017",
-            "Kadapa registers 77.56% turnout in third phase panchayat polls",
-            "Delimitation Bill Parliament session: Key developments on Day 4"
+            "Delimitation Bill Parliament session: Key developments on Day 4",
+            "Google sued by parents to bar Gemini AI tools from classrooms",
+            "Overcome the bitterness: on the Delimitation Bill, the Congress and allies",
+            "What changes does delimitation package propose? | Explained"
           ]
         },
         {
@@ -45,10 +45,10 @@
           "paper": "Prelims",
           "count": 50,
           "highlights": [
-            "Q2 GDP growth 7.9%, CEA Nageswaran says ‘number to celebrate’",
             "India’s Russian oil imports rose again in October, coinciding with Trump pausing 100% tariff plan",
             "Formidable summer: on India and El Niño impact",
-            "RBI MPC Meeting highlights: Economy demonstrates resilience amid global uncertainty: RBI Governor"
+            "RBI MPC Meeting highlights: Economy demonstrates resilience amid global uncertainty: RBI Governor",
+            "RBI raises FY27 GDP growth forecast to 7.5% from 7.1% on economic resilience"
           ]
         },
         {
@@ -56,10 +56,10 @@
           "paper": "Prelims",
           "count": 42,
           "highlights": [
-            "Google to assemble the hardware behind its AI in Visakhapatnam, train Andhra teachers on Gemini",
             "EU ban on sexualised AI deepfakes kicks in",
             "Amaravati Quantum Valley’s year: from a foundation stone to IBM’s quantum hardware",
-            "India’s NVS-03 satellite operationalised; Position, Navigation and Timing services resorted"
+            "India’s NVS-03 satellite operationalised; Position, Navigation and Timing services resorted",
+            "Big Tech races to protect encryption from AI and quantum computers"
           ]
         },
         {
@@ -67,28 +67,28 @@
           "paper": "Prelims",
           "count": 30,
           "highlights": [
-            "Taj Falaknuma Palace commissions 550 kWp solar power plant",
             "Tiger crosses Krishna River, returns to Andhra Pradesh’s Palnadu district",
             "UN climate body sets out reforms after collapse of COP31 talks",
-            "COP31 and the unmet promises of climate action"
+            "COP31 and the unmet promises of climate action",
+            "The changing scents of a warming world"
           ]
         }
       ],
       "visionIasTopics": [
-        "[Polity & Governance] Friction between institutions not a crisis, it shows the Constitution at work: CJI Surya Kant",
-        "[Polity & Governance] Gauhati High Court asks why Assam Waqf Board not constituted since 2017",
-        "[Telangana Economy & Policies] Born into bondage: Telangana rescues expose the human cost of modern slavery",
-        "[Polity & Governance] Kadapa registers 77.56% turnout in third phase panchayat polls",
-        "[Indian Economy] Q2 GDP growth 7.9%, CEA Nageswaran says ‘number to celebrate’",
-        "[Science & Technology] Google to assemble the hardware behind its AI in Visakhapatnam, train Andhra teachers on Gemini"
+        "[Current Affairs & Essay] Unequal progress: On India and the UNDP 2026 Human Development Report",
+        "[Polity & Governance] Delimitation Bill Parliament session: Key developments on Day 4",
+        "[Telangana Economy & Policies] When human eggs become big business",
+        "[Current Affairs & Essay] Andhra SRTC’s outsourced workers battle odds to keep the wheels moving",
+        "[Current Affairs & Essay] Indian ship captain, crew win ‘exceptional bravery’ awards for Red Sea rescue",
+        "[Current Affairs & Essay] Attack on vessel near Hormuz Strait: Deceased sailor hailed from Gujarat, kin plan burial in Oman"
       ],
       "shineIndiaTopics": [
-        "[Telangana Economy & Policies] Hyderabad commuters face uncertainty over metro expansion amid PRTS plans",
-        "[Environment & Ecology] Taj Falaknuma Palace commissions 550 kWp solar power plant",
-        "[Telangana Economy & Policies] Revanth Reddy reviews arrangements for Invest Telangana Global Summit",
-        "[Telangana Economy & Policies] Revanth reviews arrangements for Invest Telangana Global Summit",
-        "[Telangana Economy & Policies] New joint managing director of Hyderabad Metro Rail takes charge",
-        "[Telangana Economy & Policies] Telangana introduces Safe Sport framework for Khelo India Youth Games 2026"
+        "[Telangana History & Culture] Laad Bazaar: Where Hyderabad’s heritage, bangles and bridal traditions come alive",
+        "[Environment & Ecology] Tiger crosses Krishna River, returns to Andhra Pradesh’s Palnadu district",
+        "[Telangana Economy & Policies] Hyderabad Delimitation and Gerrymandering: How AIMIM benefited from the 2008 exercise",
+        "[Telangana Economy & Policies] TGCHE, GECF hold GEMS Summit 2026 in Hyderabad",
+        "[Telangana Economy & Policies] Khelo India 2026 to boost Telangana’s sports ecosystem: Azharuddin",
+        "[Telangana Economy & Policies] Telangana to host 8th RYP Pickleball National Ranking Championship in December"
       ]
     }
   ]
