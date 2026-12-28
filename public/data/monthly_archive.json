@@ -1,54 +1,54 @@
 {
-  "updatedAt": "2026-12-27T07:04:02.634435+05:30",
+  "updatedAt": "2026-12-28T07:15:40.295178+05:30",
   "months": [
     {
       "monthKey": "2026-12",
       "label": "December 2026",
-      "nationalCount": 370,
-      "telanganaCount": 230,
+      "nationalCount": 367,
+      "telanganaCount": 233,
       "topThemes": [
         {
           "theme": "Telangana Economy & Policies",
           "paper": "Prelims",
-          "count": 222,
+          "count": 226,
           "highlights": [
-            "When human eggs become big business",
-            "Hyderabad Delimitation and Gerrymandering: How AIMIM benefited from the 2008 exercise",
-            "TGCHE, GECF hold GEMS Summit 2026 in Hyderabad",
-            "Khelo India 2026 to boost Telangana’s sports ecosystem: Azharuddin"
+            "Kanimozhi condemns attack on Telangana Bhavan, backs BRS",
+            "BRS activists detained while trying to besiege Gandhi Bhavan",
+            "Explosion, fire in paint-laden goods vehicle trigger panic near Habsiguda Metro station",
+            "State-Level Youth Parliament concludes first day in Hyderabad"
           ]
         },
         {
           "theme": "Current Affairs & Essay",
           "paper": "Prelims",
-          "count": 198,
+          "count": 195,
           "highlights": [
-            "Unequal progress: On India and the UNDP 2026 Human Development Report",
-            "Andhra SRTC’s outsourced workers battle odds to keep the wheels moving",
-            "Indian ship captain, crew win ‘exceptional bravery’ awards for Red Sea rescue",
-            "Attack on vessel near Hormuz Strait: Deceased sailor hailed from Gujarat, kin plan burial in Oman"
+            "Akhilesh alleges large-scale 'fraud’ in U.P. voter lists, says SP will form separate committee to monitor",
+            "Why did INDIA bloc partners vote for Delimitation Bills, asks Owaisi",
+            "NHRC issues notice to Rajasthan govt. over lack of accessible toilets, ramps in schools; seeks report",
+            "J&K highways to get traffic aid posts at 50-km gaps, 3D mapping of accident spots"
           ]
         },
         {
           "theme": "Polity & Governance",
           "paper": "Prelims",
-          "count": 54,
+          "count": 55,
           "highlights": [
-            "Delimitation Bill Parliament session: Key developments on Day 4",
-            "Google sued by parents to bar Gemini AI tools from classrooms",
             "Overcome the bitterness: on the Delimitation Bill, the Congress and allies",
-            "What changes does delimitation package propose? | Explained"
+            "What changes does delimitation package propose? | Explained",
+            "UPPSC exam row: Aspirants hold candle march as postponement demand goes unheard",
+            "The dirt track to Parliament: Grassroots women leaders of Maharashtra"
           ]
         },
         {
           "theme": "Indian Economy",
           "paper": "Prelims",
-          "count": 50,
+          "count": 49,
           "highlights": [
-            "India’s Russian oil imports rose again in October, coinciding with Trump pausing 100% tariff plan",
             "Formidable summer: on India and El Niño impact",
             "RBI MPC Meeting highlights: Economy demonstrates resilience amid global uncertainty: RBI Governor",
-            "RBI raises FY27 GDP growth forecast to 7.5% from 7.1% on economic resilience"
+            "RBI raises FY27 GDP growth forecast to 7.5% from 7.1% on economic resilience",
+            "Reserve Bank of India MPC hikes repo rates by 50 basis points to 6%"
           ]
         },
         {
@@ -56,10 +56,10 @@
           "paper": "Prelims",
           "count": 42,
           "highlights": [
-            "EU ban on sexualised AI deepfakes kicks in",
             "Amaravati Quantum Valley’s year: from a foundation stone to IBM’s quantum hardware",
             "India’s NVS-03 satellite operationalised; Position, Navigation and Timing services resorted",
-            "Big Tech races to protect encryption from AI and quantum computers"
+            "Big Tech races to protect encryption from AI and quantum computers",
+            "Chinese AI models help find encryption flaws as global security fears mount"
           ]
         },
         {
@@ -67,28 +67,28 @@
           "paper": "Prelims",
           "count": 30,
           "highlights": [
-            "Tiger crosses Krishna River, returns to Andhra Pradesh’s Palnadu district",
             "UN climate body sets out reforms after collapse of COP31 talks",
             "COP31 and the unmet promises of climate action",
-            "The changing scents of a warming world"
+            "The changing scents of a warming world",
+            "Tantalising hunt: on the Vandalur tiger T37"
           ]
         }
       ],
       "visionIasTopics": [
-        "[Current Affairs & Essay] Unequal progress: On India and the UNDP 2026 Human Development Report",
-        "[Polity & Governance] Delimitation Bill Parliament session: Key developments on Day 4",
-        "[Telangana Economy & Policies] When human eggs become big business",
-        "[Current Affairs & Essay] Andhra SRTC’s outsourced workers battle odds to keep the wheels moving",
-        "[Current Affairs & Essay] Indian ship captain, crew win ‘exceptional bravery’ awards for Red Sea rescue",
-        "[Current Affairs & Essay] Attack on vessel near Hormuz Strait: Deceased sailor hailed from Gujarat, kin plan burial in Oman"
+        "[Polity & Governance] Overcome the bitterness: on the Delimitation Bill, the Congress and allies",
+        "[Indian Economy] Formidable summer: on India and El Niño impact",
+        "[Polity & Governance] What changes does delimitation package propose? | Explained",
+        "[Polity & Governance] UPPSC exam row: Aspirants hold candle march as postponement demand goes unheard",
+        "[Current Affairs & Essay] Akhilesh alleges large-scale 'fraud’ in U.P. voter lists, says SP will form separate committee to monitor",
+        "[Current Affairs & Essay] Why did INDIA bloc partners vote for Delimitation Bills, asks Owaisi"
       ],
       "shineIndiaTopics": [
-        "[Telangana History & Culture] Laad Bazaar: Where Hyderabad’s heritage, bangles and bridal traditions come alive",
-        "[Environment & Ecology] Tiger crosses Krishna River, returns to Andhra Pradesh’s Palnadu district",
-        "[Telangana Economy & Policies] Hyderabad Delimitation and Gerrymandering: How AIMIM benefited from the 2008 exercise",
-        "[Telangana Economy & Policies] TGCHE, GECF hold GEMS Summit 2026 in Hyderabad",
-        "[Telangana Economy & Policies] Khelo India 2026 to boost Telangana’s sports ecosystem: Azharuddin",
-        "[Telangana Economy & Policies] Telangana to host 8th RYP Pickleball National Ranking Championship in December"
+        "[Telangana Economy & Policies] Kanimozhi condemns attack on Telangana Bhavan, backs BRS",
+        "[Telangana Economy & Policies] BRS activists detained while trying to besiege Gandhi Bhavan",
+        "[Telangana Economy & Policies] Explosion, fire in paint-laden goods vehicle trigger panic near Habsiguda Metro station",
+        "[Telangana Economy & Policies] State-Level Youth Parliament concludes first day in Hyderabad",
+        "[Telangana Economy & Policies] BRS seeks white paper on Telangana finances, revised Budget estimates",
+        "[Telangana Economy & Policies] BRS will not be cowed down, will continue fight for Telangana’s interests: KCR"
       ]
     }
   ]
