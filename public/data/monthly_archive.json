@@ -1,65 +1,65 @@
 {
-  "updatedAt": "2026-12-28T07:15:40.295178+05:30",
+  "updatedAt": "2026-12-29T13:05:15.836696+05:30",
   "months": [
     {
       "monthKey": "2026-12",
       "label": "December 2026",
-      "nationalCount": 367,
-      "telanganaCount": 233,
+      "nationalCount": 365,
+      "telanganaCount": 235,
       "topThemes": [
         {
           "theme": "Telangana Economy & Policies",
           "paper": "Prelims",
-          "count": 226,
+          "count": 230,
           "highlights": [
-            "Kanimozhi condemns attack on Telangana Bhavan, backs BRS",
-            "BRS activists detained while trying to besiege Gandhi Bhavan",
-            "Explosion, fire in paint-laden goods vehicle trigger panic near Habsiguda Metro station",
-            "State-Level Youth Parliament concludes first day in Hyderabad"
+            "Brainlab unveils lung radiotherapy solution at AROICON 2026 in Hyderabad",
+            "Rahul, Revanth attend wedding reception of YS Sharmila’s daughter",
+            "EAGLE Force seizes 15 kgs of marijuana in three operations across Telangana",
+            "Attracting projects, job creation is focus of Invest Telangana: IT Minister"
           ]
         },
         {
           "theme": "Current Affairs & Essay",
           "paper": "Prelims",
-          "count": 195,
+          "count": 194,
           "highlights": [
-            "Akhilesh alleges large-scale 'fraud’ in U.P. voter lists, says SP will form separate committee to monitor",
-            "Why did INDIA bloc partners vote for Delimitation Bills, asks Owaisi",
-            "NHRC issues notice to Rajasthan govt. over lack of accessible toilets, ramps in schools; seeks report",
-            "J&K highways to get traffic aid posts at 50-km gaps, 3D mapping of accident spots"
+            "Mahakumbh activities in 2025 caused dip in water quality in Prayagraj",
+            "Jamiat seeks apology from Amit Shah for remark against Muslims",
+            "For want of a groyne: Livelihood struggle of Kanniyakumari fishermen",
+            "पेट्रोलियम एवं प्राकृतिक गैस मंत्रालय ने लगभग 50 करोड़ लोगों को गरीबी से बाहर निकालने की भारत की ऐतिहासिक प्रगति और महिला सशक्तीकरण में हाल की उपलब्धियों का जश्न मनाया"
           ]
         },
         {
           "theme": "Polity & Governance",
           "paper": "Prelims",
-          "count": 55,
+          "count": 57,
           "highlights": [
-            "Overcome the bitterness: on the Delimitation Bill, the Congress and allies",
-            "What changes does delimitation package propose? | Explained",
-            "UPPSC exam row: Aspirants hold candle march as postponement demand goes unheard",
-            "The dirt track to Parliament: Grassroots women leaders of Maharashtra"
+            "The dirt track to Parliament: Grassroots women leaders of Maharashtra",
+            "Tenth Schedule offers parties 15 days to forgive cross-voting legislators",
+            "Madhya Pradesh Assembly ratifies Constitution (132nd Amendment) Bill, 2026",
+            "Bill to regulate use of government premises, proposal on reversing anti-conversion Act in Karnataka likely to be brought before Congress Legislature Party"
           ]
         },
         {
           "theme": "Indian Economy",
           "paper": "Prelims",
-          "count": 49,
+          "count": 46,
           "highlights": [
-            "Formidable summer: on India and El Niño impact",
-            "RBI MPC Meeting highlights: Economy demonstrates resilience amid global uncertainty: RBI Governor",
-            "RBI raises FY27 GDP growth forecast to 7.5% from 7.1% on economic resilience",
-            "Reserve Bank of India MPC hikes repo rates by 50 basis points to 6%"
+            "Digitised land records for 10 Kochi Corporation divisions by fiscal-end",
+            "Loans to turn costlier as RBI raises repo rate to 6%",
+            "RBI hikes repo rate by 50 bps to 6%: What it means for your loans, EMIs and savings | Explained",
+            "Telangana to begin 2027-28 Budget preparations in third week of December"
           ]
         },
         {
           "theme": "Science & Technology",
           "paper": "Prelims",
-          "count": 42,
+          "count": 40,
           "highlights": [
-            "Amaravati Quantum Valley’s year: from a foundation stone to IBM’s quantum hardware",
-            "India’s NVS-03 satellite operationalised; Position, Navigation and Timing services resorted",
-            "Big Tech races to protect encryption from AI and quantum computers",
-            "Chinese AI models help find encryption flaws as global security fears mount"
+            "Opposing govt policy on merit should not be termed as anti-national: Mirwaiz Umar Farooq",
+            "Experts call for standalone AI law, caution against over-regulation",
+            "Why has the U.S.’ National Security Agency advised adoption of ‘post quantum cryptography?’",
+            "First pictures from NASA’s Roman Space Telescope reveal the vast beauty of the universe"
           ]
         },
         {
@@ -67,28 +67,28 @@
           "paper": "Prelims",
           "count": 30,
           "highlights": [
-            "UN climate body sets out reforms after collapse of COP31 talks",
             "COP31 and the unmet promises of climate action",
             "The changing scents of a warming world",
-            "Tantalising hunt: on the Vandalur tiger T37"
+            "Tantalising hunt: on the Vandalur tiger T37",
+            "Tantalising hunt: on the elusive Vandalur tiger"
           ]
         }
       ],
       "visionIasTopics": [
-        "[Polity & Governance] Overcome the bitterness: on the Delimitation Bill, the Congress and allies",
-        "[Indian Economy] Formidable summer: on India and El Niño impact",
-        "[Polity & Governance] What changes does delimitation package propose? | Explained",
-        "[Polity & Governance] UPPSC exam row: Aspirants hold candle march as postponement demand goes unheard",
-        "[Current Affairs & Essay] Akhilesh alleges large-scale 'fraud’ in U.P. voter lists, says SP will form separate committee to monitor",
-        "[Current Affairs & Essay] Why did INDIA bloc partners vote for Delimitation Bills, asks Owaisi"
+        "[Polity & Governance] The dirt track to Parliament: Grassroots women leaders of Maharashtra",
+        "[Science & Technology] Opposing govt policy on merit should not be termed as anti-national: Mirwaiz Umar Farooq",
+        "[Indian Economy] Digitised land records for 10 Kochi Corporation divisions by fiscal-end",
+        "[Current Affairs & Essay] Mahakumbh activities in 2025 caused dip in water quality in Prayagraj",
+        "[Current Affairs & Essay] Jamiat seeks apology from Amit Shah for remark against Muslims",
+        "[Current Affairs & Essay] For want of a groyne: Livelihood struggle of Kanniyakumari fishermen"
       ],
       "shineIndiaTopics": [
-        "[Telangana Economy & Policies] Kanimozhi condemns attack on Telangana Bhavan, backs BRS",
-        "[Telangana Economy & Policies] BRS activists detained while trying to besiege Gandhi Bhavan",
-        "[Telangana Economy & Policies] Explosion, fire in paint-laden goods vehicle trigger panic near Habsiguda Metro station",
-        "[Telangana Economy & Policies] State-Level Youth Parliament concludes first day in Hyderabad",
-        "[Telangana Economy & Policies] BRS seeks white paper on Telangana finances, revised Budget estimates",
-        "[Telangana Economy & Policies] BRS will not be cowed down, will continue fight for Telangana’s interests: KCR"
+        "[Telangana Economy & Policies] Brainlab unveils lung radiotherapy solution at AROICON 2026 in Hyderabad",
+        "[Telangana Economy & Policies] Rahul, Revanth attend wedding reception of YS Sharmila’s daughter",
+        "[Telangana Economy & Policies] EAGLE Force seizes 15 kgs of marijuana in three operations across Telangana",
+        "[Telangana Economy & Policies] Attracting projects, job creation is focus of Invest Telangana: IT Minister",
+        "[Telangana Economy & Policies] EAGLE Force uncovers Goa-Bengaluru-Hyderabad drug network, six held",
+        "[Telangana Economy & Policies] Telangana assures aid to families of deceased farmers not covered under Rythu Bima"
       ]
     }
   ]

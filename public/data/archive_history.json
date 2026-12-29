@@ -1,294 +1,4 @@
 {
-  "d8e7f156f688": {
-    "id": "d8e7f156f688",
-    "monthKey": "2026-12",
-    "title": "Kanimozhi condemns attack on Telangana Bhavan, backs BRS",
-    "source": "Telangana Today (State)",
-    "editionType": "telangana",
-    "subject": "Telangana Economy & Policies",
-    "paper": "Prelims",
-    "date": "2026-12-05"
-  },
-  "c60421624df1": {
-    "id": "c60421624df1",
-    "monthKey": "2026-12",
-    "title": "BRS activists detained while trying to besiege Gandhi Bhavan",
-    "source": "Telangana Today (State)",
-    "editionType": "telangana",
-    "subject": "Telangana Economy & Policies",
-    "paper": "Prelims",
-    "date": "2026-12-05"
-  },
-  "3dfd87ab0852": {
-    "id": "3dfd87ab0852",
-    "monthKey": "2026-12",
-    "title": "Explosion, fire in paint-laden goods vehicle trigger panic near Habsiguda Metro station",
-    "source": "Telangana Today (Hyderabad)",
-    "editionType": "telangana",
-    "subject": "Telangana Economy & Policies",
-    "paper": "Prelims",
-    "date": "2026-12-05"
-  },
-  "a6f44c6e6500": {
-    "id": "a6f44c6e6500",
-    "monthKey": "2026-12",
-    "title": "Overcome the bitterness: on the Delimitation Bill, the Congress and allies",
-    "source": "The Hindu (Editorial)",
-    "editionType": "editorial",
-    "subject": "Polity & Governance",
-    "paper": "Prelims",
-    "date": "2026-12-11"
-  },
-  "f18a9fbb1fc8": {
-    "id": "f18a9fbb1fc8",
-    "monthKey": "2026-12",
-    "title": "Formidable summer: on India and El Niño impact",
-    "source": "The Hindu (Editorial)",
-    "editionType": "editorial",
-    "subject": "Indian Economy",
-    "paper": "Prelims",
-    "date": "2026-12-10"
-  },
-  "b80337f6ce26": {
-    "id": "b80337f6ce26",
-    "monthKey": "2026-12",
-    "title": "What changes does delimitation package propose? | Explained",
-    "source": "The Hindu (National)",
-    "editionType": "national",
-    "subject": "Polity & Governance",
-    "paper": "Prelims",
-    "date": "2026-12-05"
-  },
-  "e7106395f8f2": {
-    "id": "e7106395f8f2",
-    "monthKey": "2026-12",
-    "title": "UPPSC exam row: Aspirants hold candle march as postponement demand goes unheard",
-    "source": "The Hindu (National)",
-    "editionType": "national",
-    "subject": "Polity & Governance",
-    "paper": "Prelims",
-    "date": "2026-12-05"
-  },
-  "4f8d231641be": {
-    "id": "4f8d231641be",
-    "monthKey": "2026-12",
-    "title": "Akhilesh alleges large-scale 'fraud’ in U.P. voter lists, says SP will form separate committee to monitor",
-    "source": "The Hindu (National)",
-    "editionType": "national",
-    "subject": "Current Affairs & Essay",
-    "paper": "Prelims",
-    "date": "2026-12-05"
-  },
-  "6c6d71d4390c": {
-    "id": "6c6d71d4390c",
-    "monthKey": "2026-12",
-    "title": "Why did INDIA bloc partners vote for Delimitation Bills, asks Owaisi",
-    "source": "The Hindu (National)",
-    "editionType": "national",
-    "subject": "Current Affairs & Essay",
-    "paper": "Prelims",
-    "date": "2026-12-05"
-  },
-  "5f57e15e83a9": {
-    "id": "5f57e15e83a9",
-    "monthKey": "2026-12",
-    "title": "NHRC issues notice to Rajasthan govt. over lack of accessible toilets, ramps in schools; seeks report",
-    "source": "The Hindu (National)",
-    "editionType": "national",
-    "subject": "Current Affairs & Essay",
-    "paper": "Prelims",
-    "date": "2026-12-05"
-  },
-  "ccdb21dfa866": {
-    "id": "ccdb21dfa866",
-    "monthKey": "2026-12",
-    "title": "J&K highways to get traffic aid posts at 50-km gaps, 3D mapping of accident spots",
-    "source": "The Hindu (National)",
-    "editionType": "national",
-    "subject": "Current Affairs & Essay",
-    "paper": "Prelims",
-    "date": "2026-12-05"
-  },
-  "cbc0f5a845f4": {
-    "id": "cbc0f5a845f4",
-    "monthKey": "2026-12",
-    "title": "RBI MPC Meeting highlights: Economy demonstrates resilience amid global uncertainty: RBI Governor",
-    "source": "The Hindu (Economy)",
-    "editionType": "economy",
-    "subject": "Indian Economy",
-    "paper": "Prelims",
-    "date": "2026-12-08"
-  },
-  "d0a3e266017b": {
-    "id": "d0a3e266017b",
-    "monthKey": "2026-12",
-    "title": "RBI raises FY27 GDP growth forecast to 7.5% from 7.1% on economic resilience",
-    "source": "The Hindu (Economy)",
-    "editionType": "economy",
-    "subject": "Indian Economy",
-    "paper": "Prelims",
-    "date": "2026-12-08"
-  },
-  "917ead01a32d": {
-    "id": "917ead01a32d",
-    "monthKey": "2026-12",
-    "title": "Reserve Bank of India MPC hikes repo rates by 50 basis points to 6%",
-    "source": "The Hindu (Economy)",
-    "editionType": "economy",
-    "subject": "Indian Economy",
-    "paper": "Prelims",
-    "date": "2026-12-05"
-  },
-  "a81d5590f6f4": {
-    "id": "a81d5590f6f4",
-    "monthKey": "2026-12",
-    "title": "Between Budget and Basket | An exclusive series",
-    "source": "The Hindu (Economy)",
-    "editionType": "economy",
-    "subject": "Indian Economy",
-    "paper": "Prelims",
-    "date": "2026-12-05"
-  },
-  "1e67ac6b1670": {
-    "id": "1e67ac6b1670",
-    "monthKey": "2026-12",
-    "title": "UN climate body sets out reforms after collapse of COP31 talks",
-    "source": "The Hindu (Environment)",
-    "editionType": "scitech",
-    "subject": "Environment & Ecology",
-    "paper": "Prelims",
-    "date": "2026-12-09"
-  },
-  "af26993a3d40": {
-    "id": "af26993a3d40",
-    "monthKey": "2026-12",
-    "title": "Amaravati Quantum Valley’s year: from a foundation stone to IBM’s quantum hardware",
-    "source": "The Hindu (Tech)",
-    "editionType": "scitech",
-    "subject": "Science & Technology",
-    "paper": "Prelims",
-    "date": "2026-12-06"
-  },
-  "9b22ed407753": {
-    "id": "9b22ed407753",
-    "monthKey": "2026-12",
-    "title": "India’s NVS-03 satellite operationalised; Position, Navigation and Timing services resorted",
-    "source": "The Hindu (Sci-Tech)",
-    "editionType": "scitech",
-    "subject": "Science & Technology",
-    "paper": "Prelims",
-    "date": "2026-12-06"
-  },
-  "285e58ac021e": {
-    "id": "285e58ac021e",
-    "monthKey": "2026-12",
-    "title": "Big Tech races to protect encryption from AI and quantum computers",
-    "source": "The Hindu (Tech)",
-    "editionType": "scitech",
-    "subject": "Science & Technology",
-    "paper": "Prelims",
-    "date": "2026-12-05"
-  },
-  "d66fc6b6b661": {
-    "id": "d66fc6b6b661",
-    "monthKey": "2026-12",
-    "title": "Chinese AI models help find encryption flaws as global security fears mount",
-    "source": "The Hindu (Tech)",
-    "editionType": "scitech",
-    "subject": "Science & Technology",
-    "paper": "Prelims",
-    "date": "2026-12-05"
-  },
-  "b1ce693373f3": {
-    "id": "b1ce693373f3",
-    "monthKey": "2026-12",
-    "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज आंध्र प्रदेश के तिरुपति में 'आत्मनिर्भर भारत: शक्ति, सुरक्षा और न्याय' थीम पर आयोजित 61वें DGsP/IGsP सम्मेलन का उद्घाटन किया",
-    "source": "PIB India",
-    "editionType": "official",
-    "subject": "Current Affairs & Essay",
-    "paper": "Prelims",
-    "date": "2026-12-05"
-  },
-  "234ef164cb92": {
-    "id": "234ef164cb92",
-    "monthKey": "2026-12",
-    "title": "इस शनिवार (5 दिसम्बर 2026) से गार्ड परिवर्तन समारोह प्रातः 08:30 बजे से 09:30 बजे के बीच आयोजित होगा",
-    "source": "PIB India",
-    "editionType": "official",
-    "subject": "Current Affairs & Essay",
-    "paper": "Prelims",
-    "date": "2026-12-05"
-  },
-  "6ace3830e16b": {
-    "id": "6ace3830e16b",
-    "monthKey": "2026-12",
-    "title": "देश भर में चल रहे ‘नशा मुक्त भारत क्विज़’ में 4,000 से अधिक नागरिकों ने हिस्सा लिया",
-    "source": "PIB India",
-    "editionType": "official",
-    "subject": "Current Affairs & Essay",
-    "paper": "Prelims",
-    "date": "2026-12-05"
-  },
-  "2027922476d0": {
-    "id": "2027922476d0",
-    "monthKey": "2026-12",
-    "title": "वरिष्ठ नागरिकों के कल्याण से जुड़ी सेवाओं तक डिजिटल पहुंच मजबूत बनाने के लिए सरकार ने वरिष्ठ नागरिक कल्याण पोर्टल को समावेश (SAMAVESH) के साथ एकीकृत किया",
-    "source": "PIB India",
-    "editionType": "official",
-    "subject": "Current Affairs & Essay",
-    "paper": "Prelims",
-    "date": "2026-12-05"
-  },
-  "1ab45c634917": {
-    "id": "1ab45c634917",
-    "monthKey": "2026-12",
-    "title": "State-Level Youth Parliament concludes first day in Hyderabad",
-    "source": "Telangana Today (State)",
-    "editionType": "telangana",
-    "subject": "Telangana Economy & Policies",
-    "paper": "Prelims",
-    "date": "2026-12-06"
-  },
-  "63c8624dd6c0": {
-    "id": "63c8624dd6c0",
-    "monthKey": "2026-12",
-    "title": "BRS seeks white paper on Telangana finances, revised Budget estimates",
-    "source": "Telangana Today (State)",
-    "editionType": "telangana",
-    "subject": "Telangana Economy & Policies",
-    "paper": "Prelims",
-    "date": "2026-12-06"
-  },
-  "feff44feca7b": {
-    "id": "feff44feca7b",
-    "monthKey": "2026-12",
-    "title": "BRS will not be cowed down, will continue fight for Telangana’s interests: KCR",
-    "source": "Telangana Today (State)",
-    "editionType": "telangana",
-    "subject": "Telangana Economy & Policies",
-    "paper": "Prelims",
-    "date": "2026-12-06"
-  },
-  "96a67022e41f": {
-    "id": "96a67022e41f",
-    "monthKey": "2026-12",
-    "title": "Telangana minister directs Sankranti trial run for Kallurugudem palm oil factory",
-    "source": "Telangana Today (State)",
-    "editionType": "telangana",
-    "subject": "Telangana Economy & Policies",
-    "paper": "Prelims",
-    "date": "2026-12-06"
-  },
-  "c81dcc1cd922": {
-    "id": "c81dcc1cd922",
-    "monthKey": "2026-12",
-    "title": "IITH team, NASA scientist observe Europa Clipper during Earth flyby",
-    "source": "Telangana Today (Hyderabad)",
-    "editionType": "telangana",
-    "subject": "Science & Technology",
-    "paper": "Prelims",
-    "date": "2026-12-06"
-  },
   "eefacd4d99c9": {
     "id": "eefacd4d99c9",
     "monthKey": "2026-12",
@@ -2387,7 +2097,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-16"
+    "date": "2026-12-29"
   },
   "852cc790af65": {
     "id": "852cc790af65",
@@ -3437,7 +3147,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2026-12-20"
+    "date": "2026-12-29"
   },
   "5aae1f1cf1db": {
     "id": "5aae1f1cf1db",
@@ -4877,7 +4587,7 @@
     "editionType": "editorial",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-28"
+    "date": "2026-12-29"
   },
   "b93da41934a6": {
     "id": "b93da41934a6",
@@ -5137,7 +4847,7 @@
     "editionType": "editorial",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-28"
+    "date": "2026-12-29"
   },
   "1f4d42f42d5f": {
     "id": "1f4d42f42d5f",
@@ -5227,7 +4937,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-28"
+    "date": "2026-12-29"
   },
   "62556cc7095a": {
     "id": "62556cc7095a",
@@ -5497,7 +5207,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-28"
+    "date": "2026-12-29"
   },
   "6472a906a291": {
     "id": "6472a906a291",
@@ -5877,7 +5587,7 @@
     "editionType": "editorial",
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
-    "date": "2026-12-28"
+    "date": "2026-12-29"
   },
   "f1d35ed39716": {
     "id": "f1d35ed39716",
@@ -5998,5 +5708,295 @@
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
     "date": "2026-12-28"
+  },
+  "56e6988a4bb1": {
+    "id": "56e6988a4bb1",
+    "monthKey": "2026-12",
+    "title": "A year in crime: the trends that shaped Hyderabad in 2026",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-29"
+  },
+  "d7db07ef563f": {
+    "id": "d7db07ef563f",
+    "monthKey": "2026-12",
+    "title": "Telangana to implement PM Fasal Bima Yojana from next Kharif season",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-29"
+  },
+  "d6a1a214fbc4": {
+    "id": "d6a1a214fbc4",
+    "monthKey": "2026-12",
+    "title": "Hyderabad-based HR general manager Rudraraju Ramesh Varma awarded PhD",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-29"
+  },
+  "395077f75394": {
+    "id": "395077f75394",
+    "monthKey": "2026-12",
+    "title": "Telangana oocyte case | KTR challenges CM Revanth to lie detector test",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-29"
+  },
+  "b246a625e5c7": {
+    "id": "b246a625e5c7",
+    "monthKey": "2026-12",
+    "title": "Telangana SIR: Speaking orders not handed, deleted voters deprived of their right to appeal",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-29"
+  },
+  "56ba2e334e51": {
+    "id": "56ba2e334e51",
+    "monthKey": "2026-12",
+    "title": "Telangana CM Revanth Reddy assures journalists on house sites, Press Club land lease",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-29"
+  },
+  "872de66f3446": {
+    "id": "872de66f3446",
+    "monthKey": "2026-12",
+    "title": "Hyderabad’s Numaish 2027 to begin on January 1, run for 46 days",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-29"
+  },
+  "998cc4b84796": {
+    "id": "998cc4b84796",
+    "monthKey": "2026-12",
+    "title": "Questions raised over companies linked to Telangana political leader’s family",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-29"
+  },
+  "6f288dc15ffd": {
+    "id": "6f288dc15ffd",
+    "monthKey": "2026-12",
+    "title": "Revanth Reddy’s claims on Rayalaseema lift irrigation scheme disputed by petitioner",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-29"
+  },
+  "e3b5818109e7": {
+    "id": "e3b5818109e7",
+    "monthKey": "2026-12",
+    "title": "Harish Rao tears into Congress over El Nino, challenges Revanth to debate irrigation failures",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-29"
+  },
+  "4a2d1922623d": {
+    "id": "4a2d1922623d",
+    "monthKey": "2026-12",
+    "title": "Taken by storm: On Jammu and Kashmir and climate change",
+    "source": "The Hindu (Editorial)",
+    "editionType": "editorial",
+    "subject": "Environment & Ecology",
+    "paper": "Prelims",
+    "date": "2026-12-29"
+  },
+  "b3fa274e5dfc": {
+    "id": "b3fa274e5dfc",
+    "monthKey": "2026-12",
+    "title": "Why Amritpal Singh was refused custody parole to attend Parliament, but Engineer Rashid was allowed",
+    "source": "Indian Express (Explained)",
+    "editionType": "editorial",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-29"
+  },
+  "b7bd15399ae1": {
+    "id": "b7bd15399ae1",
+    "monthKey": "2026-12",
+    "title": "Imperial arrogance: On the U.S. strikes on Cuba",
+    "source": "The Hindu (Editorial)",
+    "editionType": "editorial",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-29"
+  },
+  "c476fa417776": {
+    "id": "c476fa417776",
+    "monthKey": "2026-12",
+    "title": "10 Bhopal Metro pillars to be rebuilt over alignment errors; Congress demands probe",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2026-12-29"
+  },
+  "e9028d966519": {
+    "id": "e9028d966519",
+    "monthKey": "2026-12",
+    "title": "Disaster preparedness measures led to sharp decline in deaths: Nityanand Rai",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-29"
+  },
+  "58d7d6baf02d": {
+    "id": "58d7d6baf02d",
+    "monthKey": "2026-12",
+    "title": "Winter Session of Parliament Day 6 LIVE updates: Prior notice required under rules before making allegations against any Minister, says Om Birla",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-29"
+  },
+  "3ee720e68830": {
+    "id": "3ee720e68830",
+    "monthKey": "2026-12",
+    "title": "What is the points-based system for road violations proposed by Nitin Gadkari? | Explained",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-29"
+  },
+  "fd1acabc4045": {
+    "id": "fd1acabc4045",
+    "monthKey": "2026-12",
+    "title": "K. Jayakumar, former Keralam Chief Secretary and TDB president, cremated with full State honours",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-29"
+  },
+  "dd36e93842d1": {
+    "id": "dd36e93842d1",
+    "monthKey": "2026-12",
+    "title": "Top 10 Tamil films of 2026: ‘Dorothy,’ ‘Baththa,’ ‘Irandu Vaanam’ and more",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-29"
+  },
+  "fde9011bb420": {
+    "id": "fde9011bb420",
+    "monthKey": "2026-12",
+    "title": "FinMin asks public sector banks to step up cyber vigilance, review response plans",
+    "source": "The Hindu (Economy)",
+    "editionType": "economy",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-29"
+  },
+  "98c273291b6f": {
+    "id": "98c273291b6f",
+    "monthKey": "2026-12",
+    "title": "Retail inflation crosses RBI’s 6% limit, food inflation at 9%; interest hikes likely",
+    "source": "Indian Express (Economy)",
+    "editionType": "economy",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2026-12-29"
+  },
+  "e537dc8b9210": {
+    "id": "e537dc8b9210",
+    "monthKey": "2026-12",
+    "title": "In 2026, India’s space economy fell out of step with the space programme",
+    "source": "The Hindu (Sci-Tech)",
+    "editionType": "scitech",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2026-12-29"
+  },
+  "ee6f0db15e86": {
+    "id": "ee6f0db15e86",
+    "monthKey": "2026-12",
+    "title": "How China’s voyage to Jupiter’s moon will push deep-space engineering to its edge",
+    "source": "The Hindu (Sci-Tech)",
+    "editionType": "scitech",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2026-12-29"
+  },
+  "52df144551f7": {
+    "id": "52df144551f7",
+    "monthKey": "2026-12",
+    "title": "Why are Indian and U.K. regulators taking on Meta over WhatsApp’s AI restrictions?",
+    "source": "The Hindu (Tech)",
+    "editionType": "scitech",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2026-12-29"
+  },
+  "094a91cfca28": {
+    "id": "094a91cfca28",
+    "monthKey": "2026-12",
+    "title": "Donald Trump won’t sign China AI chip Bill but will let it become law",
+    "source": "The Hindu (Tech)",
+    "editionType": "scitech",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2026-12-29"
+  },
+  "059ae03350a9": {
+    "id": "059ae03350a9",
+    "monthKey": "2026-12",
+    "title": "भारत की राष्ट्रपति 29 दिसंबर से 2 जनवरी तक उत्तराखंड और ओड़िशा का दौरा करेंगी",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-29"
+  },
+  "acb388a0182e": {
+    "id": "acb388a0182e",
+    "monthKey": "2026-12",
+    "title": "प्रधानमंत्री श्री नरेन्द्र मोदी की अध्यक्षता में प्रधानमंत्री की आर्थिक सलाहकार परिषद (ईएसी-पीएम) की बैठक",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-29"
+  },
+  "29250d18111f": {
+    "id": "29250d18111f",
+    "monthKey": "2026-12",
+    "title": "विकसित भारत युवा संवाद - नारी शक्ति संस्करण उत्तर प्रदेश के सभी 75 जिलों में संपन्न हुआ",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-29"
+  },
+  "cbf58b3829bb": {
+    "id": "cbf58b3829bb",
+    "monthKey": "2026-12",
+    "title": "सीएलसी (सी) के फील्ड अधिकारियों ने दिसंबर 2026 में जामनगर, मंगलुरु, भोपाल और कोयंबटूर में 'इंडस्ट्रियल टेक्नोलॉजी एक्सपोजर प्रोग्राम' (औद्योगिक प्रौद्योगिकी अनुभव कार्यक्रम) में हिस्सा लिया",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2026-12-29"
   }
 }
