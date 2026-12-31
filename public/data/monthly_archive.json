@@ -1,60 +1,60 @@
 {
-  "updatedAt": "2026-12-30T12:32:59.672402+05:30",
+  "updatedAt": "2026-12-31T12:36:48.685188+05:30",
   "months": [
     {
       "monthKey": "2026-12",
       "label": "December 2026",
-      "nationalCount": 370,
-      "telanganaCount": 230,
+      "nationalCount": 368,
+      "telanganaCount": 232,
       "topThemes": [
         {
           "theme": "Telangana Economy & Policies",
           "paper": "Prelims",
-          "count": 225,
+          "count": 224,
           "highlights": [
-            "Telangana issues advisory against Nipah after reported cases in Jagtial district",
-            "Centre trying to ‘sensitise’ airlines on surging airfares: Civil Aviation Minister Naidu",
-            "Telangana High Court issues bailable warrants against TSCAB officials",
-            "Telangana High Court seeks details of stone-crushing units operating in Kokapet"
+            "Telangana plans Rs 10,000-crore package to tackle El Nino threat: Uttam Kumar Reddy",
+            "Rangareddy farmers criticise Telangana government over Global Summit",
+            "350 under surveillance after two suspected Nipah deaths in Telangana’s Jagtial district",
+            "Army, Air Force chiefs meet Revanth Reddy at Telangana Global Summit"
           ]
         },
         {
           "theme": "Current Affairs & Essay",
           "paper": "Prelims",
-          "count": 196,
+          "count": 192,
           "highlights": [
-            "Careless handling of LPG cylinders raises safety concerns among consumers in Kozhikode",
-            "‘India has all the ingredients to become a global Sustainable Aviation Fuel player’: Julie Kitcher",
-            "Never about women; only delimitation",
-            "राष्ट्रीय अनुसूचित जाति आयोग ने नागपुर के सिम्बायोसिस लॉ स्कूल में बाबासाहेब डॉ. बी.आर. अम्बेडकर का 71वां महापरिनिर्वाण दिवस मनाया"
+            "प्रधानमंत्री श्री नरेन्द्र मोदी ने द इंडिया बिएनाले’ 26 का उद्घाटन किया",
+            "श्रम एवं रोजगार मंत्रालय ने लगभग 50 करोड़ नागरिकों को गरीबी से बाहर निकालने की भारत की ऐतिहासिक उपलब्धि का उत्सव मनाया",
+            "विधि कार्य विभाग ने सरकारी मुकदमों के कुशल एवं प्रभावी प्रबंधन विषय पर सम्मेलन आयोजित किया",
+            "नई दिल्ली में ‘द इंडिया बिएनाले-26’ के उद्घाटन के अवसर पर प्रधानमंत्री के संबोधन का मूल पाठ"
           ]
         },
         {
           "theme": "Polity & Governance",
           "paper": "Prelims",
-          "count": 58,
+          "count": 60,
           "highlights": [
-            "Tenth Schedule offers parties 15 days to forgive cross-voting legislators",
             "Madhya Pradesh Assembly ratifies Constitution (132nd Amendment) Bill, 2026",
             "Bill to regulate use of government premises, proposal on reversing anti-conversion Act in Karnataka likely to be brought before Congress Legislature Party",
-            "Bihar Assembly ratifies 132nd Constitution Amendment Bill on delimitation and women’s quota"
+            "Bihar Assembly ratifies 132nd Constitution Amendment Bill on delimitation and women’s quota",
+            "Assam, Manipur Assemblies ratify Constitution (132nd Amendment) Bill"
           ]
         },
         {
           "theme": "Indian Economy",
           "paper": "Prelims",
-          "count": 48,
+          "count": 47,
           "highlights": [
-            "Triple threat: On growth and a trifecta of challenges",
             "What are general-purpose bonds, the RBI’s proposed funding route for banks? | Explained",
             "India's cropped area, irrigation, women's land ownership rise in latest agriculture census: Government",
-            "U.S. Fed rate hike: Fed chair says not late in raising rates to fight inflation"
+            "U.S. Fed rate hike: Fed chair says not late in raising rates to fight inflation",
+            "RBI eyes durable liquidity tools as core surplus seen narrowing to ₹2 trillion"
           ]
         },
         {
           "theme": "Science & Technology",
           "paper": "Prelims",
-          "count": 39,
+          "count": 41,
           "highlights": [
             "First pictures from NASA’s Roman Space Telescope reveal the vast beauty of the universe",
             "U.K. PM Burnham and OpenAI’s Altman discuss international AI safeguards",
@@ -65,30 +65,30 @@
         {
           "theme": "Environment & Ecology",
           "paper": "Prelims",
-          "count": 30,
+          "count": 32,
           "highlights": [
-            "COP31 and the unmet promises of climate action",
-            "The changing scents of a warming world",
             "Tantalising hunt: on the Vandalur tiger T37",
-            "Tantalising hunt: on the elusive Vandalur tiger"
+            "Tantalising hunt: on the elusive Vandalur tiger",
+            "Vandalur tiger trail: Day-wise updates as massive search is on to capture the big cat near Chennai",
+            "Seeing COP31 through a metaphor"
           ]
         }
       ],
       "visionIasTopics": [
-        "[Indian Economy] Triple threat: On growth and a trifecta of challenges",
-        "[Telangana Economy & Policies] Telangana issues advisory against Nipah after reported cases in Jagtial district",
-        "[Polity & Governance] Tenth Schedule offers parties 15 days to forgive cross-voting legislators",
-        "[Telangana Economy & Policies] Centre trying to ‘sensitise’ airlines on surging airfares: Civil Aviation Minister Naidu",
-        "[Current Affairs & Essay] Careless handling of LPG cylinders raises safety concerns among consumers in Kozhikode",
-        "[Current Affairs & Essay] ‘India has all the ingredients to become a global Sustainable Aviation Fuel player’: Julie Kitcher"
+        "[Polity & Governance] Madhya Pradesh Assembly ratifies Constitution (132nd Amendment) Bill, 2026",
+        "[Polity & Governance] Bill to regulate use of government premises, proposal on reversing anti-conversion Act in Karnataka likely to be brought before Congress Legislature Party",
+        "[Polity & Governance] Bihar Assembly ratifies 132nd Constitution Amendment Bill on delimitation and women’s quota",
+        "[Polity & Governance] Assam, Manipur Assemblies ratify Constitution (132nd Amendment) Bill",
+        "[Telangana Economy & Policies] 350 under surveillance after two suspected Nipah deaths in Telangana’s Jagtial district",
+        "[Polity & Governance] Delimitation Bill stand may adversely impact AIMIM, ASP prospects in U.P. polls: observers"
       ],
       "shineIndiaTopics": [
-        "[Telangana Economy & Policies] Telangana High Court issues bailable warrants against TSCAB officials",
-        "[Telangana Economy & Policies] Telangana High Court seeks details of stone-crushing units operating in Kokapet",
-        "[Telangana Economy & Policies] KRMB allocates 4.4 TMCft of Nagarjuna Sagar water each to Telangana, Andhra Pradesh",
-        "[Telangana Economy & Policies] Rahul takes on Centre as Revanth praises BJP government for support",
-        "[Telangana Economy & Policies] Revanth Reddy announces Telangana Global Summit dates for June 2027",
-        "[Telangana Economy & Policies] First Play Multisports Academy inaugurated in Sainikpuri, Hyderabad"
+        "[Telangana Economy & Policies] Telangana plans Rs 10,000-crore package to tackle El Nino threat: Uttam Kumar Reddy",
+        "[Telangana Economy & Policies] Rangareddy farmers criticise Telangana government over Global Summit",
+        "[Telangana Economy & Policies] Army, Air Force chiefs meet Revanth Reddy at Telangana Global Summit",
+        "[Telangana Economy & Policies] Hemant Soren, Bhatti Vikramarka allegedly stopped from receiving Rajnath Singh",
+        "[Telangana Economy & Policies] BRS leaders condemn arrest of former Telangana Digital Media Director Konatham Dileep",
+        "[Telangana Economy & Policies] Singareni Thermal Power Plant accident kills worker, injures two in Telangana"
       ]
     }
   ]
