@@ -1,49 +1,137 @@
 {
-  "updatedAt": "2026-12-31T12:36:48.685188+05:30",
+  "updatedAt": "2027-01-01T12:59:35.484832+05:30",
   "months": [
     {
-      "monthKey": "2026-12",
-      "label": "December 2026",
-      "nationalCount": 368,
-      "telanganaCount": 232,
+      "monthKey": "2027-01",
+      "label": "January 2027",
+      "nationalCount": 26,
+      "telanganaCount": 10,
       "topThemes": [
-        {
-          "theme": "Telangana Economy & Policies",
-          "paper": "Prelims",
-          "count": 224,
-          "highlights": [
-            "Telangana plans Rs 10,000-crore package to tackle El Nino threat: Uttam Kumar Reddy",
-            "Rangareddy farmers criticise Telangana government over Global Summit",
-            "350 under surveillance after two suspected Nipah deaths in Telangana’s Jagtial district",
-            "Army, Air Force chiefs meet Revanth Reddy at Telangana Global Summit"
-          ]
-        },
         {
           "theme": "Current Affairs & Essay",
           "paper": "Prelims",
-          "count": 192,
+          "count": 12,
           "highlights": [
-            "प्रधानमंत्री श्री नरेन्द्र मोदी ने द इंडिया बिएनाले’ 26 का उद्घाटन किया",
-            "श्रम एवं रोजगार मंत्रालय ने लगभग 50 करोड़ नागरिकों को गरीबी से बाहर निकालने की भारत की ऐतिहासिक उपलब्धि का उत्सव मनाया",
-            "विधि कार्य विभाग ने सरकारी मुकदमों के कुशल एवं प्रभावी प्रबंधन विषय पर सम्मेलन आयोजित किया",
-            "नई दिल्ली में ‘द इंडिया बिएनाले-26’ के उद्घाटन के अवसर पर प्रधानमंत्री के संबोधन का मूल पाठ"
+            "Caught in drought: On Tamil Nadu’s declaration of Statewide drought",
+            "A test of transparency: on the Delimitation Commission",
+            "Inadequate signals: on industrial production data for November 2026",
+            "Praja Seve event in Tikota in Vijayapura on February 2"
           ]
         },
         {
-          "theme": "Polity & Governance",
+          "theme": "Telangana Economy & Policies",
           "paper": "Prelims",
-          "count": 60,
+          "count": 8,
           "highlights": [
-            "Madhya Pradesh Assembly ratifies Constitution (132nd Amendment) Bill, 2026",
-            "Bill to regulate use of government premises, proposal on reversing anti-conversion Act in Karnataka likely to be brought before Congress Legislature Party",
-            "Bihar Assembly ratifies 132nd Constitution Amendment Bill on delimitation and women’s quota",
-            "Assam, Manipur Assemblies ratify Constitution (132nd Amendment) Bill"
+            "Aspirants disappointed over delay in gram panchayat co-opted member polls in Telangana",
+            "Telangana prepares for delimitation, five MPs and MLAs to assist panel",
+            "Telangana records 197 deceased organ donors, retrieves 723 organs and tissues in 2026",
+            "Big decisions ahead in 2027 for Hyderabad Metro Rail expansion"
+          ]
+        },
+        {
+          "theme": "Science & Technology",
+          "paper": "Prelims",
+          "count": 5,
+          "highlights": [
+            "The new math behind RBI panel’s 2029 post-quantum deadline",
+            "In 2026, India’s space economy fell out of step with the space programme",
+            "How China’s voyage to Jupiter’s moon will push deep-space engineering to its edge",
+            "ISRO plans 14 launches in 2027: Minister Jitendra Singh"
           ]
         },
         {
           "theme": "Indian Economy",
           "paper": "Prelims",
-          "count": 47,
+          "count": 4,
+          "highlights": [
+            "Coming of age: on the three GST amendment Bills",
+            "RBI report shows that payment frauds jumped nearly 30% to ₹5,022 crore in 2026",
+            "Oil and gas navigated ‘dire Straits’ in 2026 as import costs surge 48%",
+            "New RBI rules from January 1: Key changes for bank customers and borrowers"
+          ]
+        },
+        {
+          "theme": "Environment & Ecology",
+          "paper": "Prelims",
+          "count": 3,
+          "highlights": [
+            "Taken by storm: On Jammu and Kashmir and climate change",
+            "Madhya Pradesh records highest number of tiger deaths in 2026 at 65; Maharashtra, Tamil Nadu follow",
+            "Govt. expenditure on solar energy development rises while wind and hydro spends fall"
+          ]
+        },
+        {
+          "theme": "Polity & Governance",
+          "paper": "Prelims",
+          "count": 3,
+          "highlights": [
+            "State governments’ have primary responsibility for reporting illegal mining, enforcement: Parliament Committee",
+            "Chill and fog: On the winter session of Parliament",
+            "Tapabrata Chakraborty appointed Chief Justice of Telangana High Court"
+          ]
+        }
+      ],
+      "visionIasTopics": [
+        "[Science & Technology] The new math behind RBI panel’s 2029 post-quantum deadline",
+        "[Environment & Ecology] Taken by storm: On Jammu and Kashmir and climate change",
+        "[Science & Technology] In 2026, India’s space economy fell out of step with the space programme",
+        "[Science & Technology] How China’s voyage to Jupiter’s moon will push deep-space engineering to its edge",
+        "[Indian Economy] Coming of age: on the three GST amendment Bills",
+        "[Polity & Governance] State governments’ have primary responsibility for reporting illegal mining, enforcement: Parliament Committee"
+      ],
+      "shineIndiaTopics": [
+        "[Polity & Governance] Tapabrata Chakraborty appointed Chief Justice of Telangana High Court",
+        "[Telangana Economy & Policies] Aspirants disappointed over delay in gram panchayat co-opted member polls in Telangana",
+        "[Telangana Economy & Policies] Telangana prepares for delimitation, five MPs and MLAs to assist panel",
+        "[Telangana Economy & Policies] Telangana records 197 deceased organ donors, retrieves 723 organs and tissues in 2026",
+        "[Telangana History & Culture] NIUM, HYDRAA sign deal to protect heritage water structures",
+        "[Telangana Economy & Policies] Big decisions ahead in 2027 for Hyderabad Metro Rail expansion"
+      ]
+    },
+    {
+      "monthKey": "2026-12",
+      "label": "December 2026",
+      "nationalCount": 344,
+      "telanganaCount": 220,
+      "topThemes": [
+        {
+          "theme": "Telangana Economy & Policies",
+          "paper": "Prelims",
+          "count": 211,
+          "highlights": [
+            "All cost and no living in Telangana",
+            "Four Nipah deaths confirmed in Telangana, surveillance stepped up",
+            "Seven mines auctioned on first day of Round 16 of Commercial Coal Mine auctions",
+            "Revanth Reddy credits NTR, YSR and KCR for policies driving Hyderabad’s growth"
+          ]
+        },
+        {
+          "theme": "Current Affairs & Essay",
+          "paper": "Prelims",
+          "count": 187,
+          "highlights": [
+            "Seizing the opportunity: on India’s trade deals",
+            "When a black panther was shot dead by police in Chennai",
+            "भारत और यूनाइटेड किंगडम को अपने ऐतिहासिक संबंधों को नई गति देने के लिए संसदीय सहयोग को और गहरा करना चाहिए: लोक सभा अध्यक्ष",
+            "आर्थिक चुनौतियों को पीछे छोड़ शिक्षा से सशक्तिकरण की राह"
+          ]
+        },
+        {
+          "theme": "Polity & Governance",
+          "paper": "Prelims",
+          "count": 53,
+          "highlights": [
+            "Two Bills pertaining to innovation authority and AI university passed in Karnataka Legislative Council",
+            "Rahul Gandhi meets Youth Congress protestors who targeted Opposition MPs for supporting Delimitation Bill",
+            "Actor Imran Khan should be directed to ‘leave India’, apology not enough: BJP leader",
+            "KCR predicts BRS sweep in next Assembly, Lok Sabha elections"
+          ]
+        },
+        {
+          "theme": "Indian Economy",
+          "paper": "Prelims",
+          "count": 45,
           "highlights": [
             "What are general-purpose bonds, the RBI’s proposed funding route for banks? | Explained",
             "India's cropped area, irrigation, women's land ownership rise in latest agriculture census: Government",
@@ -54,41 +142,41 @@
         {
           "theme": "Science & Technology",
           "paper": "Prelims",
-          "count": 41,
+          "count": 36,
           "highlights": [
-            "First pictures from NASA’s Roman Space Telescope reveal the vast beauty of the universe",
             "U.K. PM Burnham and OpenAI’s Altman discuss international AI safeguards",
             "Lava launches Bold N4 5G with Vayu AI and Bold N4 Pro in India",
-            "India, Czech Republic elevate ties to strategic partnership, set five-year goal to triple bilateral trade"
+            "India, Czech Republic elevate ties to strategic partnership, set five-year goal to triple bilateral trade",
+            "Decoding the kitchen with data: How an IIIT-Delhi scientist is teaching AI to decode Indian flavours and invent healthier recipes"
           ]
         },
         {
           "theme": "Environment & Ecology",
           "paper": "Prelims",
-          "count": 32,
+          "count": 28,
           "highlights": [
-            "Tantalising hunt: on the Vandalur tiger T37",
             "Tantalising hunt: on the elusive Vandalur tiger",
             "Vandalur tiger trail: Day-wise updates as massive search is on to capture the big cat near Chennai",
-            "Seeing COP31 through a metaphor"
+            "Seeing COP31 through a metaphor",
+            "This tiger eats dosa: How Chennai marketeers are banking on Vandalur’s GFD-22"
           ]
         }
       ],
       "visionIasTopics": [
-        "[Polity & Governance] Madhya Pradesh Assembly ratifies Constitution (132nd Amendment) Bill, 2026",
-        "[Polity & Governance] Bill to regulate use of government premises, proposal on reversing anti-conversion Act in Karnataka likely to be brought before Congress Legislature Party",
-        "[Polity & Governance] Bihar Assembly ratifies 132nd Constitution Amendment Bill on delimitation and women’s quota",
-        "[Polity & Governance] Assam, Manipur Assemblies ratify Constitution (132nd Amendment) Bill",
-        "[Telangana Economy & Policies] 350 under surveillance after two suspected Nipah deaths in Telangana’s Jagtial district",
-        "[Polity & Governance] Delimitation Bill stand may adversely impact AIMIM, ASP prospects in U.P. polls: observers"
+        "[Current Affairs & Essay] Seizing the opportunity: on India’s trade deals",
+        "[Polity & Governance] Two Bills pertaining to innovation authority and AI university passed in Karnataka Legislative Council",
+        "[Telangana Economy & Policies] All cost and no living in Telangana",
+        "[Telangana Economy & Policies] Four Nipah deaths confirmed in Telangana, surveillance stepped up",
+        "[Polity & Governance] Rahul Gandhi meets Youth Congress protestors who targeted Opposition MPs for supporting Delimitation Bill",
+        "[Polity & Governance] Actor Imran Khan should be directed to ‘leave India’, apology not enough: BJP leader"
       ],
       "shineIndiaTopics": [
-        "[Telangana Economy & Policies] Telangana plans Rs 10,000-crore package to tackle El Nino threat: Uttam Kumar Reddy",
-        "[Telangana Economy & Policies] Rangareddy farmers criticise Telangana government over Global Summit",
-        "[Telangana Economy & Policies] Army, Air Force chiefs meet Revanth Reddy at Telangana Global Summit",
-        "[Telangana Economy & Policies] Hemant Soren, Bhatti Vikramarka allegedly stopped from receiving Rajnath Singh",
-        "[Telangana Economy & Policies] BRS leaders condemn arrest of former Telangana Digital Media Director Konatham Dileep",
-        "[Telangana Economy & Policies] Singareni Thermal Power Plant accident kills worker, injures two in Telangana"
+        "[Telangana Economy & Policies] Revanth Reddy credits NTR, YSR and KCR for policies driving Hyderabad’s growth",
+        "[Polity & Governance] KCR predicts BRS sweep in next Assembly, Lok Sabha elections",
+        "[Telangana Economy & Policies] Telangana govt orders tighter Nipah surveillance, quarantine of primary contacts",
+        "[Telangana Economy & Policies] Telangana on high alert as CM reviews Nipah preparedness",
+        "[Telangana Economy & Policies] Nipah situation in Telangana under control: NJORT",
+        "[Telangana Economy & Policies] Telangana: Nipah death toll rises to five; one patient under treatment"
       ]
     }
   ]
