@@ -1,254 +1,4 @@
 {
-  "9646f4fd6ce6": {
-    "id": "9646f4fd6ce6",
-    "monthKey": "2026-12",
-    "title": "Seizing the opportunity: on India’s trade deals",
-    "source": "The Hindu (Editorial)",
-    "editionType": "editorial",
-    "subject": "Current Affairs & Essay",
-    "paper": "Prelims",
-    "date": "2026-12-09"
-  },
-  "5ad85682e4ec": {
-    "id": "5ad85682e4ec",
-    "monthKey": "2026-12",
-    "title": "Two Bills pertaining to innovation authority and AI university passed in Karnataka Legislative Council",
-    "source": "The Hindu (National)",
-    "editionType": "national",
-    "subject": "Polity & Governance",
-    "paper": "Prelims",
-    "date": "2026-12-09"
-  },
-  "84cd15ec606c": {
-    "id": "84cd15ec606c",
-    "monthKey": "2026-12",
-    "title": "All cost and no living in Telangana",
-    "source": "The Hindu (National)",
-    "editionType": "national",
-    "subject": "Telangana Economy & Policies",
-    "paper": "Prelims",
-    "date": "2026-12-09"
-  },
-  "2f9cfd6f020d": {
-    "id": "2f9cfd6f020d",
-    "monthKey": "2026-12",
-    "title": "Four Nipah deaths confirmed in Telangana, surveillance stepped up",
-    "source": "The Hindu (National)",
-    "editionType": "national",
-    "subject": "Telangana Economy & Policies",
-    "paper": "Prelims",
-    "date": "2026-12-09"
-  },
-  "782e0326c0be": {
-    "id": "782e0326c0be",
-    "monthKey": "2026-12",
-    "title": "Rahul Gandhi meets Youth Congress protestors who targeted Opposition MPs for supporting Delimitation Bill",
-    "source": "The Hindu (National)",
-    "editionType": "national",
-    "subject": "Polity & Governance",
-    "paper": "Prelims",
-    "date": "2026-12-09"
-  },
-  "35b289ffc986": {
-    "id": "35b289ffc986",
-    "monthKey": "2026-12",
-    "title": "Actor Imran Khan should be directed to ‘leave India’, apology not enough: BJP leader",
-    "source": "The Hindu (National)",
-    "editionType": "national",
-    "subject": "Polity & Governance",
-    "paper": "Prelims",
-    "date": "2026-12-09"
-  },
-  "2a830ff47a7a": {
-    "id": "2a830ff47a7a",
-    "monthKey": "2026-12",
-    "title": "When a black panther was shot dead by police in Chennai",
-    "source": "The Hindu (National)",
-    "editionType": "national",
-    "subject": "Current Affairs & Essay",
-    "paper": "Prelims",
-    "date": "2026-12-09"
-  },
-  "477ef8181f45": {
-    "id": "477ef8181f45",
-    "monthKey": "2026-12",
-    "title": "What are general-purpose bonds, the RBI’s proposed funding route for banks? | Explained",
-    "source": "The Hindu (Economy)",
-    "editionType": "economy",
-    "subject": "Indian Economy",
-    "paper": "Prelims",
-    "date": "2026-12-09"
-  },
-  "f7a0d2682a97": {
-    "id": "f7a0d2682a97",
-    "monthKey": "2026-12",
-    "title": "Seven mines auctioned on first day of Round 16 of Commercial Coal Mine auctions",
-    "source": "The Hindu (Economy)",
-    "editionType": "economy",
-    "subject": "Telangana Economy & Policies",
-    "paper": "Prelims",
-    "date": "2026-12-09"
-  },
-  "f46f80bd48a8": {
-    "id": "f46f80bd48a8",
-    "monthKey": "2026-12",
-    "title": "U.K. PM Burnham and OpenAI’s Altman discuss international AI safeguards",
-    "source": "The Hindu (Tech)",
-    "editionType": "scitech",
-    "subject": "Science & Technology",
-    "paper": "Prelims",
-    "date": "2026-12-09"
-  },
-  "aa041cd13708": {
-    "id": "aa041cd13708",
-    "monthKey": "2026-12",
-    "title": "भारत और यूनाइटेड किंगडम को अपने ऐतिहासिक संबंधों को नई गति देने के लिए संसदीय सहयोग को और गहरा करना चाहिए: लोक सभा अध्यक्ष",
-    "source": "PIB India",
-    "editionType": "official",
-    "subject": "Current Affairs & Essay",
-    "paper": "Prelims",
-    "date": "2026-12-09"
-  },
-  "44284cf2d767": {
-    "id": "44284cf2d767",
-    "monthKey": "2026-12",
-    "title": "आर्थिक चुनौतियों को पीछे छोड़ शिक्षा से सशक्तिकरण की राह",
-    "source": "PIB India",
-    "editionType": "official",
-    "subject": "Current Affairs & Essay",
-    "paper": "Prelims",
-    "date": "2026-12-09"
-  },
-  "24c9ba8f4a0a": {
-    "id": "24c9ba8f4a0a",
-    "monthKey": "2026-12",
-    "title": "ग्रामीण विकास मंत्रालय द्वारा नई दिल्ली के सुंदर नर्सरी में आयोजित सरस शक्ति फूड फेस्टिवल 2026 का समापन",
-    "source": "PIB India",
-    "editionType": "official",
-    "subject": "Current Affairs & Essay",
-    "paper": "Prelims",
-    "date": "2026-12-09"
-  },
-  "853777c9ef86": {
-    "id": "853777c9ef86",
-    "monthKey": "2026-12",
-    "title": "केंद्रीय मंत्री श्री सी. आर. पाटील ने अबू धाबी में आयोजित संयुक्त राष्ट्र जल सम्मेलन, 2026 में भारतीय प्रतिनिधिमंडल का नेतृत्व किया; जल संरक्षण और प्रबंधन में भारत की परिवर्तनकारी यात्रा का उल्लेख किया",
-    "source": "PIB India",
-    "editionType": "official",
-    "subject": "Current Affairs & Essay",
-    "paper": "Prelims",
-    "date": "2026-12-09"
-  },
-  "91dcbb232e4b": {
-    "id": "91dcbb232e4b",
-    "monthKey": "2026-12",
-    "title": "Revanth Reddy credits NTR, YSR and KCR for policies driving Hyderabad’s growth",
-    "source": "Telangana Today (State)",
-    "editionType": "telangana",
-    "subject": "Telangana Economy & Policies",
-    "paper": "Prelims",
-    "date": "2026-12-10"
-  },
-  "0f1d33959e6e": {
-    "id": "0f1d33959e6e",
-    "monthKey": "2026-12",
-    "title": "KCR predicts BRS sweep in next Assembly, Lok Sabha elections",
-    "source": "Telangana Today (State)",
-    "editionType": "telangana",
-    "subject": "Polity & Governance",
-    "paper": "Prelims",
-    "date": "2026-12-10"
-  },
-  "623583a535d3": {
-    "id": "623583a535d3",
-    "monthKey": "2026-12",
-    "title": "Telangana govt orders tighter Nipah surveillance, quarantine of primary contacts",
-    "source": "Telangana Today (State)",
-    "editionType": "telangana",
-    "subject": "Telangana Economy & Policies",
-    "paper": "Prelims",
-    "date": "2026-12-10"
-  },
-  "dd7585eb9c0b": {
-    "id": "dd7585eb9c0b",
-    "monthKey": "2026-12",
-    "title": "Telangana on high alert as CM reviews Nipah preparedness",
-    "source": "The Hindu (Telangana)",
-    "editionType": "telangana",
-    "subject": "Telangana Economy & Policies",
-    "paper": "Prelims",
-    "date": "2026-12-10"
-  },
-  "ae9f492fce11": {
-    "id": "ae9f492fce11",
-    "monthKey": "2026-12",
-    "title": "Nipah situation in Telangana under control: NJORT",
-    "source": "Telangana Today (State)",
-    "editionType": "telangana",
-    "subject": "Telangana Economy & Policies",
-    "paper": "Prelims",
-    "date": "2026-12-10"
-  },
-  "ccac6b627c1d": {
-    "id": "ccac6b627c1d",
-    "monthKey": "2026-12",
-    "title": "Telangana: Nipah death toll rises to five; one patient under treatment",
-    "source": "Telangana Today (State)",
-    "editionType": "telangana",
-    "subject": "Telangana Economy & Policies",
-    "paper": "Prelims",
-    "date": "2026-12-10"
-  },
-  "cbb1dc73fce2": {
-    "id": "cbb1dc73fce2",
-    "monthKey": "2026-12",
-    "title": "BRS activists celebrate ‘Deeksha Vijaya Divas’, hail KCR hunger strike",
-    "source": "Telangana Today (State)",
-    "editionType": "telangana",
-    "subject": "Telangana Economy & Policies",
-    "paper": "Prelims",
-    "date": "2026-12-10"
-  },
-  "de518ba7dc8f": {
-    "id": "de518ba7dc8f",
-    "monthKey": "2026-12",
-    "title": "Bars asked to pay ‘kickbacks’ for scrapping privilege fee",
-    "source": "Telangana Today (State)",
-    "editionType": "telangana",
-    "subject": "Telangana Economy & Policies",
-    "paper": "Prelims",
-    "date": "2026-12-10"
-  },
-  "6bd3baf22dc9": {
-    "id": "6bd3baf22dc9",
-    "monthKey": "2026-12",
-    "title": "Telangana’s Nipah death toll rises to four",
-    "source": "Telangana Today (State)",
-    "editionType": "telangana",
-    "subject": "Telangana Economy & Policies",
-    "paper": "Prelims",
-    "date": "2026-12-10"
-  },
-  "06bdd7a195bc": {
-    "id": "06bdd7a195bc",
-    "monthKey": "2026-12",
-    "title": "DPS Nacharam student wins gold at Telangana shooting championship",
-    "source": "Telangana Today (Hyderabad)",
-    "editionType": "telangana",
-    "subject": "Telangana Economy & Policies",
-    "paper": "Prelims",
-    "date": "2026-12-10"
-  },
-  "bd12a7bd8261": {
-    "id": "bd12a7bd8261",
-    "monthKey": "2026-12",
-    "title": "Stop the spread: on the Nipah cases in Telangana",
-    "source": "The Hindu (Editorial)",
-    "editionType": "editorial",
-    "subject": "Telangana Economy & Policies",
-    "paper": "Prelims",
-    "date": "2026-12-15"
-  },
   "888d376381db": {
     "id": "888d376381db",
     "monthKey": "2026-12",
@@ -1351,23 +1101,23 @@
   },
   "306b8ae54096": {
     "id": "306b8ae54096",
-    "monthKey": "2026-12",
+    "monthKey": "2027-01",
     "title": "RBI hikes repo rate by 50 bps to 6% in fight against inflation",
     "source": "Indian Express (Economy)",
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2026-12-29"
+    "date": "2027-01-02"
   },
   "852cc790af65": {
     "id": "852cc790af65",
-    "monthKey": "2026-12",
+    "monthKey": "2027-01",
     "title": "RBI not worried about gold loan stress, monitoring specific cases: Governor Sanjay Malhotra",
     "source": "Indian Express (Economy)",
     "editionType": "economy",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2026-12-14"
+    "date": "2027-01-02"
   },
   "9d22c82b2bd6": {
     "id": "9d22c82b2bd6",
@@ -3171,13 +2921,13 @@
   },
   "ce5842c52db5": {
     "id": "ce5842c52db5",
-    "monthKey": "2026-12",
+    "monthKey": "2027-01",
     "title": "First usable electricity from nuclear energy",
     "source": "The Hindu (Sci-Tech)",
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2026-12-22"
+    "date": "2027-01-02"
   },
   "97bd248f1c41": {
     "id": "97bd248f1c41",
@@ -5077,7 +4827,7 @@
     "editionType": "editorial",
     "subject": "Environment & Ecology",
     "paper": "Prelims",
-    "date": "2027-01-01"
+    "date": "2027-01-02"
   },
   "b3fa274e5dfc": {
     "id": "b3fa274e5dfc",
@@ -5187,7 +4937,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2027-01-01"
+    "date": "2027-01-02"
   },
   "ee6f0db15e86": {
     "id": "ee6f0db15e86",
@@ -5197,7 +4947,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2027-01-01"
+    "date": "2027-01-02"
   },
   "52df144551f7": {
     "id": "52df144551f7",
@@ -5377,7 +5127,7 @@
     "editionType": "editorial",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2027-01-01"
+    "date": "2027-01-02"
   },
   "aabc76d5dee8": {
     "id": "aabc76d5dee8",
@@ -5657,7 +5407,7 @@
     "editionType": "editorial",
     "subject": "Polity & Governance",
     "paper": "Prelims",
-    "date": "2027-01-01"
+    "date": "2027-01-02"
   },
   "38f75a20c9f0": {
     "id": "38f75a20c9f0",
@@ -5747,7 +5497,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2027-01-01"
+    "date": "2027-01-02"
   },
   "d54ed189af11": {
     "id": "d54ed189af11",
@@ -5937,7 +5687,7 @@
     "editionType": "economy",
     "subject": "Indian Economy",
     "paper": "Prelims",
-    "date": "2027-01-01"
+    "date": "2027-01-02"
   },
   "5ae4f38f79b6": {
     "id": "5ae4f38f79b6",
@@ -5957,7 +5707,7 @@
     "editionType": "scitech",
     "subject": "Science & Technology",
     "paper": "Prelims",
-    "date": "2027-01-01"
+    "date": "2027-01-02"
   },
   "17c400604c6c": {
     "id": "17c400604c6c",
@@ -5998,5 +5748,255 @@
     "subject": "Current Affairs & Essay",
     "paper": "Prelims",
     "date": "2027-01-01"
+  },
+  "e3971dbd73ec": {
+    "id": "e3971dbd73ec",
+    "monthKey": "2027-01",
+    "title": "Revanth Reddy’s meeting with Governor fuels speculation over Telangana Cabinet expansion",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Polity & Governance",
+    "paper": "Prelims",
+    "date": "2027-01-02"
+  },
+  "c302e62ede40": {
+    "id": "c302e62ede40",
+    "monthKey": "2027-01",
+    "title": "Telangana High Court sets norms for AI usage in administration",
+    "source": "The Hindu (Telangana)",
+    "editionType": "telangana",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2027-01-02"
+  },
+  "f0b4ef37347f": {
+    "id": "f0b4ef37347f",
+    "monthKey": "2027-01",
+    "title": "Telangana honours 14 Fire Services personnel with State awards",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2027-01-02"
+  },
+  "3ee5fa944dee": {
+    "id": "3ee5fa944dee",
+    "monthKey": "2027-01",
+    "title": "Hyderabad police book case over deepfake video of Asaduddin Owaisi",
+    "source": "Telangana Today (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2027-01-02"
+  },
+  "5d8f074fa168": {
+    "id": "5d8f074fa168",
+    "monthKey": "2027-01",
+    "title": "Hyderabad’s favourite hangout spots: 5 places to spend a day outdoors",
+    "source": "The Hindu (Hyderabad)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2027-01-02"
+  },
+  "685d6a4ad429": {
+    "id": "685d6a4ad429",
+    "monthKey": "2027-01",
+    "title": "GHMC, HMWS&SB get new heads as Telangana Govt transfers 30 IAS officers",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2027-01-02"
+  },
+  "45726a72e137": {
+    "id": "45726a72e137",
+    "monthKey": "2027-01",
+    "title": "Hyderabad’s famous annual ‘Numaish’ begins with fanfare",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2027-01-02"
+  },
+  "ebe2798a1b22": {
+    "id": "ebe2798a1b22",
+    "monthKey": "2027-01",
+    "title": "Eight test positive for drugs in New Year eve checks across Hyderabad",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2027-01-02"
+  },
+  "b00414edbd67": {
+    "id": "b00414edbd67",
+    "monthKey": "2027-01",
+    "title": "Telangana DGP asks officers to prioritise law and order in 2027",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2027-01-02"
+  },
+  "c8bea61f4080": {
+    "id": "c8bea61f4080",
+    "monthKey": "2027-01",
+    "title": "Singareni’s Srirampur Area achieves 92 pc of December coal production target",
+    "source": "Telangana Today (State)",
+    "editionType": "telangana",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2027-01-02"
+  },
+  "4ca1a3a37a43": {
+    "id": "4ca1a3a37a43",
+    "monthKey": "2027-01",
+    "title": "The 2027 economic calendar: Budget, China to RBI — 12 dates to watch out for",
+    "source": "Indian Express (Explained)",
+    "editionType": "editorial",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2027-01-02"
+  },
+  "e74e9c16c663": {
+    "id": "e74e9c16c663",
+    "monthKey": "2027-01",
+    "title": "Tech outlook for 2027: As AI agents go mainstream, you’ll need to prove you are human",
+    "source": "Indian Express (Explained)",
+    "editionType": "editorial",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2027-01-02"
+  },
+  "7fe0734c8fa5": {
+    "id": "7fe0734c8fa5",
+    "monthKey": "2027-01",
+    "title": "GDP back series: How, and why, growth data going back to 1950 was revised",
+    "source": "Indian Express (Explained)",
+    "editionType": "editorial",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2027-01-02"
+  },
+  "ae2f801e4af1": {
+    "id": "ae2f801e4af1",
+    "monthKey": "2027-01",
+    "title": "Telangana IAS transfers Jan 2027 | Major reshuffle; RV Karnan is new MD of Hyderabad Water Board",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Telangana Economy & Policies",
+    "paper": "Prelims",
+    "date": "2027-01-02"
+  },
+  "45313edea50f": {
+    "id": "45313edea50f",
+    "monthKey": "2027-01",
+    "title": "Air India, AI Express, IndiGo international flights face disruptions due to West Asia situation",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Science & Technology",
+    "paper": "Prelims",
+    "date": "2027-01-02"
+  },
+  "5bf0d54927ce": {
+    "id": "5bf0d54927ce",
+    "monthKey": "2027-01",
+    "title": "India's trade deals mean markets abroad, jobs at home: PM Modi",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2027-01-02"
+  },
+  "0c9af71c82d6": {
+    "id": "0c9af71c82d6",
+    "monthKey": "2027-01",
+    "title": "I.K. Amitha: The forgotten pioneer of the watch industry from Karnataka",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2027-01-02"
+  },
+  "af399cac360b": {
+    "id": "af399cac360b",
+    "monthKey": "2027-01",
+    "title": "DVAC books six prison officials for alleged ₹8.8-lakh embezzlement at Puzhal prison",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2027-01-02"
+  },
+  "0ac2a58d1f66": {
+    "id": "0ac2a58d1f66",
+    "monthKey": "2027-01",
+    "title": "No third front or new party; will remain aligned with Congress ideology: Rohit Pawar",
+    "source": "The Hindu (National)",
+    "editionType": "national",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2027-01-02"
+  },
+  "0c3a56e6e6d7": {
+    "id": "0c3a56e6e6d7",
+    "monthKey": "2027-01",
+    "title": "GDP growth beats RBI forecast again but interest rate hike looms on Friday",
+    "source": "Indian Express (Economy)",
+    "editionType": "economy",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2027-01-02"
+  },
+  "65af88a24ce5": {
+    "id": "65af88a24ce5",
+    "monthKey": "2027-01",
+    "title": "Gross GST collections grew 24% to ₹2.16 lakh crore in December",
+    "source": "The Hindu (Economy)",
+    "editionType": "economy",
+    "subject": "Indian Economy",
+    "paper": "Prelims",
+    "date": "2027-01-02"
+  },
+  "d3ca4ef6505d": {
+    "id": "d3ca4ef6505d",
+    "monthKey": "2027-01",
+    "title": "राष्ट्रीय शक्ति का नया आधार",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2027-01-02"
+  },
+  "bc4578dd4138": {
+    "id": "bc4578dd4138",
+    "monthKey": "2027-01",
+    "title": "विश्व गिरमिटिया गेम्स 2027",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2027-01-02"
+  },
+  "a728965a4cdd": {
+    "id": "a728965a4cdd",
+    "monthKey": "2027-01",
+    "title": "प्रधानमंत्री ने मन्नथु पद्मनाभन जी की जयंती पर उनका स्मरण किया",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2027-01-02"
+  },
+  "e8c54e3a60c9": {
+    "id": "e8c54e3a60c9",
+    "monthKey": "2027-01",
+    "title": "प्रधानमंत्री ने गुजरात के प्रख्यात उद्योगपति श्री अनिलभाई बकेरी के निधन पर शोक व्यक्त किया",
+    "source": "PIB India",
+    "editionType": "official",
+    "subject": "Current Affairs & Essay",
+    "paper": "Prelims",
+    "date": "2027-01-02"
   }
 }

@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2027-01-01T12:59:35.484832+05:30",
+  "updatedAt": "2027-01-02T12:27:52.675762+05:30",
   "months": [
     {
       "monthKey": "2027-01",
       "label": "January 2027",
-      "nationalCount": 26,
-      "telanganaCount": 10,
+      "nationalCount": 44,
+      "telanganaCount": 20,
       "topThemes": [
         {
           "theme": "Current Affairs & Essay",
           "paper": "Prelims",
-          "count": 12,
+          "count": 20,
           "highlights": [
             "Caught in drought: On Tamil Nadu’s declaration of Statewide drought",
             "A test of transparency: on the Delimitation Commission",
@@ -21,7 +21,7 @@
         {
           "theme": "Telangana Economy & Policies",
           "paper": "Prelims",
-          "count": 8,
+          "count": 17,
           "highlights": [
             "Aspirants disappointed over delay in gram panchayat co-opted member polls in Telangana",
             "Telangana prepares for delimitation, five MPs and MLAs to assist panel",
@@ -30,25 +30,36 @@
           ]
         },
         {
-          "theme": "Science & Technology",
+          "theme": "Indian Economy",
           "paper": "Prelims",
-          "count": 5,
+          "count": 9,
           "highlights": [
-            "The new math behind RBI panel’s 2029 post-quantum deadline",
-            "In 2026, India’s space economy fell out of step with the space programme",
-            "How China’s voyage to Jupiter’s moon will push deep-space engineering to its edge",
-            "ISRO plans 14 launches in 2027: Minister Jitendra Singh"
+            "RBI hikes repo rate by 50 bps to 6% in fight against inflation",
+            "Coming of age: on the three GST amendment Bills",
+            "RBI report shows that payment frauds jumped nearly 30% to ₹5,022 crore in 2026",
+            "Oil and gas navigated ‘dire Straits’ in 2026 as import costs surge 48%"
           ]
         },
         {
-          "theme": "Indian Economy",
+          "theme": "Science & Technology",
           "paper": "Prelims",
-          "count": 4,
+          "count": 9,
           "highlights": [
-            "Coming of age: on the three GST amendment Bills",
-            "RBI report shows that payment frauds jumped nearly 30% to ₹5,022 crore in 2026",
-            "Oil and gas navigated ‘dire Straits’ in 2026 as import costs surge 48%",
-            "New RBI rules from January 1: Key changes for bank customers and borrowers"
+            "The new math behind RBI panel’s 2029 post-quantum deadline",
+            "First usable electricity from nuclear energy",
+            "In 2026, India’s space economy fell out of step with the space programme",
+            "How China’s voyage to Jupiter’s moon will push deep-space engineering to its edge"
+          ]
+        },
+        {
+          "theme": "Polity & Governance",
+          "paper": "Prelims",
+          "count": 5,
+          "highlights": [
+            "RBI not worried about gold loan stress, monitoring specific cases: Governor Sanjay Malhotra",
+            "State governments’ have primary responsibility for reporting illegal mining, enforcement: Parliament Committee",
+            "Chill and fog: On the winter session of Parliament",
+            "Tapabrata Chakraborty appointed Chief Justice of Telangana High Court"
           ]
         },
         {
@@ -60,25 +71,15 @@
             "Madhya Pradesh records highest number of tiger deaths in 2026 at 65; Maharashtra, Tamil Nadu follow",
             "Govt. expenditure on solar energy development rises while wind and hydro spends fall"
           ]
-        },
-        {
-          "theme": "Polity & Governance",
-          "paper": "Prelims",
-          "count": 3,
-          "highlights": [
-            "State governments’ have primary responsibility for reporting illegal mining, enforcement: Parliament Committee",
-            "Chill and fog: On the winter session of Parliament",
-            "Tapabrata Chakraborty appointed Chief Justice of Telangana High Court"
-          ]
         }
       ],
       "visionIasTopics": [
+        "[Indian Economy] RBI hikes repo rate by 50 bps to 6% in fight against inflation",
+        "[Polity & Governance] RBI not worried about gold loan stress, monitoring specific cases: Governor Sanjay Malhotra",
         "[Science & Technology] The new math behind RBI panel’s 2029 post-quantum deadline",
+        "[Science & Technology] First usable electricity from nuclear energy",
         "[Environment & Ecology] Taken by storm: On Jammu and Kashmir and climate change",
-        "[Science & Technology] In 2026, India’s space economy fell out of step with the space programme",
-        "[Science & Technology] How China’s voyage to Jupiter’s moon will push deep-space engineering to its edge",
-        "[Indian Economy] Coming of age: on the three GST amendment Bills",
-        "[Polity & Governance] State governments’ have primary responsibility for reporting illegal mining, enforcement: Parliament Committee"
+        "[Science & Technology] In 2026, India’s space economy fell out of step with the space programme"
       ],
       "shineIndiaTopics": [
         "[Polity & Governance] Tapabrata Chakraborty appointed Chief Justice of Telangana High Court",
@@ -92,62 +93,62 @@
     {
       "monthKey": "2026-12",
       "label": "December 2026",
-      "nationalCount": 344,
-      "telanganaCount": 220,
+      "nationalCount": 326,
+      "telanganaCount": 210,
       "topThemes": [
         {
           "theme": "Telangana Economy & Policies",
           "paper": "Prelims",
-          "count": 211,
+          "count": 198,
           "highlights": [
-            "All cost and no living in Telangana",
-            "Four Nipah deaths confirmed in Telangana, surveillance stepped up",
-            "Seven mines auctioned on first day of Round 16 of Commercial Coal Mine auctions",
-            "Revanth Reddy credits NTR, YSR and KCR for policies driving Hyderabad’s growth"
+            "Courts not a playground for political battles: Supreme Court",
+            "Telangana set for Khelo India Youth Games 2026 opening ceremony",
+            "Telangana to convert Rs 9.7 lakh crore investment pacts into projects: Bhatti",
+            "Telangana TET 2026 results to be released on Friday after 12 noon"
           ]
         },
         {
           "theme": "Current Affairs & Essay",
           "paper": "Prelims",
-          "count": 187,
+          "count": 181,
           "highlights": [
-            "Seizing the opportunity: on India’s trade deals",
-            "When a black panther was shot dead by police in Chennai",
-            "भारत और यूनाइटेड किंगडम को अपने ऐतिहासिक संबंधों को नई गति देने के लिए संसदीय सहयोग को और गहरा करना चाहिए: लोक सभा अध्यक्ष",
-            "आर्थिक चुनौतियों को पीछे छोड़ शिक्षा से सशक्तिकरण की राह"
+            "A new start: on forming the next government in Israel",
+            "Man poses as writer, steals clothes worth ₹50,000 from Janhvi Kapoor’s Mumbai residence; arrested",
+            "Nipah not airborne like Covid, but highly fatal; hygiene is key, says scientist",
+            "IRCTC allows passengers to opt out of meals on 39 Vande Bharat trains after criticism over compulsory charges"
           ]
         },
         {
           "theme": "Polity & Governance",
           "paper": "Prelims",
-          "count": 53,
+          "count": 48,
           "highlights": [
-            "Two Bills pertaining to innovation authority and AI university passed in Karnataka Legislative Council",
-            "Rahul Gandhi meets Youth Congress protestors who targeted Opposition MPs for supporting Delimitation Bill",
-            "Actor Imran Khan should be directed to ‘leave India’, apology not enough: BJP leader",
-            "KCR predicts BRS sweep in next Assembly, Lok Sabha elections"
+            "U.P. BJP leaders write to ECI pushing demands, calls for state-wide verification of suspected dual voters",
+            "U.S. Fed raises interest rates despite extraordinary Trump pressure",
+            "U.S. House to consider Bill with new China tech curbs amid Nvidia scandal",
+            "Maharashtra Assembly passes Bill against organised exam paper leaks"
           ]
         },
         {
           "theme": "Indian Economy",
           "paper": "Prelims",
-          "count": 45,
+          "count": 43,
           "highlights": [
-            "What are general-purpose bonds, the RBI’s proposed funding route for banks? | Explained",
             "India's cropped area, irrigation, women's land ownership rise in latest agriculture census: Government",
             "U.S. Fed rate hike: Fed chair says not late in raising rates to fight inflation",
-            "RBI eyes durable liquidity tools as core surplus seen narrowing to ₹2 trillion"
+            "RBI eyes durable liquidity tools as core surplus seen narrowing to ₹2 trillion",
+            "In Assam, alleged mafia payments, hiked land revenue rates hurt families already facing high inflation"
           ]
         },
         {
           "theme": "Science & Technology",
           "paper": "Prelims",
-          "count": 36,
+          "count": 34,
           "highlights": [
-            "U.K. PM Burnham and OpenAI’s Altman discuss international AI safeguards",
             "Lava launches Bold N4 5G with Vayu AI and Bold N4 Pro in India",
             "India, Czech Republic elevate ties to strategic partnership, set five-year goal to triple bilateral trade",
-            "Decoding the kitchen with data: How an IIIT-Delhi scientist is teaching AI to decode Indian flavours and invent healthier recipes"
+            "Decoding the kitchen with data: How an IIIT-Delhi scientist is teaching AI to decode Indian flavours and invent healthier recipes",
+            "India’s cyber systems are facing a reckoning driven by AI agents"
           ]
         },
         {
@@ -163,20 +164,20 @@
         }
       ],
       "visionIasTopics": [
-        "[Current Affairs & Essay] Seizing the opportunity: on India’s trade deals",
-        "[Polity & Governance] Two Bills pertaining to innovation authority and AI university passed in Karnataka Legislative Council",
-        "[Telangana Economy & Policies] All cost and no living in Telangana",
-        "[Telangana Economy & Policies] Four Nipah deaths confirmed in Telangana, surveillance stepped up",
-        "[Polity & Governance] Rahul Gandhi meets Youth Congress protestors who targeted Opposition MPs for supporting Delimitation Bill",
-        "[Polity & Governance] Actor Imran Khan should be directed to ‘leave India’, apology not enough: BJP leader"
+        "[Environment & Ecology] Tantalising hunt: on the elusive Vandalur tiger",
+        "[Current Affairs & Essay] A new start: on forming the next government in Israel",
+        "[Environment & Ecology] Vandalur tiger trail: Day-wise updates as massive search is on to capture the big cat near Chennai",
+        "[Polity & Governance] U.P. BJP leaders write to ECI pushing demands, calls for state-wide verification of suspected dual voters",
+        "[Current Affairs & Essay] Man poses as writer, steals clothes worth ₹50,000 from Janhvi Kapoor’s Mumbai residence; arrested",
+        "[Current Affairs & Essay] Nipah not airborne like Covid, but highly fatal; hygiene is key, says scientist"
       ],
       "shineIndiaTopics": [
-        "[Telangana Economy & Policies] Revanth Reddy credits NTR, YSR and KCR for policies driving Hyderabad’s growth",
-        "[Polity & Governance] KCR predicts BRS sweep in next Assembly, Lok Sabha elections",
-        "[Telangana Economy & Policies] Telangana govt orders tighter Nipah surveillance, quarantine of primary contacts",
-        "[Telangana Economy & Policies] Telangana on high alert as CM reviews Nipah preparedness",
-        "[Telangana Economy & Policies] Nipah situation in Telangana under control: NJORT",
-        "[Telangana Economy & Policies] Telangana: Nipah death toll rises to five; one patient under treatment"
+        "[Telangana Economy & Policies] Courts not a playground for political battles: Supreme Court",
+        "[Telangana Economy & Policies] Telangana set for Khelo India Youth Games 2026 opening ceremony",
+        "[Telangana Economy & Policies] Telangana to convert Rs 9.7 lakh crore investment pacts into projects: Bhatti",
+        "[Telangana Economy & Policies] Telangana TET 2026 results to be released on Friday after 12 noon",
+        "[Telangana Economy & Policies] Fruit bats suspected of contaminating toddy in Telangana Nipah outbreak",
+        "[Telangana Economy & Policies] Congress in deep slumber as AP moves to divert Telangana’s water: KTR"
       ]
     }
   ]
